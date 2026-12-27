@@ -1,0 +1,41 @@
+farm,det,rep,f,policy,inspections,recall
+towie,iforest,0,1.0,account,420,0.2108843537414966
+towie,iforest,0,1.0,"account, no fleet median",424,0.23809523809523808
+towie,iforest,0,1.0,"weekly threshold, same evidence, eta=0.3",420,0.21768707482993196
+towie,iforest,0,1.0,"weekly threshold, same evidence, eta=1.0",421,0.20408163265306123
+towie,iforest,0,1.1,account,420,0.8367346938775511
+towie,iforest,0,1.1,"account, no fleet median",424,0.7619047619047619
+towie,iforest,0,1.1,"weekly threshold, same evidence, eta=0.3",421,0.8435374149659864
+towie,iforest,0,1.1,"weekly threshold, same evidence, eta=1.0",419,0.8163265306122449
+towie,iforest,0,1.25,account,420,0.9863945578231292
+towie,iforest,0,1.25,"account, no fleet median",423,0.9455782312925171
+towie,iforest,0,1.25,"weekly threshold, same evidence, eta=0.3",419,0.9795918367346939
+towie,iforest,0,1.25,"weekly threshold, same evidence, eta=1.0",418,0.9863945578231292
+towie,iforest,0,1.5,account,419,0.9931972789115646
+towie,iforest,0,1.5,"account, no fleet median",423,0.9795918367346939
+towie,iforest,0,1.5,"weekly threshold, same evidence, eta=0.3",418,0.9931972789115646
+towie,iforest,0,1.5,"weekly threshold, same evidence, eta=1.0",419,0.9931972789115646
+towie,iforest,0,2.0,account,419,0.9931972789115646
+towie,iforest,0,2.0,"account, no fleet median",423,0.9931972789115646
+towie,iforest,0,2.0,"weekly threshold, same evidence, eta=0.3",419,0.9931972789115646
+towie,iforest,0,2.0,"weekly threshold, same evidence, eta=1.0",418,0.9931972789115646
+towie,iforest,1,1.0,account,420,0.21768707482993196
+towie,iforest,1,1.0,"account, no fleet median",424,0.19047619047619047
+towie,iforest,1,1.0,"weekly threshold, same evidence, eta=0.3",420,0.19727891156462585
+towie,iforest,1,1.0,"weekly threshold, same evidence, eta=1.0",421,0.2108843537414966
+towie,iforest,1,1.1,account,421,0.8435374149659864
+towie,iforest,1,1.1,"account, no fleet median",424,0.7210884353741497
+towie,iforest,1,1.1,"weekly threshold, same evidence, eta=0.3",421,0.8639455782312925
+towie,iforest,1,1.1,"weekly threshold, same evidence, eta=1.0",422,0.8435374149659864
+towie,iforest,1,1.25,account,420,0.9863945578231292
+towie,iforest,1,1.25,"account, no fleet median",423,0.9387755102040817
+towie,iforest,1,1.25,"weekly threshold, same evidence, eta=0.3",419,1.0
+towie,iforest,1,1.25,"weekly threshold, same evidence, eta=1.0",419,1.0
+towie,iforest,1,1.5,account,419,0.9931972789115646
+towie,iforest,1,1.5,"account, no fleet median",423,1.0
+towie,iforest,1,1.5,"weekly threshold, same evidence, eta=0.3",421,1.0
+towie,iforest,1,1.5,"weekly threshold, same evidence, eta=1.0",420,1.0
+towie,iforest,1,2.0,account,419,1.0
+towie,iforest,1,2.0,"account, no fleet median",423,0.9931972789115646
+towie,iforest,1,2.0,"weekly threshold, same evidence, eta=0.3",419,1.0
+towie,iforest,1,2.0,"weekly threshold, same evidence, eta=1.0",420,1.0

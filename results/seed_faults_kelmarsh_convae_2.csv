@@ -1,0 +1,93 @@
+farm,det,seed,policy,fault,turbine,detected
+kelmarsh,convae,2,static,0,0,0
+kelmarsh,convae,2,static,1,0,0
+kelmarsh,convae,2,static,2,1,0
+kelmarsh,convae,2,static,3,2,0
+kelmarsh,convae,2,static,4,2,1
+kelmarsh,convae,2,static,5,2,1
+kelmarsh,convae,2,static,6,3,0
+kelmarsh,convae,2,static,7,3,1
+kelmarsh,convae,2,static,8,3,0
+kelmarsh,convae,2,static,9,3,1
+kelmarsh,convae,2,static,10,3,1
+kelmarsh,convae,2,static,11,3,1
+kelmarsh,convae,2,static,12,4,1
+kelmarsh,convae,2,static,13,4,0
+kelmarsh,convae,2,static,14,4,1
+kelmarsh,convae,2,static,15,4,0
+kelmarsh,convae,2,static,16,4,1
+kelmarsh,convae,2,static,17,5,0
+kelmarsh,convae,2,static,18,5,1
+kelmarsh,convae,2,static,19,5,1
+kelmarsh,convae,2,static,20,5,0
+kelmarsh,convae,2,static,21,5,0
+kelmarsh,convae,2,static,22,5,1
+kelmarsh,convae,2,rolling,0,0,0
+kelmarsh,convae,2,rolling,1,0,0
+kelmarsh,convae,2,rolling,2,1,0
+kelmarsh,convae,2,rolling,3,2,0
+kelmarsh,convae,2,rolling,4,2,1
+kelmarsh,convae,2,rolling,5,2,1
+kelmarsh,convae,2,rolling,6,3,0
+kelmarsh,convae,2,rolling,7,3,1
+kelmarsh,convae,2,rolling,8,3,0
+kelmarsh,convae,2,rolling,9,3,1
+kelmarsh,convae,2,rolling,10,3,1
+kelmarsh,convae,2,rolling,11,3,1
+kelmarsh,convae,2,rolling,12,4,0
+kelmarsh,convae,2,rolling,13,4,0
+kelmarsh,convae,2,rolling,14,4,1
+kelmarsh,convae,2,rolling,15,4,0
+kelmarsh,convae,2,rolling,16,4,0
+kelmarsh,convae,2,rolling,17,5,0
+kelmarsh,convae,2,rolling,18,5,1
+kelmarsh,convae,2,rolling,19,5,1
+kelmarsh,convae,2,rolling,20,5,0
+kelmarsh,convae,2,rolling,21,5,0
+kelmarsh,convae,2,rolling,22,5,1
+kelmarsh,convae,2,repaired,0,0,0
+kelmarsh,convae,2,repaired,1,0,0
+kelmarsh,convae,2,repaired,2,1,0
+kelmarsh,convae,2,repaired,3,2,0
+kelmarsh,convae,2,repaired,4,2,0
+kelmarsh,convae,2,repaired,5,2,0
+kelmarsh,convae,2,repaired,6,3,0
+kelmarsh,convae,2,repaired,7,3,1
+kelmarsh,convae,2,repaired,8,3,0
+kelmarsh,convae,2,repaired,9,3,1
+kelmarsh,convae,2,repaired,10,3,1
+kelmarsh,convae,2,repaired,11,3,1
+kelmarsh,convae,2,repaired,12,4,0
+kelmarsh,convae,2,repaired,13,4,1
+kelmarsh,convae,2,repaired,14,4,1
+kelmarsh,convae,2,repaired,15,4,0
+kelmarsh,convae,2,repaired,16,4,0
+kelmarsh,convae,2,repaired,17,5,0
+kelmarsh,convae,2,repaired,18,5,0
+kelmarsh,convae,2,repaired,19,5,0
+kelmarsh,convae,2,repaired,20,5,0
+kelmarsh,convae,2,repaired,21,5,0
+kelmarsh,convae,2,repaired,22,5,1
+kelmarsh,convae,2,"rolling, matched load",0,0,0
+kelmarsh,convae,2,"rolling, matched load",1,0,0
+kelmarsh,convae,2,"rolling, matched load",2,1,0
+kelmarsh,convae,2,"rolling, matched load",3,2,0
+kelmarsh,convae,2,"rolling, matched load",4,2,1
+kelmarsh,convae,2,"rolling, matched load",5,2,1
+kelmarsh,convae,2,"rolling, matched load",6,3,0
+kelmarsh,convae,2,"rolling, matched load",7,3,1
+kelmarsh,convae,2,"rolling, matched load",8,3,0
+kelmarsh,convae,2,"rolling, matched load",9,3,1
+kelmarsh,convae,2,"rolling, matched load",10,3,1
+kelmarsh,convae,2,"rolling, matched load",11,3,1
+kelmarsh,convae,2,"rolling, matched load",12,4,1
+kelmarsh,convae,2,"rolling, matched load",13,4,0
+kelmarsh,convae,2,"rolling, matched load",14,4,1
+kelmarsh,convae,2,"rolling, matched load",15,4,0
+kelmarsh,convae,2,"rolling, matched load",16,4,0
+kelmarsh,convae,2,"rolling, matched load",17,5,0
+kelmarsh,convae,2,"rolling, matched load",18,5,1
+kelmarsh,convae,2,"rolling, matched load",19,5,1
+kelmarsh,convae,2,"rolling, matched load",20,5,0
+kelmarsh,convae,2,"rolling, matched load",21,5,0
+kelmarsh,convae,2,"rolling, matched load",22,5,1

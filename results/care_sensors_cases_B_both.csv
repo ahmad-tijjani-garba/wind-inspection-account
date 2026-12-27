@@ -1,0 +1,16 @@
+case,asset,fault,text,days,a,z,score,top,sensor
+34,14,True,high temperature in transformer cell,23,0,22,0.5021739130434782,17,Transformer cell temperature
+7,13,True,high temperature in transformer cell,32,1,32,0.6591938405797101,20,Motor temperature axis 3
+53,6,True,Rotor Bearing 2 - Damage,42,0,41,0.883673469387755,1,Temperature internal consumption transformer
+27,7,True,Turbine is stopped due to a main bearing damage,62,2,63,0.7864656381486678,23,Slip ring temperature Generator
+19,11,True,high temperature in transformer cell,8,1,21,0.7794642857142857,17,Transformer cell temperature
+77,12,True,Turbine is in standstill since 01.08 due to rotorbearing damage.,0,3,63,,-1,
+83,2,False,nan,0,2,93,,-1,
+52,14,False,nan,15,1,15,0.2733333333333334,10,Transformator core temperature
+21,0,False,nan,10,0,9,0.22142857142857145,0,Hub temperature
+2,13,False,nan,14,1,14,1.0,2,Generator bearing temperature 1
+23,6,False,nan,10,0,9,0.3192857142857143,2,Generator bearing temperature 1
+87,7,False,nan,17,1,17,0.7021008403361344,23,Slip ring temperature Generator
+74,11,False,nan,14,2,15,0.6433673469387754,17,Transformer cell temperature
+86,12,False,nan,0,1,14,,-1,
+82,5,False,nan,13,3,15,0.321978021978022,17,Transformer cell temperature

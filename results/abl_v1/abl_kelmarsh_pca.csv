@@ -1,0 +1,41 @@
+farm,det,rep,f,policy,inspections,recall
+kelmarsh,pca,0,1.0,account,199,0.25
+kelmarsh,pca,0,1.0,"account, no fleet median",199,0.25
+kelmarsh,pca,0,1.0,"weekly threshold, same evidence, eta=0.3",199,0.18055555555555555
+kelmarsh,pca,0,1.0,"weekly threshold, same evidence, eta=1.0",199,0.20833333333333334
+kelmarsh,pca,0,1.1,account,199,0.3333333333333333
+kelmarsh,pca,0,1.1,"account, no fleet median",199,0.2916666666666667
+kelmarsh,pca,0,1.1,"weekly threshold, same evidence, eta=0.3",199,0.2222222222222222
+kelmarsh,pca,0,1.1,"weekly threshold, same evidence, eta=1.0",199,0.2638888888888889
+kelmarsh,pca,0,1.25,account,199,0.4166666666666667
+kelmarsh,pca,0,1.25,"account, no fleet median",199,0.4444444444444444
+kelmarsh,pca,0,1.25,"weekly threshold, same evidence, eta=0.3",198,0.3055555555555556
+kelmarsh,pca,0,1.25,"weekly threshold, same evidence, eta=1.0",199,0.4027777777777778
+kelmarsh,pca,0,1.5,account,199,0.5555555555555556
+kelmarsh,pca,0,1.5,"account, no fleet median",199,0.5972222222222222
+kelmarsh,pca,0,1.5,"weekly threshold, same evidence, eta=0.3",199,0.6666666666666666
+kelmarsh,pca,0,1.5,"weekly threshold, same evidence, eta=1.0",199,0.6111111111111112
+kelmarsh,pca,0,2.0,account,199,0.8472222222222222
+kelmarsh,pca,0,2.0,"account, no fleet median",199,0.7777777777777778
+kelmarsh,pca,0,2.0,"weekly threshold, same evidence, eta=0.3",199,0.9305555555555556
+kelmarsh,pca,0,2.0,"weekly threshold, same evidence, eta=1.0",199,0.9444444444444444
+kelmarsh,pca,1,1.0,account,199,0.19444444444444445
+kelmarsh,pca,1,1.0,"account, no fleet median",199,0.16666666666666666
+kelmarsh,pca,1,1.0,"weekly threshold, same evidence, eta=0.3",199,0.19444444444444445
+kelmarsh,pca,1,1.0,"weekly threshold, same evidence, eta=1.0",199,0.20833333333333334
+kelmarsh,pca,1,1.1,account,199,0.3333333333333333
+kelmarsh,pca,1,1.1,"account, no fleet median",199,0.2777777777777778
+kelmarsh,pca,1,1.1,"weekly threshold, same evidence, eta=0.3",198,0.25
+kelmarsh,pca,1,1.1,"weekly threshold, same evidence, eta=1.0",199,0.25
+kelmarsh,pca,1,1.25,account,199,0.4583333333333333
+kelmarsh,pca,1,1.25,"account, no fleet median",199,0.4305555555555556
+kelmarsh,pca,1,1.25,"weekly threshold, same evidence, eta=0.3",199,0.3472222222222222
+kelmarsh,pca,1,1.25,"weekly threshold, same evidence, eta=1.0",199,0.4027777777777778
+kelmarsh,pca,1,1.5,account,199,0.5833333333333334
+kelmarsh,pca,1,1.5,"account, no fleet median",199,0.5833333333333334
+kelmarsh,pca,1,1.5,"weekly threshold, same evidence, eta=0.3",199,0.5833333333333334
+kelmarsh,pca,1,1.5,"weekly threshold, same evidence, eta=1.0",200,0.6111111111111112
+kelmarsh,pca,1,2.0,account,199,0.8194444444444444
+kelmarsh,pca,1,2.0,"account, no fleet median",199,0.7916666666666666
+kelmarsh,pca,1,2.0,"weekly threshold, same evidence, eta=0.3",199,0.9444444444444444
+kelmarsh,pca,1,2.0,"weekly threshold, same evidence, eta=1.0",199,0.9305555555555556

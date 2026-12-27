@@ -1,0 +1,33 @@
+farm,i,start,test,first,longest,hours
+kelmarsh,0,2016-04-25 16:10:00,False,Repeating error BP52,Feedback brake 1,24.0
+kelmarsh,0,2020-03-25 10:50:00,True,Low hydraulic pressure,Low hydraulic pressure,28.0
+kelmarsh,0,2021-07-25 17:50:00,True,Low hydraulic pressure,Low hydraulic pressure,93.0
+kelmarsh,1,2022-11-20 08:10:00,True,Frequency converter error,Frequency converter load rejection,48.0
+kelmarsh,2,2016-02-14 11:10:00,False,Frequency converter error,Frequency converter error,31.0
+kelmarsh,2,2016-04-22 11:10:00,False,Oscillation encoder tower,Repeating error BP52,22.0
+kelmarsh,2,2020-10-24 12:00:00,True,Frequency converter error,Frequency converter error,51.0
+kelmarsh,2,2024-09-30 12:30:00,True,Timeout bridging limit switches,Timeout bridging limit switches,46.0
+kelmarsh,2,2024-11-07 13:30:00,True,Timeout bridging limit switches,Timeout bridging limit switches,50.0
+kelmarsh,3,2016-02-04 18:50:00,False,Low hydraulic pressure,Low hydraulic pressure,24.0
+kelmarsh,3,2020-08-21 07:00:00,True,Frequency converter error,Frequency converter error,50.0
+kelmarsh,3,2022-02-08 21:00:00,True,Frequency converter error,Frequency converter error,60.0
+kelmarsh,3,2023-02-10 19:40:00,True,Particle Gear Alarm 24h,Repeating error BP52,50.0
+kelmarsh,3,2023-10-07 11:30:00,True,Anemometer defect,Anemometer defect,49.0
+kelmarsh,3,2024-01-30 14:30:00,True,Frequency converter error,Frequency converter error,406.0
+kelmarsh,3,2024-07-07 06:20:00,True,Low gearbox oil pressure,Low gearbox oil pressure,105.0
+kelmarsh,4,2016-01-28 16:00:00,False,Low gearbox oil pressure,Low gearbox oil pressure,95.0
+kelmarsh,4,2018-01-03 02:00:00,False,Overload yaw motor 1&3,Overload yaw motor 1&3,39.0
+kelmarsh,4,2021-03-13 13:30:00,True,Pitch too slow BP180,Pitch too slow BP180,50.0
+kelmarsh,4,2021-10-30 11:40:00,True,Frequency converter error,Frequency converter error,100.0
+kelmarsh,4,2023-03-16 05:10:00,True,Anemometer defect,Anemometer defect,14.0
+kelmarsh,4,2023-07-06 23:50:00,True,Overload fan oil cooler gear,Overload fan oil cooler gear,370.0
+kelmarsh,4,2024-04-22 11:00:00,True,Frequency converter error,Frequency converter error,45.0
+kelmarsh,5,2016-02-07 10:20:00,False,Manual stop - remote,Safety chain open,77.0
+kelmarsh,5,2016-07-29 04:50:00,False,Maximum grid frequency,Maximum grid frequency,28.0
+kelmarsh,5,2017-11-11 20:00:00,False,Frequency converter error,Frequency converter error,110.0
+kelmarsh,5,2019-07-18 06:00:00,True,Batt. undervoltage/overvoltage,Batt. undervoltage/overvoltage,31.0
+kelmarsh,5,2021-01-17 06:30:00,True,Pitch too slow BP180,Pitch too slow BP180,32.0
+kelmarsh,5,2021-02-05 08:40:00,True,Max. drivetrain oscillations,Max. drivetrain oscillations,77.0
+kelmarsh,5,2022-03-19 06:00:00,True,Max. pitch speed encoder B,Pitch current asymmetry,221.0
+kelmarsh,5,2022-05-11 11:00:00,True,Pitch angle deviation,Pitch angle deviation,177.0
+kelmarsh,5,2024-04-15 03:40:00,True,Pitch current asymmetry,Pitch current asymmetry,28.0

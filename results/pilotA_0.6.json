@@ -1,0 +1,18 @@
+{
+ "month/raw": {
+  "certified": 60,
+  "violated": 0.23333333333333334
+ },
+ "turbine/raw": {
+  "certified": 60,
+  "violated": 0.0
+ },
+ "month/norm": {
+  "certified": 60,
+  "violated": 0.2
+ },
+ "turbine/norm": {
+  "certified": 60,
+  "violated": 0.0
+ }
+}

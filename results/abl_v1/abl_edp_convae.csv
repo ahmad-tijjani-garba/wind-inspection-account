@@ -1,0 +1,41 @@
+farm,det,rep,f,policy,inspections,recall
+edp,convae,0,1.0,account,21,0.125
+edp,convae,0,1.0,"account, no fleet median",21,0.0
+edp,convae,0,1.0,"weekly threshold, same evidence, eta=0.3",21,0.125
+edp,convae,0,1.0,"weekly threshold, same evidence, eta=1.0",21,0.125
+edp,convae,0,1.1,account,21,0.25
+edp,convae,0,1.1,"account, no fleet median",21,0.125
+edp,convae,0,1.1,"weekly threshold, same evidence, eta=0.3",21,0.25
+edp,convae,0,1.1,"weekly threshold, same evidence, eta=1.0",21,0.375
+edp,convae,0,1.25,account,21,0.5
+edp,convae,0,1.25,"account, no fleet median",21,0.375
+edp,convae,0,1.25,"weekly threshold, same evidence, eta=0.3",21,0.5
+edp,convae,0,1.25,"weekly threshold, same evidence, eta=1.0",21,0.5
+edp,convae,0,1.5,account,21,0.75
+edp,convae,0,1.5,"account, no fleet median",21,0.625
+edp,convae,0,1.5,"weekly threshold, same evidence, eta=0.3",21,0.875
+edp,convae,0,1.5,"weekly threshold, same evidence, eta=1.0",21,0.75
+edp,convae,0,2.0,account,21,0.75
+edp,convae,0,2.0,"account, no fleet median",21,0.75
+edp,convae,0,2.0,"weekly threshold, same evidence, eta=0.3",21,1.0
+edp,convae,0,2.0,"weekly threshold, same evidence, eta=1.0",21,1.0
+edp,convae,1,1.0,account,21,0.5
+edp,convae,1,1.0,"account, no fleet median",21,0.375
+edp,convae,1,1.0,"weekly threshold, same evidence, eta=0.3",21,0.25
+edp,convae,1,1.0,"weekly threshold, same evidence, eta=1.0",21,0.375
+edp,convae,1,1.1,account,21,0.5
+edp,convae,1,1.1,"account, no fleet median",21,0.375
+edp,convae,1,1.1,"weekly threshold, same evidence, eta=0.3",21,0.625
+edp,convae,1,1.1,"weekly threshold, same evidence, eta=1.0",21,0.5
+edp,convae,1,1.25,account,21,0.875
+edp,convae,1,1.25,"account, no fleet median",21,0.375
+edp,convae,1,1.25,"weekly threshold, same evidence, eta=0.3",21,0.75
+edp,convae,1,1.25,"weekly threshold, same evidence, eta=1.0",21,0.875
+edp,convae,1,1.5,account,21,0.875
+edp,convae,1,1.5,"account, no fleet median",21,0.75
+edp,convae,1,1.5,"weekly threshold, same evidence, eta=0.3",21,0.875
+edp,convae,1,1.5,"weekly threshold, same evidence, eta=1.0",21,0.875
+edp,convae,1,2.0,account,21,0.875
+edp,convae,1,2.0,"account, no fleet median",21,0.875
+edp,convae,1,2.0,"weekly threshold, same evidence, eta=0.3",21,1.0
+edp,convae,1,2.0,"weekly threshold, same evidence, eta=1.0",21,1.0

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Code and results for: Detector-Agnostic Inspection Planning for Wind Farms with Provably Bounded Workload under Imperfect Evidence"
+type: software
+version: "1.0.0"
+license: MIT
+date-released: 2026-12-27
+repository-code: "https://github.com/ahmad-tijjani-garba/wind-inspection-account"
+authors:
+  - name: "The authors of the paper"

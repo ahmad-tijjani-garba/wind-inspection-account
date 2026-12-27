@@ -1,0 +1,23 @@
+case,asset,fault,text,days,a,z,score,top,sensor
+68,11,True,Transformer failure,14,0,13,0.6198979591836735,21,Temperature oil in hydraulic group
+22,21,True,Hydraulic group,8,0,7,0.76875,20,Temperature in HV transformer phase L3
+72,21,True,Gearbox failure,8,3,10,0.20535714285714285,18,Temperature in HV transformer phase L1
+73,0,True,Hydraulic group,8,3,10,0.8857142857142857,22,Nacelle temperature
+0,0,True,Generator bearing failure,15,2,16,0.8195238095238095,18,Temperature in HV transformer phase L1
+26,0,True,Hydraulic group,8,0,7,0.36964285714285716,8,Temperature in generator bearing 1 (Non-Drive End)
+40,10,True,Generator bearing failure,0,1,32,,-1,
+42,10,True,Hydraulic group,8,0,7,0.2,3,Temperature on the VCP-board
+10,10,True,Gearbox failure,8,2,9,0.2357142857142857,7,Temperature in generator bearing 2 (Drive End)
+45,13,True,Hydraulic group,8,3,10,0.6535714285714285,8,Temperature in generator bearing 1 (Non-Drive End)
+84,13,True,Hydraulic group,8,2,9,0.925,7,Temperature in generator bearing 2 (Drive End)
+25,11,False,nan,13,0,12,0.4714285714285715,4,Temperature in the VCS cooling water
+69,11,False,nan,15,1,15,0.7904761904761904,23,Temperature in the nose cone
+13,21,False,nan,21,3,23,0.5656462585034013,7,Temperature in generator bearing 2 (Drive End)
+24,0,False,nan,14,3,16,0.3357142857142857,23,Temperature in the nose cone
+3,10,False,nan,21,0,20,0.613265306122449,3,Temperature on the VCP-board
+17,10,False,nan,0,2,15,,-1,
+38,13,False,nan,14,3,16,0.3739795918367346,8,Temperature in generator bearing 1 (Non-Drive End)
+71,0,False,nan,0,1,15,,-1,
+14,13,False,nan,8,2,9,0.8267857142857142,8,Temperature in generator bearing 1 (Non-Drive End)
+92,11,False,nan,10,1,10,0.5700000000000001,20,Temperature in HV transformer phase L3
+51,21,True,Gearbox bearings damaged,12,2,13,0.38928571428571423,18,Temperature in HV transformer phase L1

@@ -1,0 +1,433 @@
+farm,rep,f,warning,turbine,channel,hit
+kelmarsh,0,3.0,0,0,Transformer cell temperature (°C),1
+kelmarsh,0,3.0,1,0,Temp. top box (°C),1
+kelmarsh,0,3.0,2,0,Rear bearing temperature (°C),1
+kelmarsh,0,3.0,3,0,Gear oil temperature (°C),1
+kelmarsh,0,3.0,4,0,Front bearing temperature (°C),1
+kelmarsh,0,3.0,5,0,Transformer temperature (°C),1
+kelmarsh,0,3.0,6,0,Generator bearing rear temperature (°C),0
+kelmarsh,0,3.0,7,0,Front bearing temperature (°C),1
+kelmarsh,0,3.0,8,0,Gear oil temperature (°C),1
+kelmarsh,0,3.0,9,0,Hub temperature (°C),1
+kelmarsh,0,3.0,10,0,Hub temperature (°C),1
+kelmarsh,0,3.0,11,0,Gear oil temperature (°C),0
+kelmarsh,0,3.0,12,1,Gear oil inlet temperature (°C),1
+kelmarsh,0,3.0,13,1,Transformer cell temperature (°C),1
+kelmarsh,0,3.0,14,1,Hub temperature (°C),1
+kelmarsh,0,3.0,15,1,Temp. top box (°C),1
+kelmarsh,0,3.0,16,1,Front bearing temperature (°C),0
+kelmarsh,0,3.0,17,1,Rotor bearing temp (°C),0
+kelmarsh,0,3.0,18,1,Rotor bearing temp (°C),1
+kelmarsh,0,3.0,19,1,Stator temperature 1 (°C),0
+kelmarsh,0,3.0,20,1,Generator bearing front temperature (°C),0
+kelmarsh,0,3.0,21,1,Hub temperature (°C),1
+kelmarsh,0,3.0,22,1,Rotor bearing temp (°C),1
+kelmarsh,0,3.0,23,1,Transformer temperature (°C),0
+kelmarsh,0,3.0,24,2,Transformer temperature (°C),1
+kelmarsh,0,3.0,25,2,Gear oil temperature (°C),0
+kelmarsh,0,3.0,26,2,Rear bearing temperature (°C),0
+kelmarsh,0,3.0,27,2,Generator bearing front temperature (°C),0
+kelmarsh,0,3.0,28,2,Generator bearing front temperature (°C),0
+kelmarsh,0,3.0,29,2,Gear oil temperature (°C),1
+kelmarsh,0,3.0,30,2,Transformer cell temperature (°C),1
+kelmarsh,0,3.0,31,2,Generator bearing front temperature (°C),1
+kelmarsh,0,3.0,32,2,Rotor bearing temp (°C),1
+kelmarsh,0,3.0,33,2,Hub temperature (°C),1
+kelmarsh,0,3.0,34,2,Rear bearing temperature (°C),1
+kelmarsh,0,3.0,35,2,Generator bearing front temperature (°C),1
+kelmarsh,0,3.0,36,3,Rear bearing temperature (°C),1
+kelmarsh,0,3.0,37,3,Transformer cell temperature (°C),1
+kelmarsh,0,3.0,38,3,Rear bearing temperature (°C),0
+kelmarsh,0,3.0,39,3,Generator bearing rear temperature (°C),0
+kelmarsh,0,3.0,40,3,Stator temperature 1 (°C),0
+kelmarsh,0,3.0,41,3,Hub temperature (°C),1
+kelmarsh,0,3.0,42,3,Generator bearing rear temperature (°C),1
+kelmarsh,0,3.0,43,3,Hub temperature (°C),1
+kelmarsh,0,3.0,44,3,Temp. top box (°C),0
+kelmarsh,0,3.0,45,3,Gear oil inlet temperature (°C),1
+kelmarsh,0,3.0,46,3,Generator bearing rear temperature (°C),0
+kelmarsh,0,3.0,47,3,Transformer temperature (°C),0
+kelmarsh,0,3.0,48,4,Transformer cell temperature (°C),1
+kelmarsh,0,3.0,49,4,Temp. top box (°C),0
+kelmarsh,0,3.0,50,4,Generator bearing rear temperature (°C),1
+kelmarsh,0,3.0,51,4,Transformer cell temperature (°C),1
+kelmarsh,0,3.0,52,4,Hub temperature (°C),1
+kelmarsh,0,3.0,53,4,Rotor bearing temp (°C),1
+kelmarsh,0,3.0,54,4,Rotor bearing temp (°C),1
+kelmarsh,0,3.0,55,4,Gear oil inlet temperature (°C),0
+kelmarsh,0,3.0,56,4,Hub temperature (°C),1
+kelmarsh,0,3.0,57,4,Gear oil inlet temperature (°C),1
+kelmarsh,0,3.0,58,4,Gear oil temperature (°C),0
+kelmarsh,0,3.0,59,4,Rear bearing temperature (°C),0
+kelmarsh,0,3.0,60,5,Gear oil temperature (°C),1
+kelmarsh,0,3.0,61,5,Gear oil temperature (°C),1
+kelmarsh,0,3.0,62,5,Stator temperature 1 (°C),1
+kelmarsh,0,3.0,63,5,Front bearing temperature (°C),0
+kelmarsh,0,3.0,64,5,Transformer cell temperature (°C),1
+kelmarsh,0,3.0,65,5,Transformer temperature (°C),1
+kelmarsh,0,3.0,66,5,Temp. top box (°C),0
+kelmarsh,0,3.0,67,5,Gear oil temperature (°C),1
+kelmarsh,0,3.0,68,5,Rear bearing temperature (°C),1
+kelmarsh,0,3.0,69,5,Front bearing temperature (°C),0
+kelmarsh,0,3.0,70,5,Rear bearing temperature (°C),1
+kelmarsh,0,3.0,71,5,Temp. top box (°C),0
+kelmarsh,0,6.0,0,0,Transformer cell temperature (°C),1
+kelmarsh,0,6.0,1,0,Temp. top box (°C),1
+kelmarsh,0,6.0,2,0,Rear bearing temperature (°C),1
+kelmarsh,0,6.0,3,0,Gear oil temperature (°C),1
+kelmarsh,0,6.0,4,0,Front bearing temperature (°C),1
+kelmarsh,0,6.0,5,0,Transformer temperature (°C),1
+kelmarsh,0,6.0,6,0,Generator bearing rear temperature (°C),0
+kelmarsh,0,6.0,7,0,Front bearing temperature (°C),1
+kelmarsh,0,6.0,8,0,Gear oil temperature (°C),1
+kelmarsh,0,6.0,9,0,Hub temperature (°C),1
+kelmarsh,0,6.0,10,0,Hub temperature (°C),1
+kelmarsh,0,6.0,11,0,Gear oil temperature (°C),1
+kelmarsh,0,6.0,12,1,Gear oil inlet temperature (°C),0
+kelmarsh,0,6.0,13,1,Transformer cell temperature (°C),1
+kelmarsh,0,6.0,14,1,Hub temperature (°C),1
+kelmarsh,0,6.0,15,1,Temp. top box (°C),1
+kelmarsh,0,6.0,16,1,Front bearing temperature (°C),1
+kelmarsh,0,6.0,17,1,Rotor bearing temp (°C),0
+kelmarsh,0,6.0,18,1,Rotor bearing temp (°C),1
+kelmarsh,0,6.0,19,1,Stator temperature 1 (°C),0
+kelmarsh,0,6.0,20,1,Generator bearing front temperature (°C),0
+kelmarsh,0,6.0,21,1,Hub temperature (°C),1
+kelmarsh,0,6.0,22,1,Rotor bearing temp (°C),0
+kelmarsh,0,6.0,23,1,Transformer temperature (°C),0
+kelmarsh,0,6.0,24,2,Transformer temperature (°C),1
+kelmarsh,0,6.0,25,2,Gear oil temperature (°C),1
+kelmarsh,0,6.0,26,2,Rear bearing temperature (°C),1
+kelmarsh,0,6.0,27,2,Generator bearing front temperature (°C),1
+kelmarsh,0,6.0,28,2,Generator bearing front temperature (°C),1
+kelmarsh,0,6.0,29,2,Gear oil temperature (°C),1
+kelmarsh,0,6.0,30,2,Transformer cell temperature (°C),1
+kelmarsh,0,6.0,31,2,Generator bearing front temperature (°C),1
+kelmarsh,0,6.0,32,2,Rotor bearing temp (°C),1
+kelmarsh,0,6.0,33,2,Hub temperature (°C),1
+kelmarsh,0,6.0,34,2,Rear bearing temperature (°C),1
+kelmarsh,0,6.0,35,2,Generator bearing front temperature (°C),1
+kelmarsh,0,6.0,36,3,Rear bearing temperature (°C),1
+kelmarsh,0,6.0,37,3,Transformer cell temperature (°C),1
+kelmarsh,0,6.0,38,3,Rear bearing temperature (°C),1
+kelmarsh,0,6.0,39,3,Generator bearing rear temperature (°C),1
+kelmarsh,0,6.0,40,3,Stator temperature 1 (°C),1
+kelmarsh,0,6.0,41,3,Hub temperature (°C),1
+kelmarsh,0,6.0,42,3,Generator bearing rear temperature (°C),0
+kelmarsh,0,6.0,43,3,Hub temperature (°C),1
+kelmarsh,0,6.0,44,3,Temp. top box (°C),0
+kelmarsh,0,6.0,45,3,Gear oil inlet temperature (°C),1
+kelmarsh,0,6.0,46,3,Generator bearing rear temperature (°C),1
+kelmarsh,0,6.0,47,3,Transformer temperature (°C),0
+kelmarsh,0,6.0,48,4,Transformer cell temperature (°C),1
+kelmarsh,0,6.0,49,4,Temp. top box (°C),1
+kelmarsh,0,6.0,50,4,Generator bearing rear temperature (°C),1
+kelmarsh,0,6.0,51,4,Transformer cell temperature (°C),1
+kelmarsh,0,6.0,52,4,Hub temperature (°C),1
+kelmarsh,0,6.0,53,4,Rotor bearing temp (°C),1
+kelmarsh,0,6.0,54,4,Rotor bearing temp (°C),1
+kelmarsh,0,6.0,55,4,Gear oil inlet temperature (°C),0
+kelmarsh,0,6.0,56,4,Hub temperature (°C),1
+kelmarsh,0,6.0,57,4,Gear oil inlet temperature (°C),0
+kelmarsh,0,6.0,58,4,Gear oil temperature (°C),0
+kelmarsh,0,6.0,59,4,Rear bearing temperature (°C),0
+kelmarsh,0,6.0,60,5,Gear oil temperature (°C),1
+kelmarsh,0,6.0,61,5,Gear oil temperature (°C),1
+kelmarsh,0,6.0,62,5,Stator temperature 1 (°C),1
+kelmarsh,0,6.0,63,5,Front bearing temperature (°C),1
+kelmarsh,0,6.0,64,5,Transformer cell temperature (°C),1
+kelmarsh,0,6.0,65,5,Transformer temperature (°C),1
+kelmarsh,0,6.0,66,5,Temp. top box (°C),0
+kelmarsh,0,6.0,67,5,Gear oil temperature (°C),1
+kelmarsh,0,6.0,68,5,Rear bearing temperature (°C),1
+kelmarsh,0,6.0,69,5,Front bearing temperature (°C),1
+kelmarsh,0,6.0,70,5,Rear bearing temperature (°C),1
+kelmarsh,0,6.0,71,5,Temp. top box (°C),1
+kelmarsh,0,10.0,0,0,Transformer cell temperature (°C),1
+kelmarsh,0,10.0,1,0,Temp. top box (°C),1
+kelmarsh,0,10.0,2,0,Rear bearing temperature (°C),1
+kelmarsh,0,10.0,3,0,Gear oil temperature (°C),1
+kelmarsh,0,10.0,4,0,Front bearing temperature (°C),1
+kelmarsh,0,10.0,5,0,Transformer temperature (°C),1
+kelmarsh,0,10.0,6,0,Generator bearing rear temperature (°C),1
+kelmarsh,0,10.0,7,0,Front bearing temperature (°C),1
+kelmarsh,0,10.0,8,0,Gear oil temperature (°C),0
+kelmarsh,0,10.0,9,0,Hub temperature (°C),1
+kelmarsh,0,10.0,10,0,Hub temperature (°C),1
+kelmarsh,0,10.0,11,0,Gear oil temperature (°C),1
+kelmarsh,0,10.0,12,1,Gear oil inlet temperature (°C),1
+kelmarsh,0,10.0,13,1,Transformer cell temperature (°C),1
+kelmarsh,0,10.0,14,1,Hub temperature (°C),1
+kelmarsh,0,10.0,15,1,Temp. top box (°C),0
+kelmarsh,0,10.0,16,1,Front bearing temperature (°C),1
+kelmarsh,0,10.0,17,1,Rotor bearing temp (°C),0
+kelmarsh,0,10.0,18,1,Rotor bearing temp (°C),1
+kelmarsh,0,10.0,19,1,Stator temperature 1 (°C),0
+kelmarsh,0,10.0,20,1,Generator bearing front temperature (°C),1
+kelmarsh,0,10.0,21,1,Hub temperature (°C),1
+kelmarsh,0,10.0,22,1,Rotor bearing temp (°C),0
+kelmarsh,0,10.0,23,1,Transformer temperature (°C),0
+kelmarsh,0,10.0,24,2,Transformer temperature (°C),1
+kelmarsh,0,10.0,25,2,Gear oil temperature (°C),1
+kelmarsh,0,10.0,26,2,Rear bearing temperature (°C),1
+kelmarsh,0,10.0,27,2,Generator bearing front temperature (°C),1
+kelmarsh,0,10.0,28,2,Generator bearing front temperature (°C),1
+kelmarsh,0,10.0,29,2,Gear oil temperature (°C),1
+kelmarsh,0,10.0,30,2,Transformer cell temperature (°C),1
+kelmarsh,0,10.0,31,2,Generator bearing front temperature (°C),1
+kelmarsh,0,10.0,32,2,Rotor bearing temp (°C),1
+kelmarsh,0,10.0,33,2,Hub temperature (°C),1
+kelmarsh,0,10.0,34,2,Rear bearing temperature (°C),1
+kelmarsh,0,10.0,35,2,Generator bearing front temperature (°C),1
+kelmarsh,0,10.0,36,3,Rear bearing temperature (°C),1
+kelmarsh,0,10.0,37,3,Transformer cell temperature (°C),1
+kelmarsh,0,10.0,38,3,Rear bearing temperature (°C),1
+kelmarsh,0,10.0,39,3,Generator bearing rear temperature (°C),1
+kelmarsh,0,10.0,40,3,Stator temperature 1 (°C),1
+kelmarsh,0,10.0,41,3,Hub temperature (°C),1
+kelmarsh,0,10.0,42,3,Generator bearing rear temperature (°C),1
+kelmarsh,0,10.0,43,3,Hub temperature (°C),1
+kelmarsh,0,10.0,44,3,Temp. top box (°C),1
+kelmarsh,0,10.0,45,3,Gear oil inlet temperature (°C),1
+kelmarsh,0,10.0,46,3,Generator bearing rear temperature (°C),1
+kelmarsh,0,10.0,47,3,Transformer temperature (°C),0
+kelmarsh,0,10.0,48,4,Transformer cell temperature (°C),1
+kelmarsh,0,10.0,49,4,Temp. top box (°C),1
+kelmarsh,0,10.0,50,4,Generator bearing rear temperature (°C),1
+kelmarsh,0,10.0,51,4,Transformer cell temperature (°C),1
+kelmarsh,0,10.0,52,4,Hub temperature (°C),1
+kelmarsh,0,10.0,53,4,Rotor bearing temp (°C),1
+kelmarsh,0,10.0,54,4,Rotor bearing temp (°C),1
+kelmarsh,0,10.0,55,4,Gear oil inlet temperature (°C),0
+kelmarsh,0,10.0,56,4,Hub temperature (°C),1
+kelmarsh,0,10.0,57,4,Gear oil inlet temperature (°C),1
+kelmarsh,0,10.0,58,4,Gear oil temperature (°C),1
+kelmarsh,0,10.0,59,4,Rear bearing temperature (°C),1
+kelmarsh,0,10.0,60,5,Gear oil temperature (°C),1
+kelmarsh,0,10.0,61,5,Gear oil temperature (°C),1
+kelmarsh,0,10.0,62,5,Stator temperature 1 (°C),1
+kelmarsh,0,10.0,63,5,Front bearing temperature (°C),1
+kelmarsh,0,10.0,64,5,Transformer cell temperature (°C),1
+kelmarsh,0,10.0,65,5,Transformer temperature (°C),1
+kelmarsh,0,10.0,66,5,Temp. top box (°C),0
+kelmarsh,0,10.0,67,5,Gear oil temperature (°C),1
+kelmarsh,0,10.0,68,5,Rear bearing temperature (°C),1
+kelmarsh,0,10.0,69,5,Front bearing temperature (°C),1
+kelmarsh,0,10.0,70,5,Rear bearing temperature (°C),1
+kelmarsh,0,10.0,71,5,Temp. top box (°C),1
+kelmarsh,1,3.0,0,0,Transformer temperature (°C),1
+kelmarsh,1,3.0,1,0,Hub temperature (°C),1
+kelmarsh,1,3.0,2,0,Rotor bearing temp (°C),1
+kelmarsh,1,3.0,3,0,Gear oil inlet temperature (°C),0
+kelmarsh,1,3.0,4,0,Rear bearing temperature (°C),0
+kelmarsh,1,3.0,5,0,Transformer cell temperature (°C),1
+kelmarsh,1,3.0,6,0,Gear oil inlet temperature (°C),1
+kelmarsh,1,3.0,7,0,Gear oil temperature (°C),1
+kelmarsh,1,3.0,8,0,Gear oil temperature (°C),1
+kelmarsh,1,3.0,9,0,Transformer temperature (°C),0
+kelmarsh,1,3.0,10,0,Gear oil inlet temperature (°C),1
+kelmarsh,1,3.0,11,0,Hub temperature (°C),1
+kelmarsh,1,3.0,12,1,Transformer cell temperature (°C),1
+kelmarsh,1,3.0,13,1,Temp. top box (°C),1
+kelmarsh,1,3.0,14,1,Rear bearing temperature (°C),1
+kelmarsh,1,3.0,15,1,Gear oil inlet temperature (°C),0
+kelmarsh,1,3.0,16,1,Front bearing temperature (°C),1
+kelmarsh,1,3.0,17,1,Hub temperature (°C),1
+kelmarsh,1,3.0,18,1,Gear oil temperature (°C),0
+kelmarsh,1,3.0,19,1,Stator temperature 1 (°C),0
+kelmarsh,1,3.0,20,1,Transformer cell temperature (°C),1
+kelmarsh,1,3.0,21,1,Transformer cell temperature (°C),1
+kelmarsh,1,3.0,22,1,Transformer temperature (°C),0
+kelmarsh,1,3.0,23,1,Rotor bearing temp (°C),1
+kelmarsh,1,3.0,24,2,Rear bearing temperature (°C),1
+kelmarsh,1,3.0,25,2,Generator bearing rear temperature (°C),0
+kelmarsh,1,3.0,26,2,Generator bearing front temperature (°C),1
+kelmarsh,1,3.0,27,2,Front bearing temperature (°C),1
+kelmarsh,1,3.0,28,2,Transformer cell temperature (°C),1
+kelmarsh,1,3.0,29,2,Temp. top box (°C),1
+kelmarsh,1,3.0,30,2,Rotor bearing temp (°C),1
+kelmarsh,1,3.0,31,2,Generator bearing front temperature (°C),0
+kelmarsh,1,3.0,32,2,Hub temperature (°C),1
+kelmarsh,1,3.0,33,2,Gear oil inlet temperature (°C),0
+kelmarsh,1,3.0,34,2,Gear oil inlet temperature (°C),0
+kelmarsh,1,3.0,35,2,Gear oil inlet temperature (°C),1
+kelmarsh,1,3.0,36,3,Generator bearing rear temperature (°C),0
+kelmarsh,1,3.0,37,3,Gear oil temperature (°C),1
+kelmarsh,1,3.0,38,3,Generator bearing rear temperature (°C),0
+kelmarsh,1,3.0,39,3,Gear oil inlet temperature (°C),1
+kelmarsh,1,3.0,40,3,Gear oil temperature (°C),0
+kelmarsh,1,3.0,41,3,Generator bearing front temperature (°C),1
+kelmarsh,1,3.0,42,3,Front bearing temperature (°C),1
+kelmarsh,1,3.0,43,3,Gear oil inlet temperature (°C),0
+kelmarsh,1,3.0,44,3,Gear oil inlet temperature (°C),0
+kelmarsh,1,3.0,45,3,Front bearing temperature (°C),1
+kelmarsh,1,3.0,46,3,Front bearing temperature (°C),0
+kelmarsh,1,3.0,47,3,Transformer temperature (°C),0
+kelmarsh,1,3.0,48,4,Stator temperature 1 (°C),1
+kelmarsh,1,3.0,49,4,Temp. top box (°C),1
+kelmarsh,1,3.0,50,4,Temp. top box (°C),1
+kelmarsh,1,3.0,51,4,Transformer cell temperature (°C),1
+kelmarsh,1,3.0,52,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,3.0,53,4,Rotor bearing temp (°C),0
+kelmarsh,1,3.0,54,4,Rotor bearing temp (°C),1
+kelmarsh,1,3.0,55,4,Generator bearing rear temperature (°C),0
+kelmarsh,1,3.0,56,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,3.0,57,4,Hub temperature (°C),1
+kelmarsh,1,3.0,58,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,3.0,59,4,Temp. top box (°C),0
+kelmarsh,1,3.0,60,5,Gear oil inlet temperature (°C),0
+kelmarsh,1,3.0,61,5,Stator temperature 1 (°C),0
+kelmarsh,1,3.0,62,5,Temp. top box (°C),0
+kelmarsh,1,3.0,63,5,Generator bearing front temperature (°C),1
+kelmarsh,1,3.0,64,5,Generator bearing front temperature (°C),0
+kelmarsh,1,3.0,65,5,Hub temperature (°C),1
+kelmarsh,1,3.0,66,5,Rear bearing temperature (°C),0
+kelmarsh,1,3.0,67,5,Transformer cell temperature (°C),1
+kelmarsh,1,3.0,68,5,Stator temperature 1 (°C),0
+kelmarsh,1,3.0,69,5,Gear oil inlet temperature (°C),0
+kelmarsh,1,3.0,70,5,Temp. top box (°C),1
+kelmarsh,1,3.0,71,5,Generator bearing rear temperature (°C),1
+kelmarsh,1,6.0,0,0,Transformer temperature (°C),1
+kelmarsh,1,6.0,1,0,Hub temperature (°C),1
+kelmarsh,1,6.0,2,0,Rotor bearing temp (°C),1
+kelmarsh,1,6.0,3,0,Gear oil inlet temperature (°C),0
+kelmarsh,1,6.0,4,0,Rear bearing temperature (°C),0
+kelmarsh,1,6.0,5,0,Transformer cell temperature (°C),1
+kelmarsh,1,6.0,6,0,Gear oil inlet temperature (°C),1
+kelmarsh,1,6.0,7,0,Gear oil temperature (°C),1
+kelmarsh,1,6.0,8,0,Gear oil temperature (°C),1
+kelmarsh,1,6.0,9,0,Transformer temperature (°C),0
+kelmarsh,1,6.0,10,0,Gear oil inlet temperature (°C),1
+kelmarsh,1,6.0,11,0,Hub temperature (°C),1
+kelmarsh,1,6.0,12,1,Transformer cell temperature (°C),1
+kelmarsh,1,6.0,13,1,Temp. top box (°C),1
+kelmarsh,1,6.0,14,1,Rear bearing temperature (°C),1
+kelmarsh,1,6.0,15,1,Gear oil inlet temperature (°C),0
+kelmarsh,1,6.0,16,1,Front bearing temperature (°C),1
+kelmarsh,1,6.0,17,1,Hub temperature (°C),1
+kelmarsh,1,6.0,18,1,Gear oil temperature (°C),0
+kelmarsh,1,6.0,19,1,Stator temperature 1 (°C),1
+kelmarsh,1,6.0,20,1,Transformer cell temperature (°C),1
+kelmarsh,1,6.0,21,1,Transformer cell temperature (°C),1
+kelmarsh,1,6.0,22,1,Transformer temperature (°C),0
+kelmarsh,1,6.0,23,1,Rotor bearing temp (°C),1
+kelmarsh,1,6.0,24,2,Rear bearing temperature (°C),1
+kelmarsh,1,6.0,25,2,Generator bearing rear temperature (°C),0
+kelmarsh,1,6.0,26,2,Generator bearing front temperature (°C),1
+kelmarsh,1,6.0,27,2,Front bearing temperature (°C),1
+kelmarsh,1,6.0,28,2,Transformer cell temperature (°C),1
+kelmarsh,1,6.0,29,2,Temp. top box (°C),1
+kelmarsh,1,6.0,30,2,Rotor bearing temp (°C),1
+kelmarsh,1,6.0,31,2,Generator bearing front temperature (°C),0
+kelmarsh,1,6.0,32,2,Hub temperature (°C),1
+kelmarsh,1,6.0,33,2,Gear oil inlet temperature (°C),0
+kelmarsh,1,6.0,34,2,Gear oil inlet temperature (°C),1
+kelmarsh,1,6.0,35,2,Gear oil inlet temperature (°C),0
+kelmarsh,1,6.0,36,3,Generator bearing rear temperature (°C),0
+kelmarsh,1,6.0,37,3,Gear oil temperature (°C),1
+kelmarsh,1,6.0,38,3,Generator bearing rear temperature (°C),0
+kelmarsh,1,6.0,39,3,Gear oil inlet temperature (°C),1
+kelmarsh,1,6.0,40,3,Gear oil temperature (°C),1
+kelmarsh,1,6.0,41,3,Generator bearing front temperature (°C),1
+kelmarsh,1,6.0,42,3,Front bearing temperature (°C),1
+kelmarsh,1,6.0,43,3,Gear oil inlet temperature (°C),0
+kelmarsh,1,6.0,44,3,Gear oil inlet temperature (°C),1
+kelmarsh,1,6.0,45,3,Front bearing temperature (°C),1
+kelmarsh,1,6.0,46,3,Front bearing temperature (°C),1
+kelmarsh,1,6.0,47,3,Transformer temperature (°C),0
+kelmarsh,1,6.0,48,4,Stator temperature 1 (°C),1
+kelmarsh,1,6.0,49,4,Temp. top box (°C),1
+kelmarsh,1,6.0,50,4,Temp. top box (°C),1
+kelmarsh,1,6.0,51,4,Transformer cell temperature (°C),1
+kelmarsh,1,6.0,52,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,6.0,53,4,Rotor bearing temp (°C),1
+kelmarsh,1,6.0,54,4,Rotor bearing temp (°C),1
+kelmarsh,1,6.0,55,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,6.0,56,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,6.0,57,4,Hub temperature (°C),1
+kelmarsh,1,6.0,58,4,Generator bearing rear temperature (°C),0
+kelmarsh,1,6.0,59,4,Temp. top box (°C),0
+kelmarsh,1,6.0,60,5,Gear oil inlet temperature (°C),1
+kelmarsh,1,6.0,61,5,Stator temperature 1 (°C),1
+kelmarsh,1,6.0,62,5,Temp. top box (°C),0
+kelmarsh,1,6.0,63,5,Generator bearing front temperature (°C),1
+kelmarsh,1,6.0,64,5,Generator bearing front temperature (°C),1
+kelmarsh,1,6.0,65,5,Hub temperature (°C),1
+kelmarsh,1,6.0,66,5,Rear bearing temperature (°C),1
+kelmarsh,1,6.0,67,5,Transformer cell temperature (°C),1
+kelmarsh,1,6.0,68,5,Stator temperature 1 (°C),1
+kelmarsh,1,6.0,69,5,Gear oil inlet temperature (°C),0
+kelmarsh,1,6.0,70,5,Temp. top box (°C),1
+kelmarsh,1,6.0,71,5,Generator bearing rear temperature (°C),1
+kelmarsh,1,10.0,0,0,Transformer temperature (°C),0
+kelmarsh,1,10.0,1,0,Hub temperature (°C),1
+kelmarsh,1,10.0,2,0,Rotor bearing temp (°C),1
+kelmarsh,1,10.0,3,0,Gear oil inlet temperature (°C),0
+kelmarsh,1,10.0,4,0,Rear bearing temperature (°C),0
+kelmarsh,1,10.0,5,0,Transformer cell temperature (°C),1
+kelmarsh,1,10.0,6,0,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,7,0,Gear oil temperature (°C),1
+kelmarsh,1,10.0,8,0,Gear oil temperature (°C),1
+kelmarsh,1,10.0,9,0,Transformer temperature (°C),1
+kelmarsh,1,10.0,10,0,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,11,0,Hub temperature (°C),1
+kelmarsh,1,10.0,12,1,Transformer cell temperature (°C),1
+kelmarsh,1,10.0,13,1,Temp. top box (°C),1
+kelmarsh,1,10.0,14,1,Rear bearing temperature (°C),1
+kelmarsh,1,10.0,15,1,Gear oil inlet temperature (°C),0
+kelmarsh,1,10.0,16,1,Front bearing temperature (°C),1
+kelmarsh,1,10.0,17,1,Hub temperature (°C),1
+kelmarsh,1,10.0,18,1,Gear oil temperature (°C),0
+kelmarsh,1,10.0,19,1,Stator temperature 1 (°C),1
+kelmarsh,1,10.0,20,1,Transformer cell temperature (°C),1
+kelmarsh,1,10.0,21,1,Transformer cell temperature (°C),1
+kelmarsh,1,10.0,22,1,Transformer temperature (°C),0
+kelmarsh,1,10.0,23,1,Rotor bearing temp (°C),1
+kelmarsh,1,10.0,24,2,Rear bearing temperature (°C),1
+kelmarsh,1,10.0,25,2,Generator bearing rear temperature (°C),1
+kelmarsh,1,10.0,26,2,Generator bearing front temperature (°C),1
+kelmarsh,1,10.0,27,2,Front bearing temperature (°C),1
+kelmarsh,1,10.0,28,2,Transformer cell temperature (°C),1
+kelmarsh,1,10.0,29,2,Temp. top box (°C),1
+kelmarsh,1,10.0,30,2,Rotor bearing temp (°C),1
+kelmarsh,1,10.0,31,2,Generator bearing front temperature (°C),1
+kelmarsh,1,10.0,32,2,Hub temperature (°C),1
+kelmarsh,1,10.0,33,2,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,34,2,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,35,2,Gear oil inlet temperature (°C),0
+kelmarsh,1,10.0,36,3,Generator bearing rear temperature (°C),1
+kelmarsh,1,10.0,37,3,Gear oil temperature (°C),1
+kelmarsh,1,10.0,38,3,Generator bearing rear temperature (°C),1
+kelmarsh,1,10.0,39,3,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,40,3,Gear oil temperature (°C),1
+kelmarsh,1,10.0,41,3,Generator bearing front temperature (°C),1
+kelmarsh,1,10.0,42,3,Front bearing temperature (°C),1
+kelmarsh,1,10.0,43,3,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,44,3,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,45,3,Front bearing temperature (°C),1
+kelmarsh,1,10.0,46,3,Front bearing temperature (°C),1
+kelmarsh,1,10.0,47,3,Transformer temperature (°C),1
+kelmarsh,1,10.0,48,4,Stator temperature 1 (°C),1
+kelmarsh,1,10.0,49,4,Temp. top box (°C),1
+kelmarsh,1,10.0,50,4,Temp. top box (°C),1
+kelmarsh,1,10.0,51,4,Transformer cell temperature (°C),1
+kelmarsh,1,10.0,52,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,10.0,53,4,Rotor bearing temp (°C),1
+kelmarsh,1,10.0,54,4,Rotor bearing temp (°C),1
+kelmarsh,1,10.0,55,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,10.0,56,4,Generator bearing rear temperature (°C),1
+kelmarsh,1,10.0,57,4,Hub temperature (°C),1
+kelmarsh,1,10.0,58,4,Generator bearing rear temperature (°C),0
+kelmarsh,1,10.0,59,4,Temp. top box (°C),1
+kelmarsh,1,10.0,60,5,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,61,5,Stator temperature 1 (°C),1
+kelmarsh,1,10.0,62,5,Temp. top box (°C),1
+kelmarsh,1,10.0,63,5,Generator bearing front temperature (°C),1
+kelmarsh,1,10.0,64,5,Generator bearing front temperature (°C),1
+kelmarsh,1,10.0,65,5,Hub temperature (°C),1
+kelmarsh,1,10.0,66,5,Rear bearing temperature (°C),1
+kelmarsh,1,10.0,67,5,Transformer cell temperature (°C),1
+kelmarsh,1,10.0,68,5,Stator temperature 1 (°C),1
+kelmarsh,1,10.0,69,5,Gear oil inlet temperature (°C),1
+kelmarsh,1,10.0,70,5,Temp. top box (°C),1
+kelmarsh,1,10.0,71,5,Generator bearing rear temperature (°C),1

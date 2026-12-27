@@ -1,0 +1,73 @@
+farm,kind,what,diff,lo,hi
+edp,one,temperature minus lgbm merged,-6.25,-41.666666666666664,27.083333333333332
+edp,one,lgbm per sensor minus lgbm merged,16.666666666666668,-10.416666666666663,37.5
+edp,one,lgbm per sensor minus temperature,22.916666666666668,8.333333333333332,33.33333333333333
+edp,three,temperature minus lgbm merged,-2.083333333333326,-20.833333333333336,20.833333333333332
+edp,three,lgbm per sensor minus lgbm merged,8.333333333333337,-25.0,33.333333333333336
+edp,three,lgbm per sensor minus temperature,10.416666666666663,-6.25,25.0
+edp,accelerating,temperature minus lgbm merged,-18.75,-54.166666666666664,16.666666666666664
+edp,accelerating,lgbm per sensor minus lgbm merged,0.0,-20.833333333333325,20.833333333333336
+edp,accelerating,lgbm per sensor minus temperature,18.75,0.0,35.41666666666667
+edp,on and off,temperature minus lgbm merged,-27.083333333333336,-62.5,8.333333333333334
+edp,on and off,lgbm per sensor minus lgbm merged,-4.166666666666669,-29.166666666666664,20.833333333333336
+edp,on and off,lgbm per sensor minus temperature,22.916666666666664,12.5,33.333333333333336
+edp,with load,temperature minus lgbm merged,-20.833333333333336,-54.166666666666664,12.5
+edp,with load,lgbm per sensor minus lgbm merged,-4.166666666666669,-29.166666666666668,20.833333333333332
+edp,with load,lgbm per sensor minus temperature,16.666666666666664,4.166666666666669,29.166666666666664
+edp,falling,temperature minus lgbm merged,-41.666666666666664,-79.16666666666666,-4.166666666666669
+edp,falling,lgbm per sensor minus lgbm merged,-29.166666666666664,-54.166666666666664,-4.166666666666669
+edp,falling,lgbm per sensor minus temperature,12.5,0.0,25.0
+edp,offset,temperature minus lgbm merged,-4.1666666666666625,-25.0,20.833333333333332
+edp,offset,lgbm per sensor minus lgbm merged,12.5,0.0,25.0
+edp,offset,lgbm per sensor minus temperature,16.666666666666664,0.0,25.0
+edp,stuck,temperature minus lgbm merged,-31.25,-81.25,12.5
+edp,stuck,lgbm per sensor minus lgbm merged,-18.75,-68.75,25.0
+edp,stuck,lgbm per sensor minus temperature,12.5,0.0,37.5
+kelmarsh,one,temperature minus lgbm merged,22.453703703703702,17.59259259259259,26.620370370370374
+kelmarsh,one,lgbm per sensor minus lgbm merged,27.546296296296298,20.833333333333336,34.02777777777777
+kelmarsh,one,lgbm per sensor minus temperature,5.0925925925925934,-0.462962962962965,10.185185185185187
+kelmarsh,three,temperature minus lgbm merged,8.333333333333337,3.472222222222221,14.583333333333337
+kelmarsh,three,lgbm per sensor minus lgbm merged,16.666666666666664,10.185185185185187,23.148148148148152
+kelmarsh,three,lgbm per sensor minus temperature,8.333333333333325,-0.23148148148147696,16.20370370370371
+kelmarsh,accelerating,temperature minus lgbm merged,20.370370370370374,16.203703703703702,24.074074074074076
+kelmarsh,accelerating,lgbm per sensor minus lgbm merged,28.009259259259256,20.833333333333332,34.72222222222223
+kelmarsh,accelerating,lgbm per sensor minus temperature,7.638888888888884,3.2407407407407436,12.268518518518512
+kelmarsh,on and off,temperature minus lgbm merged,19.21296296296296,15.277777777777779,22.68518518518518
+kelmarsh,on and off,lgbm per sensor minus lgbm merged,29.166666666666668,22.916666666666668,34.49074074074074
+kelmarsh,on and off,lgbm per sensor minus temperature,9.95370370370371,5.7870370370370345,13.888888888888895
+kelmarsh,with load,temperature minus lgbm merged,11.342592592592593,6.018518518518517,17.129629629629626
+kelmarsh,with load,lgbm per sensor minus lgbm merged,21.064814814814813,15.277777777777779,27.5462962962963
+kelmarsh,with load,lgbm per sensor minus temperature,9.722222222222221,4.861111111111111,16.666666666666668
+kelmarsh,falling,temperature minus lgbm merged,-18.287037037037038,-26.15740740740741,-11.574074074074076
+kelmarsh,falling,lgbm per sensor minus lgbm merged,-22.916666666666668,-31.944444444444446,-16.666666666666664
+kelmarsh,falling,lgbm per sensor minus temperature,-4.629629629629631,-8.333333333333334,-0.2314814814814825
+kelmarsh,offset,temperature minus lgbm merged,21.759259259259256,13.657407407407407,30.09259259259259
+kelmarsh,offset,lgbm per sensor minus lgbm merged,23.84259259259259,14.35185185185186,33.10185185185185
+kelmarsh,offset,lgbm per sensor minus temperature,2.083333333333337,-0.694444444444442,4.1666666666666625
+kelmarsh,stuck,temperature minus lgbm merged,-9.027777777777779,-16.666666666666668,0.0
+kelmarsh,stuck,lgbm per sensor minus lgbm merged,-7.638888888888895,-19.444444444444446,4.861111111111116
+kelmarsh,stuck,lgbm per sensor minus temperature,1.388888888888884,-4.166666666666669,7.638888888888884
+towie,one,temperature minus lgbm merged,35.26077097505669,24.943310657596374,44.78458049886621
+towie,one,lgbm per sensor minus lgbm merged,48.63945578231292,40.36281179138322,56.23866213151929
+towie,one,lgbm per sensor minus temperature,13.378684807256235,8.390022675736963,18.48072562358277
+towie,three,temperature minus lgbm merged,42.51700680272109,34.69104308390022,50.0
+towie,three,lgbm per sensor minus lgbm merged,53.40136054421769,47.1655328798186,59.29705215419501
+towie,three,lgbm per sensor minus temperature,10.8843537414966,6.916099773242634,15.41950113378685
+towie,accelerating,temperature minus lgbm merged,29.478458049886626,19.387755102040817,38.54875283446712
+towie,accelerating,lgbm per sensor minus lgbm merged,41.72335600907029,32.87981859410431,49.435941043083915
+towie,accelerating,lgbm per sensor minus temperature,12.244897959183664,5.895691609977327,18.48072562358276
+towie,on and off,temperature minus lgbm merged,20.52154195011338,10.204081632653061,29.818594104308392
+towie,on and off,lgbm per sensor minus lgbm merged,31.74603174603175,22.675736961451253,39.569160997732425
+towie,on and off,lgbm per sensor minus temperature,11.22448979591837,5.555555555555553,16.666666666666664
+towie,with load,temperature minus lgbm merged,14.965986394557824,4.308390022675734,24.829931972789115
+towie,with load,lgbm per sensor minus lgbm merged,20.068027210884352,12.925170068027212,26.30668934240364
+towie,with load,lgbm per sensor minus temperature,5.1020408163265305,-0.56689342403628,10.66043083900228
+towie,falling,temperature minus lgbm merged,-10.54421768707483,-21.088435374149658,0.6802721088435382
+towie,falling,lgbm per sensor minus lgbm merged,-15.07936507936508,-23.46938775510204,-6.119614512471644
+towie,falling,lgbm per sensor minus temperature,-4.53514739229025,-10.317460317460316,0.9070294784580492
+towie,offset,temperature minus lgbm merged,40.02267573696145,32.53968253968254,46.93877551020408
+towie,offset,lgbm per sensor minus lgbm merged,48.63945578231292,41.49659863945578,55.55555555555556
+towie,offset,lgbm per sensor minus temperature,8.616780045351469,5.555555555555558,11.678004535147402
+towie,stuck,temperature minus lgbm merged,-6.122448979591838,-16.666666666666668,4.081632653061224
+towie,stuck,lgbm per sensor minus lgbm merged,-6.122448979591838,-14.965986394557829,3.061224489795916
+towie,stuck,lgbm per sensor minus temperature,0.0,-5.4421768707483,5.1020408163265305

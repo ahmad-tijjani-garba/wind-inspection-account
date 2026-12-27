@@ -1,0 +1,7 @@
+kind,sham,sets,below05,below01
+sensor,random turbine and date,1000,0.04,0.004
+sensor,"real turbine, random date",1000,0.03,0.003
+causal,random turbine and date,1000,0.041,0.008
+causal,"real turbine, random date",1000,0.042,0.01
+message,random turbine and date,1000,0.033,0.005
+message,"real turbine, random date",1000,0.066,0.017

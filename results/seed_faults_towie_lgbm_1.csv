@@ -1,0 +1,457 @@
+farm,det,seed,policy,fault,turbine,detected
+towie,lgbm,1,static,0,0,1
+towie,lgbm,1,static,1,0,1
+towie,lgbm,1,static,2,0,1
+towie,lgbm,1,static,3,0,1
+towie,lgbm,1,static,4,0,1
+towie,lgbm,1,static,5,0,1
+towie,lgbm,1,static,6,1,0
+towie,lgbm,1,static,7,1,1
+towie,lgbm,1,static,8,1,1
+towie,lgbm,1,static,9,1,1
+towie,lgbm,1,static,10,2,0
+towie,lgbm,1,static,11,2,1
+towie,lgbm,1,static,12,2,1
+towie,lgbm,1,static,13,2,1
+towie,lgbm,1,static,14,2,1
+towie,lgbm,1,static,15,2,1
+towie,lgbm,1,static,16,2,1
+towie,lgbm,1,static,17,3,1
+towie,lgbm,1,static,18,3,1
+towie,lgbm,1,static,19,3,1
+towie,lgbm,1,static,20,3,1
+towie,lgbm,1,static,21,3,1
+towie,lgbm,1,static,22,3,1
+towie,lgbm,1,static,23,3,1
+towie,lgbm,1,static,24,4,1
+towie,lgbm,1,static,25,4,1
+towie,lgbm,1,static,26,4,1
+towie,lgbm,1,static,27,4,1
+towie,lgbm,1,static,28,4,1
+towie,lgbm,1,static,29,5,1
+towie,lgbm,1,static,30,5,1
+towie,lgbm,1,static,31,5,1
+towie,lgbm,1,static,32,5,0
+towie,lgbm,1,static,33,5,1
+towie,lgbm,1,static,34,6,1
+towie,lgbm,1,static,35,6,1
+towie,lgbm,1,static,36,6,1
+towie,lgbm,1,static,37,6,1
+towie,lgbm,1,static,38,6,1
+towie,lgbm,1,static,39,6,1
+towie,lgbm,1,static,40,6,1
+towie,lgbm,1,static,41,6,1
+towie,lgbm,1,static,42,6,1
+towie,lgbm,1,static,43,7,1
+towie,lgbm,1,static,44,7,1
+towie,lgbm,1,static,45,7,0
+towie,lgbm,1,static,46,7,1
+towie,lgbm,1,static,47,7,1
+towie,lgbm,1,static,48,7,0
+towie,lgbm,1,static,49,7,1
+towie,lgbm,1,static,50,8,1
+towie,lgbm,1,static,51,8,1
+towie,lgbm,1,static,52,8,1
+towie,lgbm,1,static,53,8,1
+towie,lgbm,1,static,54,8,1
+towie,lgbm,1,static,55,9,1
+towie,lgbm,1,static,56,9,0
+towie,lgbm,1,static,57,9,1
+towie,lgbm,1,static,58,9,1
+towie,lgbm,1,static,59,9,1
+towie,lgbm,1,static,60,9,1
+towie,lgbm,1,static,61,10,0
+towie,lgbm,1,static,62,10,1
+towie,lgbm,1,static,63,10,1
+towie,lgbm,1,static,64,10,1
+towie,lgbm,1,static,65,10,1
+towie,lgbm,1,static,66,11,1
+towie,lgbm,1,static,67,11,1
+towie,lgbm,1,static,68,11,1
+towie,lgbm,1,static,69,11,1
+towie,lgbm,1,static,70,11,1
+towie,lgbm,1,static,71,12,1
+towie,lgbm,1,static,72,12,1
+towie,lgbm,1,static,73,12,1
+towie,lgbm,1,static,74,12,1
+towie,lgbm,1,static,75,13,1
+towie,lgbm,1,static,76,13,1
+towie,lgbm,1,static,77,13,1
+towie,lgbm,1,static,78,13,1
+towie,lgbm,1,static,79,14,0
+towie,lgbm,1,static,80,14,1
+towie,lgbm,1,static,81,14,1
+towie,lgbm,1,static,82,15,1
+towie,lgbm,1,static,83,15,1
+towie,lgbm,1,static,84,15,1
+towie,lgbm,1,static,85,15,1
+towie,lgbm,1,static,86,16,1
+towie,lgbm,1,static,87,16,0
+towie,lgbm,1,static,88,16,0
+towie,lgbm,1,static,89,16,1
+towie,lgbm,1,static,90,16,1
+towie,lgbm,1,static,91,16,1
+towie,lgbm,1,static,92,16,1
+towie,lgbm,1,static,93,17,1
+towie,lgbm,1,static,94,17,1
+towie,lgbm,1,static,95,17,1
+towie,lgbm,1,static,96,17,1
+towie,lgbm,1,static,97,17,1
+towie,lgbm,1,static,98,18,1
+towie,lgbm,1,static,99,18,1
+towie,lgbm,1,static,100,18,1
+towie,lgbm,1,static,101,19,1
+towie,lgbm,1,static,102,19,1
+towie,lgbm,1,static,103,19,1
+towie,lgbm,1,static,104,19,1
+towie,lgbm,1,static,105,19,1
+towie,lgbm,1,static,106,20,1
+towie,lgbm,1,static,107,20,1
+towie,lgbm,1,static,108,20,1
+towie,lgbm,1,static,109,20,1
+towie,lgbm,1,static,110,20,1
+towie,lgbm,1,static,111,20,1
+towie,lgbm,1,static,112,20,1
+towie,lgbm,1,static,113,20,1
+towie,lgbm,1,rolling,0,0,1
+towie,lgbm,1,rolling,1,0,1
+towie,lgbm,1,rolling,2,0,0
+towie,lgbm,1,rolling,3,0,0
+towie,lgbm,1,rolling,4,0,0
+towie,lgbm,1,rolling,5,0,0
+towie,lgbm,1,rolling,6,1,0
+towie,lgbm,1,rolling,7,1,0
+towie,lgbm,1,rolling,8,1,0
+towie,lgbm,1,rolling,9,1,0
+towie,lgbm,1,rolling,10,2,0
+towie,lgbm,1,rolling,11,2,1
+towie,lgbm,1,rolling,12,2,0
+towie,lgbm,1,rolling,13,2,0
+towie,lgbm,1,rolling,14,2,0
+towie,lgbm,1,rolling,15,2,0
+towie,lgbm,1,rolling,16,2,0
+towie,lgbm,1,rolling,17,3,1
+towie,lgbm,1,rolling,18,3,0
+towie,lgbm,1,rolling,19,3,0
+towie,lgbm,1,rolling,20,3,1
+towie,lgbm,1,rolling,21,3,0
+towie,lgbm,1,rolling,22,3,0
+towie,lgbm,1,rolling,23,3,0
+towie,lgbm,1,rolling,24,4,0
+towie,lgbm,1,rolling,25,4,1
+towie,lgbm,1,rolling,26,4,0
+towie,lgbm,1,rolling,27,4,0
+towie,lgbm,1,rolling,28,4,0
+towie,lgbm,1,rolling,29,5,1
+towie,lgbm,1,rolling,30,5,0
+towie,lgbm,1,rolling,31,5,0
+towie,lgbm,1,rolling,32,5,0
+towie,lgbm,1,rolling,33,5,0
+towie,lgbm,1,rolling,34,6,1
+towie,lgbm,1,rolling,35,6,1
+towie,lgbm,1,rolling,36,6,0
+towie,lgbm,1,rolling,37,6,0
+towie,lgbm,1,rolling,38,6,0
+towie,lgbm,1,rolling,39,6,0
+towie,lgbm,1,rolling,40,6,0
+towie,lgbm,1,rolling,41,6,0
+towie,lgbm,1,rolling,42,6,0
+towie,lgbm,1,rolling,43,7,1
+towie,lgbm,1,rolling,44,7,0
+towie,lgbm,1,rolling,45,7,0
+towie,lgbm,1,rolling,46,7,0
+towie,lgbm,1,rolling,47,7,0
+towie,lgbm,1,rolling,48,7,0
+towie,lgbm,1,rolling,49,7,0
+towie,lgbm,1,rolling,50,8,1
+towie,lgbm,1,rolling,51,8,0
+towie,lgbm,1,rolling,52,8,0
+towie,lgbm,1,rolling,53,8,0
+towie,lgbm,1,rolling,54,8,0
+towie,lgbm,1,rolling,55,9,0
+towie,lgbm,1,rolling,56,9,0
+towie,lgbm,1,rolling,57,9,0
+towie,lgbm,1,rolling,58,9,1
+towie,lgbm,1,rolling,59,9,0
+towie,lgbm,1,rolling,60,9,0
+towie,lgbm,1,rolling,61,10,0
+towie,lgbm,1,rolling,62,10,0
+towie,lgbm,1,rolling,63,10,0
+towie,lgbm,1,rolling,64,10,0
+towie,lgbm,1,rolling,65,10,0
+towie,lgbm,1,rolling,66,11,0
+towie,lgbm,1,rolling,67,11,0
+towie,lgbm,1,rolling,68,11,0
+towie,lgbm,1,rolling,69,11,0
+towie,lgbm,1,rolling,70,11,0
+towie,lgbm,1,rolling,71,12,0
+towie,lgbm,1,rolling,72,12,0
+towie,lgbm,1,rolling,73,12,0
+towie,lgbm,1,rolling,74,12,0
+towie,lgbm,1,rolling,75,13,0
+towie,lgbm,1,rolling,76,13,0
+towie,lgbm,1,rolling,77,13,0
+towie,lgbm,1,rolling,78,13,0
+towie,lgbm,1,rolling,79,14,0
+towie,lgbm,1,rolling,80,14,0
+towie,lgbm,1,rolling,81,14,0
+towie,lgbm,1,rolling,82,15,1
+towie,lgbm,1,rolling,83,15,0
+towie,lgbm,1,rolling,84,15,1
+towie,lgbm,1,rolling,85,15,0
+towie,lgbm,1,rolling,86,16,0
+towie,lgbm,1,rolling,87,16,0
+towie,lgbm,1,rolling,88,16,0
+towie,lgbm,1,rolling,89,16,0
+towie,lgbm,1,rolling,90,16,1
+towie,lgbm,1,rolling,91,16,0
+towie,lgbm,1,rolling,92,16,0
+towie,lgbm,1,rolling,93,17,0
+towie,lgbm,1,rolling,94,17,0
+towie,lgbm,1,rolling,95,17,0
+towie,lgbm,1,rolling,96,17,0
+towie,lgbm,1,rolling,97,17,1
+towie,lgbm,1,rolling,98,18,1
+towie,lgbm,1,rolling,99,18,1
+towie,lgbm,1,rolling,100,18,1
+towie,lgbm,1,rolling,101,19,0
+towie,lgbm,1,rolling,102,19,0
+towie,lgbm,1,rolling,103,19,0
+towie,lgbm,1,rolling,104,19,0
+towie,lgbm,1,rolling,105,19,0
+towie,lgbm,1,rolling,106,20,0
+towie,lgbm,1,rolling,107,20,0
+towie,lgbm,1,rolling,108,20,0
+towie,lgbm,1,rolling,109,20,0
+towie,lgbm,1,rolling,110,20,0
+towie,lgbm,1,rolling,111,20,0
+towie,lgbm,1,rolling,112,20,0
+towie,lgbm,1,rolling,113,20,0
+towie,lgbm,1,repaired,0,0,1
+towie,lgbm,1,repaired,1,0,1
+towie,lgbm,1,repaired,2,0,0
+towie,lgbm,1,repaired,3,0,1
+towie,lgbm,1,repaired,4,0,0
+towie,lgbm,1,repaired,5,0,0
+towie,lgbm,1,repaired,6,1,0
+towie,lgbm,1,repaired,7,1,0
+towie,lgbm,1,repaired,8,1,0
+towie,lgbm,1,repaired,9,1,0
+towie,lgbm,1,repaired,10,2,0
+towie,lgbm,1,repaired,11,2,1
+towie,lgbm,1,repaired,12,2,0
+towie,lgbm,1,repaired,13,2,0
+towie,lgbm,1,repaired,14,2,0
+towie,lgbm,1,repaired,15,2,0
+towie,lgbm,1,repaired,16,2,0
+towie,lgbm,1,repaired,17,3,0
+towie,lgbm,1,repaired,18,3,0
+towie,lgbm,1,repaired,19,3,1
+towie,lgbm,1,repaired,20,3,1
+towie,lgbm,1,repaired,21,3,0
+towie,lgbm,1,repaired,22,3,0
+towie,lgbm,1,repaired,23,3,0
+towie,lgbm,1,repaired,24,4,0
+towie,lgbm,1,repaired,25,4,0
+towie,lgbm,1,repaired,26,4,1
+towie,lgbm,1,repaired,27,4,0
+towie,lgbm,1,repaired,28,4,0
+towie,lgbm,1,repaired,29,5,1
+towie,lgbm,1,repaired,30,5,0
+towie,lgbm,1,repaired,31,5,0
+towie,lgbm,1,repaired,32,5,0
+towie,lgbm,1,repaired,33,5,0
+towie,lgbm,1,repaired,34,6,1
+towie,lgbm,1,repaired,35,6,1
+towie,lgbm,1,repaired,36,6,0
+towie,lgbm,1,repaired,37,6,0
+towie,lgbm,1,repaired,38,6,0
+towie,lgbm,1,repaired,39,6,0
+towie,lgbm,1,repaired,40,6,1
+towie,lgbm,1,repaired,41,6,0
+towie,lgbm,1,repaired,42,6,0
+towie,lgbm,1,repaired,43,7,0
+towie,lgbm,1,repaired,44,7,1
+towie,lgbm,1,repaired,45,7,0
+towie,lgbm,1,repaired,46,7,0
+towie,lgbm,1,repaired,47,7,1
+towie,lgbm,1,repaired,48,7,0
+towie,lgbm,1,repaired,49,7,0
+towie,lgbm,1,repaired,50,8,0
+towie,lgbm,1,repaired,51,8,0
+towie,lgbm,1,repaired,52,8,0
+towie,lgbm,1,repaired,53,8,0
+towie,lgbm,1,repaired,54,8,0
+towie,lgbm,1,repaired,55,9,0
+towie,lgbm,1,repaired,56,9,0
+towie,lgbm,1,repaired,57,9,0
+towie,lgbm,1,repaired,58,9,1
+towie,lgbm,1,repaired,59,9,1
+towie,lgbm,1,repaired,60,9,0
+towie,lgbm,1,repaired,61,10,0
+towie,lgbm,1,repaired,62,10,0
+towie,lgbm,1,repaired,63,10,0
+towie,lgbm,1,repaired,64,10,0
+towie,lgbm,1,repaired,65,10,1
+towie,lgbm,1,repaired,66,11,0
+towie,lgbm,1,repaired,67,11,1
+towie,lgbm,1,repaired,68,11,0
+towie,lgbm,1,repaired,69,11,0
+towie,lgbm,1,repaired,70,11,0
+towie,lgbm,1,repaired,71,12,0
+towie,lgbm,1,repaired,72,12,0
+towie,lgbm,1,repaired,73,12,0
+towie,lgbm,1,repaired,74,12,0
+towie,lgbm,1,repaired,75,13,0
+towie,lgbm,1,repaired,76,13,0
+towie,lgbm,1,repaired,77,13,1
+towie,lgbm,1,repaired,78,13,0
+towie,lgbm,1,repaired,79,14,0
+towie,lgbm,1,repaired,80,14,1
+towie,lgbm,1,repaired,81,14,0
+towie,lgbm,1,repaired,82,15,0
+towie,lgbm,1,repaired,83,15,0
+towie,lgbm,1,repaired,84,15,1
+towie,lgbm,1,repaired,85,15,1
+towie,lgbm,1,repaired,86,16,0
+towie,lgbm,1,repaired,87,16,1
+towie,lgbm,1,repaired,88,16,0
+towie,lgbm,1,repaired,89,16,0
+towie,lgbm,1,repaired,90,16,1
+towie,lgbm,1,repaired,91,16,0
+towie,lgbm,1,repaired,92,16,1
+towie,lgbm,1,repaired,93,17,0
+towie,lgbm,1,repaired,94,17,0
+towie,lgbm,1,repaired,95,17,0
+towie,lgbm,1,repaired,96,17,0
+towie,lgbm,1,repaired,97,17,0
+towie,lgbm,1,repaired,98,18,1
+towie,lgbm,1,repaired,99,18,0
+towie,lgbm,1,repaired,100,18,0
+towie,lgbm,1,repaired,101,19,0
+towie,lgbm,1,repaired,102,19,1
+towie,lgbm,1,repaired,103,19,0
+towie,lgbm,1,repaired,104,19,1
+towie,lgbm,1,repaired,105,19,0
+towie,lgbm,1,repaired,106,20,0
+towie,lgbm,1,repaired,107,20,0
+towie,lgbm,1,repaired,108,20,0
+towie,lgbm,1,repaired,109,20,0
+towie,lgbm,1,repaired,110,20,0
+towie,lgbm,1,repaired,111,20,1
+towie,lgbm,1,repaired,112,20,0
+towie,lgbm,1,repaired,113,20,0
+towie,lgbm,1,"rolling, matched load",0,0,1
+towie,lgbm,1,"rolling, matched load",1,0,1
+towie,lgbm,1,"rolling, matched load",2,0,0
+towie,lgbm,1,"rolling, matched load",3,0,0
+towie,lgbm,1,"rolling, matched load",4,0,0
+towie,lgbm,1,"rolling, matched load",5,0,0
+towie,lgbm,1,"rolling, matched load",6,1,0
+towie,lgbm,1,"rolling, matched load",7,1,0
+towie,lgbm,1,"rolling, matched load",8,1,0
+towie,lgbm,1,"rolling, matched load",9,1,0
+towie,lgbm,1,"rolling, matched load",10,2,0
+towie,lgbm,1,"rolling, matched load",11,2,1
+towie,lgbm,1,"rolling, matched load",12,2,0
+towie,lgbm,1,"rolling, matched load",13,2,0
+towie,lgbm,1,"rolling, matched load",14,2,0
+towie,lgbm,1,"rolling, matched load",15,2,0
+towie,lgbm,1,"rolling, matched load",16,2,0
+towie,lgbm,1,"rolling, matched load",17,3,1
+towie,lgbm,1,"rolling, matched load",18,3,0
+towie,lgbm,1,"rolling, matched load",19,3,0
+towie,lgbm,1,"rolling, matched load",20,3,1
+towie,lgbm,1,"rolling, matched load",21,3,0
+towie,lgbm,1,"rolling, matched load",22,3,0
+towie,lgbm,1,"rolling, matched load",23,3,0
+towie,lgbm,1,"rolling, matched load",24,4,0
+towie,lgbm,1,"rolling, matched load",25,4,0
+towie,lgbm,1,"rolling, matched load",26,4,0
+towie,lgbm,1,"rolling, matched load",27,4,0
+towie,lgbm,1,"rolling, matched load",28,4,0
+towie,lgbm,1,"rolling, matched load",29,5,1
+towie,lgbm,1,"rolling, matched load",30,5,0
+towie,lgbm,1,"rolling, matched load",31,5,0
+towie,lgbm,1,"rolling, matched load",32,5,0
+towie,lgbm,1,"rolling, matched load",33,5,0
+towie,lgbm,1,"rolling, matched load",34,6,1
+towie,lgbm,1,"rolling, matched load",35,6,1
+towie,lgbm,1,"rolling, matched load",36,6,0
+towie,lgbm,1,"rolling, matched load",37,6,0
+towie,lgbm,1,"rolling, matched load",38,6,0
+towie,lgbm,1,"rolling, matched load",39,6,0
+towie,lgbm,1,"rolling, matched load",40,6,0
+towie,lgbm,1,"rolling, matched load",41,6,0
+towie,lgbm,1,"rolling, matched load",42,6,0
+towie,lgbm,1,"rolling, matched load",43,7,1
+towie,lgbm,1,"rolling, matched load",44,7,0
+towie,lgbm,1,"rolling, matched load",45,7,0
+towie,lgbm,1,"rolling, matched load",46,7,0
+towie,lgbm,1,"rolling, matched load",47,7,0
+towie,lgbm,1,"rolling, matched load",48,7,0
+towie,lgbm,1,"rolling, matched load",49,7,0
+towie,lgbm,1,"rolling, matched load",50,8,1
+towie,lgbm,1,"rolling, matched load",51,8,0
+towie,lgbm,1,"rolling, matched load",52,8,0
+towie,lgbm,1,"rolling, matched load",53,8,0
+towie,lgbm,1,"rolling, matched load",54,8,0
+towie,lgbm,1,"rolling, matched load",55,9,0
+towie,lgbm,1,"rolling, matched load",56,9,0
+towie,lgbm,1,"rolling, matched load",57,9,0
+towie,lgbm,1,"rolling, matched load",58,9,1
+towie,lgbm,1,"rolling, matched load",59,9,0
+towie,lgbm,1,"rolling, matched load",60,9,0
+towie,lgbm,1,"rolling, matched load",61,10,0
+towie,lgbm,1,"rolling, matched load",62,10,0
+towie,lgbm,1,"rolling, matched load",63,10,0
+towie,lgbm,1,"rolling, matched load",64,10,0
+towie,lgbm,1,"rolling, matched load",65,10,0
+towie,lgbm,1,"rolling, matched load",66,11,0
+towie,lgbm,1,"rolling, matched load",67,11,0
+towie,lgbm,1,"rolling, matched load",68,11,0
+towie,lgbm,1,"rolling, matched load",69,11,0
+towie,lgbm,1,"rolling, matched load",70,11,0
+towie,lgbm,1,"rolling, matched load",71,12,0
+towie,lgbm,1,"rolling, matched load",72,12,0
+towie,lgbm,1,"rolling, matched load",73,12,0
+towie,lgbm,1,"rolling, matched load",74,12,0
+towie,lgbm,1,"rolling, matched load",75,13,0
+towie,lgbm,1,"rolling, matched load",76,13,0
+towie,lgbm,1,"rolling, matched load",77,13,0
+towie,lgbm,1,"rolling, matched load",78,13,0
+towie,lgbm,1,"rolling, matched load",79,14,0
+towie,lgbm,1,"rolling, matched load",80,14,0
+towie,lgbm,1,"rolling, matched load",81,14,0
+towie,lgbm,1,"rolling, matched load",82,15,1
+towie,lgbm,1,"rolling, matched load",83,15,0
+towie,lgbm,1,"rolling, matched load",84,15,1
+towie,lgbm,1,"rolling, matched load",85,15,0
+towie,lgbm,1,"rolling, matched load",86,16,0
+towie,lgbm,1,"rolling, matched load",87,16,0
+towie,lgbm,1,"rolling, matched load",88,16,0
+towie,lgbm,1,"rolling, matched load",89,16,0
+towie,lgbm,1,"rolling, matched load",90,16,1
+towie,lgbm,1,"rolling, matched load",91,16,0
+towie,lgbm,1,"rolling, matched load",92,16,0
+towie,lgbm,1,"rolling, matched load",93,17,0
+towie,lgbm,1,"rolling, matched load",94,17,0
+towie,lgbm,1,"rolling, matched load",95,17,0
+towie,lgbm,1,"rolling, matched load",96,17,0
+towie,lgbm,1,"rolling, matched load",97,17,1
+towie,lgbm,1,"rolling, matched load",98,18,1
+towie,lgbm,1,"rolling, matched load",99,18,1
+towie,lgbm,1,"rolling, matched load",100,18,0
+towie,lgbm,1,"rolling, matched load",101,19,0
+towie,lgbm,1,"rolling, matched load",102,19,0
+towie,lgbm,1,"rolling, matched load",103,19,0
+towie,lgbm,1,"rolling, matched load",104,19,0
+towie,lgbm,1,"rolling, matched load",105,19,0
+towie,lgbm,1,"rolling, matched load",106,20,0
+towie,lgbm,1,"rolling, matched load",107,20,0
+towie,lgbm,1,"rolling, matched load",108,20,0
+towie,lgbm,1,"rolling, matched load",109,20,0
+towie,lgbm,1,"rolling, matched load",110,20,0
+towie,lgbm,1,"rolling, matched load",111,20,0
+towie,lgbm,1,"rolling, matched load",112,20,0
+towie,lgbm,1,"rolling, matched load",113,20,0

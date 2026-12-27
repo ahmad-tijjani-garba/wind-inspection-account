@@ -1,0 +1,38 @@
+case,asset,fault,text,days,a,z,score,top,farm
+68,A11,True,Transformer failure,14,0,13,0.7668367346938776,0,A
+22,A21,True,Hydraulic group,8,0,7,0.7303571428571429,12,A
+72,A21,True,Gearbox failure,8,3,10,0.15892857142857142,19,A
+73,A0,True,Hydraulic group,8,3,10,0.8919642857142858,8,A
+0,A0,True,Generator bearing failure,15,2,16,0.9114285714285713,18,A
+26,A0,True,Hydraulic group,8,0,7,0.0125,21,A
+40,A10,True,Generator bearing failure,32,1,32,0.5404017857142858,8,A
+42,A10,True,Hydraulic group,8,0,7,0.5517857142857143,18,A
+10,A10,True,Gearbox failure,8,2,9,0.06785714285714287,6,A
+45,A13,True,Hydraulic group,8,3,10,0.8169642857142857,12,A
+84,A13,True,Hydraulic group,8,2,9,0.5196428571428572,7,A
+25,A11,False,nan,13,0,12,0.5983516483516483,21,A
+69,A11,False,nan,15,1,15,0.20238095238095238,12,A
+13,A21,False,nan,21,3,23,0.5639455782312925,12,A
+24,A0,False,nan,14,3,16,0.6066326530612244,22,A
+3,A10,False,nan,21,0,20,0.6442176870748301,3,A
+17,A10,False,nan,14,2,15,0.28826530612244905,18,A
+38,A13,False,nan,14,3,16,0.4086734693877551,8,A
+71,A0,False,nan,15,1,15,0.4438095238095239,0,A
+14,A13,False,nan,8,2,9,0.8589285714285715,8,A
+92,A11,False,nan,10,1,10,0.7614285714285713,21,A
+51,A21,True,Gearbox bearings damaged,12,2,13,0.3410714285714285,19,A
+34,B14,True,high temperature in transformer cell,23,0,22,0.5242236024844721,17,B
+7,B13,True,high temperature in transformer cell,32,1,32,0.7839285714285713,20,B
+53,B6,True,Rotor Bearing 2 - Damage,42,0,41,0.8586734693877551,16,B
+27,B7,True,Turbine is stopped due to a main bearing damage,62,2,63,0.8488779803646563,23,B
+19,B11,True,high temperature in transformer cell,21,1,21,0.9534013605442178,17,B
+77,B12,True,Turbine is in standstill since 01.08 due to rotorbearing damage.,61,3,63,0.7442622950819672,22,B
+83,B2,False,nan,92,2,93,0.5156832298136645,3,B
+52,B14,False,nan,15,1,15,0.3214285714285714,0,B
+21,B0,False,nan,10,0,9,0.33714285714285713,15,B
+2,B13,False,nan,14,1,14,1.0,2,B
+23,B6,False,nan,10,0,9,0.9528571428571428,15,B
+87,B7,False,nan,17,1,17,0.8970588235294118,23,B
+74,B11,False,nan,14,2,15,0.768877551020408,17,B
+86,B12,False,nan,14,1,14,0.6321428571428571,22,B
+82,B5,False,nan,13,3,15,0.31813186813186817,17,B

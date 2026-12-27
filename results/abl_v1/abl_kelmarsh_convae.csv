@@ -1,0 +1,41 @@
+farm,det,rep,f,policy,inspections,recall
+kelmarsh,convae,0,1.0,account,199,0.20833333333333334
+kelmarsh,convae,0,1.0,"account, no fleet median",199,0.2361111111111111
+kelmarsh,convae,0,1.0,"weekly threshold, same evidence, eta=0.3",199,0.18055555555555555
+kelmarsh,convae,0,1.0,"weekly threshold, same evidence, eta=1.0",199,0.2222222222222222
+kelmarsh,convae,0,1.1,account,199,0.2777777777777778
+kelmarsh,convae,0,1.1,"account, no fleet median",199,0.3194444444444444
+kelmarsh,convae,0,1.1,"weekly threshold, same evidence, eta=0.3",200,0.2361111111111111
+kelmarsh,convae,0,1.1,"weekly threshold, same evidence, eta=1.0",199,0.25
+kelmarsh,convae,0,1.25,account,199,0.4444444444444444
+kelmarsh,convae,0,1.25,"account, no fleet median",199,0.4583333333333333
+kelmarsh,convae,0,1.25,"weekly threshold, same evidence, eta=0.3",199,0.3333333333333333
+kelmarsh,convae,0,1.25,"weekly threshold, same evidence, eta=1.0",200,0.4166666666666667
+kelmarsh,convae,0,1.5,account,199,0.6111111111111112
+kelmarsh,convae,0,1.5,"account, no fleet median",199,0.6111111111111112
+kelmarsh,convae,0,1.5,"weekly threshold, same evidence, eta=0.3",198,0.6388888888888888
+kelmarsh,convae,0,1.5,"weekly threshold, same evidence, eta=1.0",200,0.6527777777777778
+kelmarsh,convae,0,2.0,account,198,0.7777777777777778
+kelmarsh,convae,0,2.0,"account, no fleet median",199,0.8055555555555556
+kelmarsh,convae,0,2.0,"weekly threshold, same evidence, eta=0.3",198,0.9444444444444444
+kelmarsh,convae,0,2.0,"weekly threshold, same evidence, eta=1.0",198,0.9444444444444444
+kelmarsh,convae,1,1.0,account,199,0.2222222222222222
+kelmarsh,convae,1,1.0,"account, no fleet median",199,0.2222222222222222
+kelmarsh,convae,1,1.0,"weekly threshold, same evidence, eta=0.3",199,0.20833333333333334
+kelmarsh,convae,1,1.0,"weekly threshold, same evidence, eta=1.0",199,0.2222222222222222
+kelmarsh,convae,1,1.1,account,199,0.3194444444444444
+kelmarsh,convae,1,1.1,"account, no fleet median",199,0.3333333333333333
+kelmarsh,convae,1,1.1,"weekly threshold, same evidence, eta=0.3",199,0.2361111111111111
+kelmarsh,convae,1,1.1,"weekly threshold, same evidence, eta=1.0",199,0.2361111111111111
+kelmarsh,convae,1,1.25,account,199,0.5
+kelmarsh,convae,1,1.25,"account, no fleet median",199,0.4583333333333333
+kelmarsh,convae,1,1.25,"weekly threshold, same evidence, eta=0.3",199,0.3611111111111111
+kelmarsh,convae,1,1.25,"weekly threshold, same evidence, eta=1.0",198,0.4027777777777778
+kelmarsh,convae,1,1.5,account,199,0.625
+kelmarsh,convae,1,1.5,"account, no fleet median",199,0.6805555555555556
+kelmarsh,convae,1,1.5,"weekly threshold, same evidence, eta=0.3",198,0.5972222222222222
+kelmarsh,convae,1,1.5,"weekly threshold, same evidence, eta=1.0",199,0.625
+kelmarsh,convae,1,2.0,account,199,0.7777777777777778
+kelmarsh,convae,1,2.0,"account, no fleet median",199,0.8611111111111112
+kelmarsh,convae,1,2.0,"weekly threshold, same evidence, eta=0.3",199,0.9027777777777778
+kelmarsh,convae,1,2.0,"weekly threshold, same evidence, eta=1.0",199,0.9305555555555556

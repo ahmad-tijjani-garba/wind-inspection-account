@@ -1,0 +1,59 @@
+case,asset,fault,text,days,a,z,score,top,sensor
+55,50,True,Harting plug Nacelle/HUB damaged + NCR20_HUB: Wiring blade control system,18,2,19,0.42777777777777776,39,Hydraulic oil tank temperature 1
+81,38,True,"Converter Failure from 17.11 12:30 - 18.11. 13:57, Fuse Filter Supply ",3,1,3,0.08578431372549021,37,Temperature cooling air exit
+47,21,True,"Failure due to Rotorbrake and Hydraulic problemes - Hydraulic pump A disabeld, 2h later turbine back in production - Analysis indicates a longer anomaly in temp_hydraulic_oil_tank_1_average until 15.01.2024 which is neither confirmed nor refuted.",5,0,4,1.0,40,Hydraulic oil tank temperature 2
+12,2,True,"10115 : Oil level error, two-pump mode + Oil Leakage Gear Oil Supply + 12019: Rotor brake B cannot be closed + P20_yaw carbon brush damaged",23,0,22,0.9774436090225563,64,Temperature of stator winding W1
+4,34,True,23020 : Axis 3 not ready-to-operate,20,3,22,0.7810077519379843,7,Water temperature flow TT1
+18,34,True,We had some failures (störung 24VAC Versorgung Rotorbremse) on the 16th in the afternoon. From 17th onwards a longer standstill where we don't know the root cause to. ,4,2,5,0.5797101449275363,72,Cooling water temp. generator inlet 1
+28,52,True,P20_spinner_carbonbrush defekt + P20_Accumulators_hydraulic system,21,1,21,0.9098639455782314,55,Axis 1 Rotor bearing inner ring temperature
+39,52,True,15004 : Safety chain relay open + 93005 : Gear oil cooler bypass valve,6,2,7,0.40298507462686567,55,Axis 1 Rotor bearing inner ring temperature
+66,12,True,"Pitchfailure - defect Beckhoffcard, Axis 2, rectified on 23/01 - Anomalie liegt aber länger an als der Fehler, Batterien waren ok",6,0,6,0.7055137844611528,45,Axis 2 Motor temperature PT100
+15,12,True,Randomn small failures regarding pitch resulting in a longer standstill due to a defect pitch encoder (26/02),18,2,19,0.9392764857881137,45,Axis 2 Motor temperature PT100
+78,15,True,P20_Grounding role brake disc + P20_cover-lightning-main-cabinet-hub,3,0,2,0.8295165394402035,44,Axis 1 Motor temperature PT100
+79,16,True,Communication fault BK1120 in NC300,3,1,3,0.9389312977099236,38,Outside temperature
+30,16,True,Pitch failure - defect fan on pitch motor,8,0,22,0.2217153284671533,65,Temperature of stator winding W2
+33,43,True,P20_Blade3_Grease Collector missing,18,2,22,1.0,47,Gearbox oil temperature 1
+11,43,True,P20_DGUV-v3 RCD 28F1 NC310 defective + 0 : P20_Blades_Cabinet Caps missing,18,0,21,0.7450980392156863,47,Gearbox oil temperature 1
+44,44,True,Valve in water cooling system was left in wrong position after maintenance actions on 05-08-2020,66,1,66,0.8494949494949494,0,Board temperature
+49,33,True,Failure 2023-04-05 03:30 - defective coupling between gear oil pump and motor,5,3,7,0.3314285714285714,34,Generator temperature 1 cooling air inlet
+31,35,True,Communication and Pitchfailure - slip ring and Beckhoff card,5,2,9,1.0,53,Oil temperature 2 main transformer
+67,35,True,Turbine has some issues with overpressure on the main transformer,59,1,59,0.9319541375872381,53,Oil temperature 2 main transformer
+9,55,True,PENDING19_PREV_YAW_Grease pump defective,22,3,24,0.9603554340396445,37,Temperature cooling air exit
+91,42,True,23020 : Axis 3 not ready-to-operate,21,1,21,0.6803751803751804,0,Board temperature
+5,32,True,WEC in failure - current measurement own consumption,4,1,4,0.8973880597014926,75,Cooling water temp. generator outlet 2
+90,56,True,COMMUNICATION FAULT BK1120 IN NC300 A2,13,2,14,0.8340987370838117,43,Axis3 Motor temperature KTY84
+70,23,True,"21002 : Axis 1 DC-link voltage low, batt",21,0,20,0.3130774697938876,40,Hydraulic oil tank temperature 2
+35,53,True,"Turbine had several short standstills (max 8min) with failure ""Schwingungen Umrichter Drehmomenten Level 1""",7,2,8,0.5766710353866318,71,Electrical cabinet temperature 3/4
+16,53,True,WEC in failure - hub battery charger defect,5,0,14,0.4209677419354839,54,Temperature platform TBC200
+76,53,True,WEC in failure with pitch battery issues - rewiring,2,2,3,0.907258064516129,54,Temperature platform TBC200
+8,50,False,nan,14,0,13,0.9669117647058824,40,Hydraulic oil tank temperature 2
+85,14,False,nan,11,0,10,0.577922077922078,9,Temperature Axis 2
+6,38,False,nan,15,0,14,0.09666666666666666,37,Temperature cooling air exit
+62,21,False,nan,8,0,7,0.22571942446043164,39,Hydraulic oil tank temperature 1
+36,2,False,nan,14,1,14,0.7620760534429599,64,Temperature of stator winding W1
+56,34,False,nan,13,0,13,0.998108448928121,34,Generator temperature 1 cooling air inlet
+94,34,False,nan,11,2,12,0.4246753246753247,6,Nacelle outside temperature
+54,52,False,nan,12,3,14,0.2130952380952381,0,Board temperature
+43,52,False,nan,14,3,16,0.8237410071942445,55,Axis 1 Rotor bearing inner ring temperature
+50,12,False,nan,15,3,17,0.003007518796992481,37,Temperature cooling air exit
+64,15,False,nan,11,0,10,0.8478260869565216,39,Hydraulic oil tank temperature 1
+46,16,False,nan,14,0,13,0.5346938775510204,0,Board temperature
+65,16,False,nan,15,3,17,0.36589147286821705,39,Hydraulic oil tank temperature 1
+61,43,False,nan,14,3,17,1.0,71,Electrical cabinet temperature 3/4
+93,43,False,nan,23,1,23,0.8712769599452238,71,Electrical cabinet temperature 3/4
+75,44,False,nan,19,3,22,0.5011278195488721,0,Board temperature
+41,33,False,nan,28,1,28,0.9776785714285713,48,Gearbox oil temperature 2
+58,35,False,nan,11,3,13,0.1864631718646317,33,Converter cabinet temperature
+48,35,False,nan,14,2,15,0.3534115138592751,64,Temperature of stator winding W1
+88,55,False,nan,15,1,15,0.20451127819548864,37,Temperature cooling air exit
+57,55,False,nan,13,3,15,0.134902411021814,2,Generator cooling air temperature B
+32,42,False,nan,14,0,13,0.8705692803437162,50,Gearbox oil inlet temperature 1
+89,5,False,nan,14,0,13,0.35153061224489796,14,Temperature 1 planetary bearing B1
+59,32,False,nan,15,0,14,0.9333333333333335,75,Cooling water temp. generator outlet 2
+63,56,False,nan,11,1,11,1.0,43,Axis3 Motor temperature KTY84
+80,23,False,nan,15,0,14,0.13489583333333333,5,Electrical cabinet ambient temperature
+37,23,False,nan,13,2,14,0.8441814595660749,44,Axis 1 Motor temperature PT100
+29,13,False,nan,15,1,15,0.31407407407407406,0,Board temperature
+1,53,False,nan,12,1,12,0.34077380952380953,71,Electrical cabinet temperature 3/4
+20,53,False,nan,11,2,12,0.8494783904619971,43,Axis3 Motor temperature KTY84
+60,53,False,nan,12,3,14,0.6392857142857143,42,Axis2 Motor temperature KTY84

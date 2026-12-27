@@ -1,0 +1,33 @@
+farm,det,seed,policy,fault,turbine,detected
+edp,lgbm,2,static,0,0,0
+edp,lgbm,2,static,1,1,1
+edp,lgbm,2,static,2,1,0
+edp,lgbm,2,static,3,2,0
+edp,lgbm,2,static,4,2,0
+edp,lgbm,2,static,5,2,0
+edp,lgbm,2,static,6,3,1
+edp,lgbm,2,static,7,3,0
+edp,lgbm,2,rolling,0,0,0
+edp,lgbm,2,rolling,1,1,1
+edp,lgbm,2,rolling,2,1,0
+edp,lgbm,2,rolling,3,2,0
+edp,lgbm,2,rolling,4,2,0
+edp,lgbm,2,rolling,5,2,0
+edp,lgbm,2,rolling,6,3,1
+edp,lgbm,2,rolling,7,3,0
+edp,lgbm,2,repaired,0,0,0
+edp,lgbm,2,repaired,1,1,1
+edp,lgbm,2,repaired,2,1,0
+edp,lgbm,2,repaired,3,2,0
+edp,lgbm,2,repaired,4,2,0
+edp,lgbm,2,repaired,5,2,0
+edp,lgbm,2,repaired,6,3,1
+edp,lgbm,2,repaired,7,3,0
+edp,lgbm,2,"rolling, matched load",0,0,0
+edp,lgbm,2,"rolling, matched load",1,1,1
+edp,lgbm,2,"rolling, matched load",2,1,0
+edp,lgbm,2,"rolling, matched load",3,2,0
+edp,lgbm,2,"rolling, matched load",4,2,0
+edp,lgbm,2,"rolling, matched load",5,2,0
+edp,lgbm,2,"rolling, matched load",6,3,1
+edp,lgbm,2,"rolling, matched load",7,3,0

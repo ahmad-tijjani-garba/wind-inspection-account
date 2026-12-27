@@ -1,0 +1,93 @@
+farm,det,seed,policy,fault,turbine,detected
+kelmarsh,lgbm,0,static,0,0,0
+kelmarsh,lgbm,0,static,1,0,1
+kelmarsh,lgbm,0,static,2,1,0
+kelmarsh,lgbm,0,static,3,2,0
+kelmarsh,lgbm,0,static,4,2,1
+kelmarsh,lgbm,0,static,5,2,1
+kelmarsh,lgbm,0,static,6,3,1
+kelmarsh,lgbm,0,static,7,3,1
+kelmarsh,lgbm,0,static,8,3,1
+kelmarsh,lgbm,0,static,9,3,1
+kelmarsh,lgbm,0,static,10,3,1
+kelmarsh,lgbm,0,static,11,3,1
+kelmarsh,lgbm,0,static,12,4,0
+kelmarsh,lgbm,0,static,13,4,0
+kelmarsh,lgbm,0,static,14,4,1
+kelmarsh,lgbm,0,static,15,4,1
+kelmarsh,lgbm,0,static,16,4,0
+kelmarsh,lgbm,0,static,17,5,0
+kelmarsh,lgbm,0,static,18,5,0
+kelmarsh,lgbm,0,static,19,5,1
+kelmarsh,lgbm,0,static,20,5,0
+kelmarsh,lgbm,0,static,21,5,1
+kelmarsh,lgbm,0,static,22,5,1
+kelmarsh,lgbm,0,rolling,0,0,0
+kelmarsh,lgbm,0,rolling,1,0,0
+kelmarsh,lgbm,0,rolling,2,1,0
+kelmarsh,lgbm,0,rolling,3,2,0
+kelmarsh,lgbm,0,rolling,4,2,0
+kelmarsh,lgbm,0,rolling,5,2,1
+kelmarsh,lgbm,0,rolling,6,3,0
+kelmarsh,lgbm,0,rolling,7,3,1
+kelmarsh,lgbm,0,rolling,8,3,0
+kelmarsh,lgbm,0,rolling,9,3,1
+kelmarsh,lgbm,0,rolling,10,3,1
+kelmarsh,lgbm,0,rolling,11,3,1
+kelmarsh,lgbm,0,rolling,12,4,0
+kelmarsh,lgbm,0,rolling,13,4,0
+kelmarsh,lgbm,0,rolling,14,4,1
+kelmarsh,lgbm,0,rolling,15,4,0
+kelmarsh,lgbm,0,rolling,16,4,0
+kelmarsh,lgbm,0,rolling,17,5,0
+kelmarsh,lgbm,0,rolling,18,5,0
+kelmarsh,lgbm,0,rolling,19,5,0
+kelmarsh,lgbm,0,rolling,20,5,0
+kelmarsh,lgbm,0,rolling,21,5,1
+kelmarsh,lgbm,0,rolling,22,5,1
+kelmarsh,lgbm,0,repaired,0,0,0
+kelmarsh,lgbm,0,repaired,1,0,0
+kelmarsh,lgbm,0,repaired,2,1,0
+kelmarsh,lgbm,0,repaired,3,2,0
+kelmarsh,lgbm,0,repaired,4,2,0
+kelmarsh,lgbm,0,repaired,5,2,0
+kelmarsh,lgbm,0,repaired,6,3,0
+kelmarsh,lgbm,0,repaired,7,3,1
+kelmarsh,lgbm,0,repaired,8,3,1
+kelmarsh,lgbm,0,repaired,9,3,1
+kelmarsh,lgbm,0,repaired,10,3,1
+kelmarsh,lgbm,0,repaired,11,3,1
+kelmarsh,lgbm,0,repaired,12,4,0
+kelmarsh,lgbm,0,repaired,13,4,0
+kelmarsh,lgbm,0,repaired,14,4,1
+kelmarsh,lgbm,0,repaired,15,4,0
+kelmarsh,lgbm,0,repaired,16,4,0
+kelmarsh,lgbm,0,repaired,17,5,0
+kelmarsh,lgbm,0,repaired,18,5,0
+kelmarsh,lgbm,0,repaired,19,5,0
+kelmarsh,lgbm,0,repaired,20,5,0
+kelmarsh,lgbm,0,repaired,21,5,0
+kelmarsh,lgbm,0,repaired,22,5,1
+kelmarsh,lgbm,0,"rolling, matched load",0,0,0
+kelmarsh,lgbm,0,"rolling, matched load",1,0,0
+kelmarsh,lgbm,0,"rolling, matched load",2,1,0
+kelmarsh,lgbm,0,"rolling, matched load",3,2,0
+kelmarsh,lgbm,0,"rolling, matched load",4,2,0
+kelmarsh,lgbm,0,"rolling, matched load",5,2,1
+kelmarsh,lgbm,0,"rolling, matched load",6,3,0
+kelmarsh,lgbm,0,"rolling, matched load",7,3,1
+kelmarsh,lgbm,0,"rolling, matched load",8,3,0
+kelmarsh,lgbm,0,"rolling, matched load",9,3,1
+kelmarsh,lgbm,0,"rolling, matched load",10,3,1
+kelmarsh,lgbm,0,"rolling, matched load",11,3,1
+kelmarsh,lgbm,0,"rolling, matched load",12,4,0
+kelmarsh,lgbm,0,"rolling, matched load",13,4,0
+kelmarsh,lgbm,0,"rolling, matched load",14,4,1
+kelmarsh,lgbm,0,"rolling, matched load",15,4,0
+kelmarsh,lgbm,0,"rolling, matched load",16,4,0
+kelmarsh,lgbm,0,"rolling, matched load",17,5,0
+kelmarsh,lgbm,0,"rolling, matched load",18,5,0
+kelmarsh,lgbm,0,"rolling, matched load",19,5,0
+kelmarsh,lgbm,0,"rolling, matched load",20,5,0
+kelmarsh,lgbm,0,"rolling, matched load",21,5,1
+kelmarsh,lgbm,0,"rolling, matched load",22,5,1
