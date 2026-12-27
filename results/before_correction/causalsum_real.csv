@@ -1,0 +1,21 @@
+evidence,farm,reference,caught,n,expected,p
+five detectors,edp,moved,10,40,8.57,0.3681592039800995
+five detectors,edp,noise,10,40,9.725,0.6268656716417911
+five detectors,kelmarsh,moved,29,115,24.75,0.31840796019900497
+five detectors,kelmarsh,noise,29,115,25.3,0.417910447761194
+five detectors,penmanshiel,moved,44,245,48.125,0.681592039800995
+five detectors,penmanshiel,noise,44,245,52.65,0.8159203980099502
+five detectors,towie,moved,68,305,63.24,0.3482587064676617
+five detectors,towie,noise,68,305,67.1,0.48258706467661694
+five detectors,pooled,moved,151,705,144.685,0.3482587064676617
+five detectors,pooled,noise,151,705,154.775,0.5024875621890548
+per sensor,edp,moved,1,8,1.82,0.9154228855721394
+per sensor,edp,noise,1,8,1.935,0.9303482587064676
+per sensor,kelmarsh,moved,7,23,4.905,0.18407960199004975
+per sensor,kelmarsh,noise,7,23,5.08,0.21890547263681592
+per sensor,penmanshiel,moved,11,49,9.82,0.38308457711442784
+per sensor,penmanshiel,noise,11,49,10.11,0.4427860696517413
+per sensor,towie,moved,17,61,12.98,0.14427860696517414
+per sensor,towie,noise,17,61,13.52,0.17412935323383086
+per sensor,pooled,moved,36,141,29.525,0.10945273631840796
+per sensor,pooled,noise,36,141,30.645,0.15422885572139303

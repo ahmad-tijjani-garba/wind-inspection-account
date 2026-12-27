@@ -47,6 +47,30 @@ kelmarsh,offset,lgbm per sensor minus temperature,2.083333333333337,-0.694444444
 kelmarsh,stuck,temperature minus lgbm merged,-9.027777777777779,-16.666666666666668,0.0
 kelmarsh,stuck,lgbm per sensor minus lgbm merged,-7.638888888888895,-19.444444444444446,4.861111111111116
 kelmarsh,stuck,lgbm per sensor minus temperature,1.388888888888884,-4.166666666666669,7.638888888888884
+penmanshiel,one,temperature minus lgbm merged,15.873015873015877,7.738095238095238,24.007936507936506
+penmanshiel,one,lgbm per sensor minus lgbm merged,24.603174603174597,19.642857142857146,29.365079365079367
+penmanshiel,one,lgbm per sensor minus temperature,8.73015873015872,2.9761904761904767,14.28571428571428
+penmanshiel,three,temperature minus lgbm merged,16.26984126984127,8.730158730158733,24.603174603174605
+penmanshiel,three,lgbm per sensor minus lgbm merged,24.801587301587304,19.84126984126985,29.960317460317455
+penmanshiel,three,lgbm per sensor minus temperature,8.531746031746035,3.57142857142857,12.896825396825395
+penmanshiel,accelerating,temperature minus lgbm merged,13.492063492063494,1.984126984126988,23.809523809523814
+penmanshiel,accelerating,lgbm per sensor minus lgbm merged,22.22222222222222,15.07936507936508,29.166666666666668
+penmanshiel,accelerating,lgbm per sensor minus temperature,8.730158730158728,2.9761904761904767,14.682539682539685
+penmanshiel,on and off,temperature minus lgbm merged,7.936507936507936,-2.7777777777777732,17.857142857142858
+penmanshiel,on and off,lgbm per sensor minus lgbm merged,16.07142857142857,8.730158730158728,23.809523809523807
+penmanshiel,on and off,lgbm per sensor minus temperature,8.134920634920634,1.984126984126988,13.88888888888889
+penmanshiel,with load,temperature minus lgbm merged,7.341269841269843,-2.976190476190471,17.261904761904763
+penmanshiel,with load,lgbm per sensor minus lgbm merged,12.103174603174605,3.1746031746031744,21.031746031746028
+penmanshiel,with load,lgbm per sensor minus temperature,4.761904761904762,-0.7936507936507908,10.119047619047622
+penmanshiel,falling,temperature minus lgbm merged,-15.674603174603174,-25.79365079365079,-4.761904761904762
+penmanshiel,falling,lgbm per sensor minus lgbm merged,-18.055555555555554,-26.785714285714278,-8.730158730158733
+penmanshiel,falling,lgbm per sensor minus temperature,-2.380952380952381,-6.944444444444445,2.57936507936508
+penmanshiel,offset,temperature minus lgbm merged,25.595238095238095,19.047619047619047,32.53968253968254
+penmanshiel,offset,lgbm per sensor minus lgbm merged,32.93650793650793,28.76984126984127,37.89682539682539
+penmanshiel,offset,lgbm per sensor minus temperature,7.341269841269837,3.1746031746031744,11.70634920634921
+penmanshiel,stuck,temperature minus lgbm merged,-13.690476190476186,-21.42857142857143,-4.761904761904762
+penmanshiel,stuck,lgbm per sensor minus lgbm merged,-12.5,-20.833333333333336,-2.3809523809523836
+penmanshiel,stuck,lgbm per sensor minus temperature,1.1904761904761862,-3.57142857142857,5.952380952380953
 towie,one,temperature minus lgbm merged,35.26077097505669,24.943310657596374,44.78458049886621
 towie,one,lgbm per sensor minus lgbm merged,48.63945578231292,40.36281179138322,56.23866213151929
 towie,one,lgbm per sensor minus temperature,13.378684807256235,8.390022675736963,18.48072562358277

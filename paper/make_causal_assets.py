@@ -20,7 +20,7 @@ for k, nm in (("Temperature, own past", "Temperature per sensor, own past only")
 tab("fresh", L); L = []
 h = pd.concat(pd.read_csv(f"results/stress_shapes_{f}.csv") for f in F).groupby(["kind", "farm", "signal"]).recall.mean() * 100
 for k, nm in (("one", "One sensor, steady ramp"), ("three", "Three sensors, steady ramp"), ("accelerating", "Accelerating ramp"), ("on and off", "Ramp, on and off every two days"), ("with load", "Ramp in proportion to power"), ("offset", "Constant offset from day 1"), ("falling", "Falling ramp"), ("stuck", "Reading stuck at its last value")):
-    L.append(" & ".join([nm, "%.0f" % h[k, "penmanshiel", "temperature"]] + ["%.0f" % h[k, f, q] for f in ("towie", "kelmarsh", "edp") for q in ("temperature", "lgbm merged", "lgbm per sensor")]) + r"\\")
+    L.append(" & ".join([nm] + ["%.0f" % h[k, f, q] if (k, f, q) in h.index else "--" for f in F for q in ("temperature", "lgbm merged", "lgbm per sensor")]) + r"\\")
 tab("kinds", L)
 rd, FF, L = lambda p: pd.read_csv(f"results/{p}.csv.gz"), ["penmanshiel", "towie", "kelmarsh", "edp"], []
 def hits(f):
@@ -40,3 +40,24 @@ for k, a, b, c in (("t", "Temperature", "own past and fleet", "maximum"), ("t3",
     L.append(" & ".join([a, b, c] + ["%.0f" % (100 * O[f][k].hit.mean()) + (mark(O[f][k], O[f]["t"]) if k != "t" and f != "edp" else "") if k in O[f] else "--" for f in FF]) + r"\\")
     if k in ("to", "lf"): L.append(r"\addlinespace")
 tab("channels", L); [print(open(f"paper/tab/{n}.tex").read()) for n in ("fresh", "kinds")]
+
+# ---------- supplement: budget fixed in advance, service records, block length, training seeds ----------
+s, c, L = pd.read_csv("results/stresssum_rules.csv"), pd.read_csv("results/causalsum_table.csv"), []; s = s[s.test == "fixed"].set_index(["farm", "case"]); c = c[(c.ev == "sensor") & (c.test == "sensor") & (c.case == "causal") & (c.policy == "account")].set_index("farm")
+for f, n in F.items(): L.append(" & ".join([n] + ["%.0f & %.2f & %.2f" % (100 * x.recall, x.load, x.worst3m) for x in (c.loc[f], s.loc[f, "weekly threshold"], s.loc[f, "at once"])]) + r"\\")
+tab("fixed", L); s, L = pd.read_csv("results/credit_table.csv"), []
+for p, k, n in (("2021-2024", "published", "are in service by the published stops"), ("2021-2024", "derived", "are in service by the power rule"), ("2021-2024", "derived, income lowered", r"\quad the same, income lowered"), ("2021-2024", "produced in 24 h", r"produced power in the last 24\,h"), ("2021-2024", "produced in 48 h", r"produced power in the last 48\,h"), ("later", "derived", "are in service by the power rule"), ("later", "produced in 24 h", r"produced power in the last 24\,h"), ("later", "produced in 48 h", r"produced power in the last 48\,h")):
+    x = s[(s.period == p) & (s.rule == k)].iloc[0]
+    if k == "published": L.append(r"\multicolumn{9}{l}{\emph{2021 to August 2024}}\\")
+    if p == "later" and k == "derived": L.append(r"\multicolumn{9}{l}{\emph{Untouched period, from September 2024}}\\")
+    v = lambda y, q: "--" if pd.isna(y) else q % y; L.append(" & ".join([n, "%d" % x.days_out, v(x.missed, "%d"), v(x.wrong, "%d"), v(x.E, "%.1f"), "%.0f" % x.visits, v(x.beyond_true, "%.1f"), v(x.busiest_true, "%.2f") if p != "later" else "%.2f*" % x.busiest_booked, "%.0f" % (100 * x.recall)]) + r"\\")
+tab("credit", L); s, L = pd.read_csv("results/blocklength.csv"), []
+for e, n in (("detectors", "Five detectors"), ("sensor", "Evidence per sensor")):
+    for f, m in list(F.items())[:3] + ([("later period", "Untouched period")] if e == "sensor" else []):
+        x = s[(s.ev == e) & (s.farm == f)].set_index("block"); L.append(" & ".join([n, m, "$%+.1f$" % x.loc[91, "diff"]] + ["$%+.1f$ to $%+.1f$" % (x.loc[w, "lo"], x.loc[w, "hi"]) for w in (60, 91, 180)]) + r"\\"); n = ""
+tab("blocks", L); L = []
+import os
+if os.path.exists("results/seedsensorsum_recall.csv"):
+    s, d = pd.read_csv("results/seedsensorsum_recall.csv"), pd.read_csv("results/seedsensorsum_diff.csv"); tm = dict(c.recall * 100) | {"later": 100 * pd.read_csv("results/stress_later.csv").query("signal == 'Temperature, own past and fleet' and policy == 'account'").recall.mean()}
+    for p, f, n in [("main", f, n) for f, n in F.items()] + [("later", "towie", "Untouched period")]:
+        g = s[(s.period == p) & (s.farm == f)]; q = d[(d.period == p) & (d.farm == f) & (d.what == "fleet minus temperature")].iloc[0]; L.append(" & ".join([n] + [" / ".join("%.0f" % v for v in g[g.signal == k].sort_values("seed").recall) for k in ("merged", "own", "fleet")] + ["%.0f" % tm["later" if p == "later" else f], iv(q)]) + r"\\")
+    tab("seeds", L)

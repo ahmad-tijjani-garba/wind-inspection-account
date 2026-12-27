@@ -1,6 +1,6 @@
 # Inspection account for wind-turbine condition monitoring
 
-Code, protocol and result tables for the paper *Detector-Agnostic Inspection Planning for Wind Farms with Provably Bounded Workload under Imperfect Evidence*.
+Code, protocol and result tables for the paper *Detector-Agnostic Wind Farm Inspection Planning with Deterministic Workload Bounds and Sensor-Level Evidence*.
 
 The **inspection account** spends a fixed inspection budget on the turbines with the strongest evidence. In every period, the number of visits exceeds the credit earned by at most the size of the account, for any detector and without fault labels. **Evidence per sensor** compares each temperature sensor with the same sensor on the other turbines and names the one to look at.
 
@@ -50,6 +50,7 @@ Ten exploratory or helper scripts are not in the command list, because no table 
 | `experiments/` | One script per experiment; the first line gives its usage |
 | `tests/` | Unit tests |
 | `PROTOCOL_CONFIRM.md` | Rules written before each test, with later results and amendments. Not publicly registered. |
+| `results/before_correction/` | Results before the correction of the chronological replay (supplement, Table S19) |
 | `RESULTS.md` | Which file is behind which table and figure |
 | `DATA.md` | Data sources and licences |
 

@@ -23,7 +23,8 @@ S = dict(
     causal=[m(f"causal causal {root} {f} {d}") for f in F4 for d in DET + ["sensor"]] + [m(f"causal {c} {root} {f}") for c in ("parts", "named") for f in F4] + [m("causal sum")] + [m(f"channels {root} penmanshiel {d}") for d in ("lgbm", "maskedae")] + [m(f"channels_farms run {root} {f}") for f in F3] + [m("channels_farms sum")]
         + [m(f"fresh {c} {root}") for c in ("truth", "gap")] + [m(f"fresh score {root} {d}") for d in DET] + [m(f"fresh eval {root}"), m(f"fresh sum {root}")],
     stress=[m(f"stress {c} {root} {f}") for c in ("rules", "shapes", "power") for f in F4] + [m(f"stress later {root}"), m(f"stress stops {root}")]
-        + [m(f"stress null {root} {f} {k} {c}") for c in range(5) for f in F4 for k in ("sensor", "causal", "message") if (f, k) != ("edp", "message")] + [m("stress sum")],
+        + [m(f"stress null {root} {f} {k} {c}") for c in range(5) for f in F4 for k in ("sensor", "causal", "message") if (f, k) != ("edp", "message")] + [m("stress sum")]
+        + [m(f"seeds_sensor fit {root} {f} {s}") for f in F4 for s in range(3)] + [m(f"seeds_sensor credit {root}"), m(f"seeds_sensor blocks {root}"), m("seeds_sensor sum")],
     failure=[m(f"confirm eval {root} {f} {d}") for f in ("kelmarsh", "edp", "penmanshiel") for d in DET] + [m(f"followup {c} {root} {f} {d}") for c in ("lock", "pair") for f in F3 for d in DET] + [m("followup sum")]
         + [m(f"latchlimit {root} {f} {d}") for f in F3 for d in DET] + [m(f"{c} {root} {f} {d}") for c in ("seeds eval", "counter", "freeze") for f in F3 for d in DET + SEEDED] + [m(f"trace {root} {f} iforest") for f in ("towie", "kelmarsh")] + [m(f"alarmlog {root}")],
     examples=[m(f"example_plan {root}"), m(f"example_sensor_plan {root}")] + [m(f"fault_msgs {root} {f}") for f in ("kelmarsh", "penmanshiel")],

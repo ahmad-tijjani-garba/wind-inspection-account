@@ -47,7 +47,7 @@ def shapes(root, farm):
     if farm == "towie": P = pd.concat([pd.read_parquet(f, columns=["ActPower"]) for f in sorted(glob.glob(f"{root}/data/proc/towie_20*.parquet"))]); P = P[~P.index.duplicated()]; P = np.stack([P.loc[i].reindex(E.IDX).ActPower.to_numpy("float32")[:N] for i in range(n)])
     else: _, D, _, _, pw, *_ = load(root, farm); P = np.stack([d[pw].to_numpy("float32")[:N] for d in D]); del D
     P = np.clip(P / np.nanquantile(P, .99), 0, 1); X = np.stack([get(c)[:, :N] for c in ch_])
-    if farm != "penmanshiel":
+    if os.path.exists(f"{root}/data/proc/lgbmgap_{farm}.npz"):
         m = pickle.load(open(f"{root}/data/proc/lgbm_sensors_{farm}.pkl", "rb")); Xs, ok, sg_, _, nd, tgt = matrices(root, farm); assert list(tgt) == list(ch_); ok = np.stack(ok)[:, :N]; R = np.full((len(tgt), n, N), np.nan, "float32")
         for i in range(n): R[:, i, ok[i]] = residuals(m, Xs[i][:N][ok[i]]).T
         del Xs; Z0 = np.full((n, N), np.nan)
@@ -152,7 +152,7 @@ def total():
             if (t, k) != ("price", "rational"): d = boot(pd.concat([b.assign(p="base"), g[g.case == k].assign(p="alt")]), "alt", "base", "p"); rows.append(dict(farm=farm, test=t, case=k, diff=d[0], lo=d[1], hi=d[2]))
     d = pd.DataFrame(rows); d.to_csv("results/stresssum_rulesdiff.csv", index=False); show("against the setting used", d.round(1))
     h = rd("results/stress_shapeshit_*.csv.gz"); show("kinds of change", (100 * h.pivot_table(index=["farm", "kind"], columns="signal", values="hit", sort=False)).round(0)); rows = []
-    for (farm, k), g in h[h.farm != "penmanshiel"].groupby(["farm", "kind"], sort=False):
+    for (farm, k), g in h.groupby(["farm", "kind"], sort=False):
         for a, b in (("temperature", "lgbm merged"), ("lgbm per sensor", "lgbm merged"), ("lgbm per sensor", "temperature")): d = boot(g, a, b, "signal"); rows.append(dict(farm=farm, kind=k, what=f"{a} minus {b}", diff=d[0], lo=d[1], hi=d[2]))
     d = pd.DataFrame(rows); d.to_csv("results/stresssum_shapes.csv", index=False); show("differences", d.round(1)); q = d[(d.kind == "three") & (d.what == "temperature minus lgbm merged") & d.farm.isin(["towie", "kelmarsh"])]; print("S1", "above on both" if (q.lo > 0).all() else "NOT above on both: advantage limited to single sensors")
     h = pd.read_csv("results/stress_laterhit.csv.gz"); a = h[h.policy == "account"]; b = "Temperature, own past and fleet"; d = pd.DataFrame([dict(signal=s, recall=100 * a[a.signal == s].hit.mean(), **dict(zip(("minus_frozen", "lo", "hi"), boot(a, s, b, "signal") if s != b else (0, 0, 0)))) for s in a.signal.unique()]); d.to_csv("results/stresssum_later.csv", index=False); show("later period", d.round(1)); x = pd.read_csv("results/stress_later.csv"); show("later runs", x.groupby(["signal", "policy"]).agg(recall=("recall", "mean"), named=("named", "mean"), worst3m=("worst3m", "max")).round(3))

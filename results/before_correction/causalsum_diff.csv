@@ -1,0 +1,91 @@
+ev,test,farm,case,what,diff,lo,hi
+detectors,score,edp,ideal,account minus at once,5.625000000000002,-8.750000000000002,20.625000000000004
+detectors,score,edp,ideal,"account, no reference minus at once, no reference",-1.2499999999999956,-10.625000000000007,10.624999999999996
+detectors,score,edp,causal,account minus weekly quota,31.25,-2.812500000000001,55.93749999999999
+detectors,score,edp,causal,account minus at once,26.5625,6.8750000000000036,46.25
+detectors,score,edp,causal,account minus weekly threshold,-2.8124999999999956,-10.624999999999996,5.000000000000004
+detectors,score,edp,causal,"account, no reference minus at once, no reference",18.124999999999996,3.7500000000000036,36.875
+sensor,sensor,edp,ideal,account minus at once,8.333333333333332,-14.583333333333334,31.249999999999993
+sensor,sensor,edp,causal,account minus weekly quota,4.166666666666669,-4.1666666666666625,8.333333333333337
+sensor,sensor,edp,causal,account minus at once,29.166666666666668,8.333333333333334,50.0
+sensor,sensor,edp,causal,account minus weekly threshold,-4.1666666666666625,-18.75,6.25
+detectors,score,kelmarsh,ideal,account minus at once,14.618055555555554,10.659722222222223,17.916666666666664
+detectors,score,kelmarsh,ideal,"account, no reference minus at once, no reference",13.263888888888891,11.249999999999993,15.381944444444445
+detectors,score,kelmarsh,causal,account minus weekly quota,7.118055555555558,0.868055555555558,12.499999999999995
+detectors,score,kelmarsh,causal,account minus at once,9.375,4.548611111111112,13.715277777777773
+detectors,score,kelmarsh,causal,account minus weekly threshold,-4.513888888888895,-6.562499999999993,-2.4652777777777857
+detectors,score,kelmarsh,causal,"account, no reference minus at once, no reference",8.472222222222225,2.2907986111111147,12.847222222222227
+detectors,score,kelmarsh,limits,account minus weekly quota,7.986111111111116,2.3958333333333304,13.541666666666668
+sensor,sensor,kelmarsh,ideal,account minus at once,18.75,12.962962962962965,24.537037037037035
+sensor,sensor,kelmarsh,causal,account minus weekly quota,14.35185185185185,9.953703703703699,18.287037037037045
+sensor,sensor,kelmarsh,causal,account minus at once,13.888888888888884,10.185185185185187,17.361111111111114
+sensor,sensor,kelmarsh,causal,account minus weekly threshold,-11.342592592592593,-14.583333333333337,-8.79629629629629
+sensor,sensor,kelmarsh,limits,account minus weekly quota,20.601851851851848,10.416666666666663,28.935185185185187
+detectors,score,penmanshiel,ideal,account minus at once,3.8690476190476164,0.7440476190476164,7.351190476190473
+detectors,score,penmanshiel,ideal,"account, no reference minus at once, no reference",-0.14880952380952328,-4.435267857142858,4.554315476190479
+detectors,score,penmanshiel,causal,account minus weekly quota,6.934523809523813,2.737351190476192,11.399553571428578
+detectors,score,penmanshiel,causal,account minus at once,4.851190476190482,2.0238095238095273,7.886904761904767
+detectors,score,penmanshiel,causal,account minus weekly threshold,-1.636904761904756,-3.214285714285714,-0.2083333333333326
+detectors,score,penmanshiel,causal,"account, no reference minus at once, no reference",-0.5357142857142894,-3.6904761904761885,2.6495535714285756
+detectors,score,penmanshiel,limits,account minus weekly quota,8.303571428571432,4.106398809523807,12.79761904761904
+detectors,sensor,penmanshiel,ideal,account minus at once,3.0158730158730163,-0.5952380952380987,6.667658730158732
+detectors,sensor,penmanshiel,causal,account minus weekly quota,3.6111111111111094,-0.2380952380952428,7.817460317460317
+detectors,sensor,penmanshiel,causal,account minus at once,2.9365079365079314,0.0,6.150793650793651
+detectors,sensor,penmanshiel,causal,account minus weekly threshold,-0.3571428571428614,-2.857142857142858,1.865079365079364
+detectors,sensor,penmanshiel,limits,account minus weekly quota,3.730158730158734,-1.1517857142857153,8.809523809523812
+sensor,sensor,penmanshiel,ideal,account minus at once,8.928571428571425,3.968253968253971,14.092261904761928
+sensor,sensor,penmanshiel,causal,account minus weekly quota,10.119047619047622,3.57142857142857,17.06349206349207
+sensor,sensor,penmanshiel,causal,account minus at once,4.960317460317465,0.3968253968253954,9.523809523809524
+sensor,sensor,penmanshiel,causal,account minus weekly threshold,-3.7698412698412676,-6.944444444444442,-0.3968253968253954
+sensor,sensor,penmanshiel,limits,account minus weekly quota,7.539682539682535,0.3968253968253954,14.484126984126982
+detectors,score,towie,ideal,account minus at once,6.904761904761914,5.20365646258503,8.70748299319728
+detectors,score,towie,ideal,"account, no reference minus at once, no reference",4.931972789115646,2.9251700680272053,7.159863945578227
+detectors,score,towie,causal,account minus weekly quota,10.527210884353744,7.125425170068025,13.792517006802719
+detectors,score,towie,causal,account minus at once,3.1802721088435404,0.4587585034013607,5.561649659863953
+detectors,score,towie,causal,account minus weekly threshold,0.10204081632653184,-0.78231292517007,0.9353741496598622
+detectors,score,towie,causal,"account, no reference minus at once, no reference",2.670068027210881,0.4077380952380895,4.863945578231288
+detectors,score,towie,limits,account minus weekly quota,8.622448979591834,5.934948979591828,11.513605442176866
+sensor,sensor,towie,ideal,account minus at once,4.761904761904767,1.4710884353741487,8.503401360544217
+sensor,sensor,towie,causal,account minus weekly quota,10.770975056689347,7.2534013605442125,14.399092970521544
+sensor,sensor,towie,causal,account minus at once,3.0612244897959218,-0.11337868480725266,6.235827664399096
+sensor,sensor,towie,causal,account minus weekly threshold,-0.22675736961451642,-2.607709750566889,2.043650793650806
+sensor,sensor,towie,limits,account minus weekly quota,8.2766439909297,5.102040816326525,11.678004535147396
+sensor,sensor,penmanshiel,causal,per sensor minus mean of five,21.388888888888896,11.269841269841274,30.912698412698408
+sensor,sensor,penmanshiel,causal,per sensor minus pca,22.61904761904762,12.103174603174605,32.53968253968254
+sensor,sensor,penmanshiel,causal,per sensor minus iforest,22.61904761904762,9.523809523809524,34.72222222222222
+sensor,sensor,penmanshiel,causal,per sensor minus lgbm,15.67460317460318,7.137896825396824,24.007936507936506
+sensor,sensor,penmanshiel,causal,per sensor minus convae,23.015873015873023,10.515873015873012,34.32539682539682
+sensor,sensor,penmanshiel,causal,per sensor minus maskedae,23.015873015873023,11.70634920634921,33.13492063492063
+sensor,sensor,penmanshiel,ideal,per sensor minus mean of five,21.428571428571423,12.221230158730155,30.397817460317466
+sensor,sensor,penmanshiel,ideal,per sensor minus pca,23.015873015873012,13.88888888888889,32.53968253968254
+sensor,sensor,penmanshiel,ideal,per sensor minus iforest,22.817460317460313,9.518849206349207,35.317460317460316
+sensor,sensor,penmanshiel,ideal,per sensor minus lgbm,15.873015873015866,7.341269841269837,24.603174603174605
+sensor,sensor,penmanshiel,ideal,per sensor minus convae,24.0079365079365,15.07936507936508,32.73809523809524
+sensor,sensor,penmanshiel,ideal,per sensor minus maskedae,21.428571428571423,10.709325396825394,31.349206349206355
+sensor,sensor,penmanshiel,lag,per sensor minus mean of five,21.269841269841272,11.547619047619046,30.714285714285715
+sensor,sensor,penmanshiel,lag,per sensor minus pca,22.023809523809522,11.507936507936511,31.54761904761904
+sensor,sensor,penmanshiel,lag,per sensor minus iforest,23.809523809523807,10.912698412698418,36.11607142857145
+sensor,sensor,penmanshiel,lag,per sensor minus lgbm,13.690476190476192,5.555555555555553,22.02380952380953
+sensor,sensor,penmanshiel,lag,per sensor minus convae,24.404761904761905,13.492063492063489,35.317460317460316
+sensor,sensor,penmanshiel,lag,per sensor minus maskedae,22.420634920634917,11.309523809523814,32.93650793650794
+sensor,sensor,penmanshiel,limits,per sensor minus mean of five,19.960317460317455,11.784722222222225,28.254960317460327
+sensor,sensor,penmanshiel,limits,per sensor minus pca,23.214285714285708,13.88888888888889,32.14285714285714
+sensor,sensor,penmanshiel,limits,per sensor minus iforest,21.626984126984123,10.1140873015873,33.53174603174603
+sensor,sensor,penmanshiel,limits,per sensor minus lgbm,14.880952380952378,8.333333333333337,22.028769841269863
+sensor,sensor,penmanshiel,limits,per sensor minus convae,20.039682539682534,9.722222222222227,30.158730158730158
+sensor,sensor,penmanshiel,limits,per sensor minus maskedae,20.039682539682534,9.325396825396826,30.555555555555554
+sensor,sensor,penmanshiel,service,per sensor minus mean of five,22.976190476190478,13.451388888888886,31.944444444444446
+sensor,sensor,penmanshiel,service,per sensor minus pca,24.603174603174605,13.88888888888889,33.53174603174603
+sensor,sensor,penmanshiel,service,per sensor minus iforest,24.801587301587304,11.507936507936506,36.9047619047619
+sensor,sensor,penmanshiel,service,per sensor minus lgbm,17.261904761904763,9.126984126984128,25.198412698412696
+sensor,sensor,penmanshiel,service,per sensor minus convae,25.396825396825395,14.484126984126982,35.912698412698404
+sensor,sensor,penmanshiel,service,per sensor minus maskedae,22.81746031746032,11.507936507936511,32.93650793650794
+detectors,score,edp,causal,causal minus ideal,3.4375000000000044,-1.2499999999999956,9.687500000000004
+sensor,sensor,edp,causal,causal minus ideal,-4.1666666666666625,-18.749999999999993,6.25
+detectors,score,kelmarsh,causal,causal minus ideal,-7.326388888888891,-9.999999999999998,-4.861111111111116
+sensor,sensor,kelmarsh,causal,causal minus ideal,-8.564814814814813,-9.722222222222221,-7.17592592592593
+detectors,score,penmanshiel,causal,causal minus ideal,-4.642857142857137,-8.54166666666667,-1.7559523809523858
+detectors,sensor,penmanshiel,causal,causal minus ideal,-2.7380952380952395,-5.556547619047621,-0.43650793650793496
+sensor,sensor,penmanshiel,causal,causal minus ideal,-2.777777777777768,-6.547619047619047,0.7936507936508019
+detectors,score,towie,causal,causal minus ideal,-4.948979591836733,-6.309523809523809,-3.7240646258503336
+sensor,sensor,towie,causal,causal minus ideal,-4.195011337868482,-6.00907029478458,-2.4943310657596363
