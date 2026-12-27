@@ -15,7 +15,8 @@ s = t[(t.kind == "sensor") & (t.baseline == "2017")]
 for p, nm in (("account", "Evidence per sensor, account"), ("weekly quota", r"\quad weekly quota"), ("at once", r"\quad spending at once"), ("weekly threshold", r"\quad weekly threshold")): L.append(row(nm, s[s.policy == p]))
 for k, nm in N.items(): L.append(row(nm + ", account", t[t.kind == k]))
 L.append(row("Random evidence, account", s[s.policy == "random"]))
-x = pd.read_csv("results/stress_later.csv"); x = x[x.policy == "account"]; L.append(r"\addlinespace")
+x = pd.read_csv("results/stress_later.csv"); x = x[x.policy == "account"]; L.append(r"\addlinespace"); y = pd.read_csv("results/scope_longer.csv")
+for k in ("convae", "maskedae"): L.append(row(N[k] + ", 32 epochs", y[y.det == k + "_e32"]))
 for k, nm in (("Temperature, own past", "Temperature per sensor, own past only"), ("Temperature, own last 28 days", "Temperature per sensor, own last 28 days"), ("LightGBM per sensor, own past", "LightGBM per sensor, own past only"), ("LightGBM per sensor, own past and fleet", "LightGBM per sensor, own past and fleet")): L.append(row(nm, x[x.signal == k]))
 tab("fresh", L); L = []
 h = pd.concat(pd.read_csv(f"results/stress_shapes_{f}.csv") for f in F).groupby(["kind", "farm", "signal"]).recall.mean() * 100
@@ -68,3 +69,9 @@ if os.path.exists("results/spreadsum.csv"):
         for f, n in (("penmanshiel", "Penmanshiel"), ("towie", "Hill of Towie"), ("kelmarsh", "Kelmarsh"), ("later", "Untouched period")):
             r = s[(s.policy == p) & (s.period == f)].iloc[0]; L.append(" & ".join([n, "%d" % r.changed_days, dt(r.first_status), dt(r.first_visit), "%.0f of %.0f" % (r.only_new, r.visits), "%.0f of %.0f" % (r.other_choice, r.days_with_visit), "%d / %d of %d" % (r.lost, r.gained, r.events), "%.1f / %.1f" % (r.recall_old, r.recall_new), "%.1f--%.1f" % (r.draw_lo, r.draw_hi)]) + r"\\")
     tab("spread", L)
+if os.path.exists("results/scope_credit.csv"):
+    s, L = pd.read_csv("results/scope_credit.csv").query("kind == 'sensor'"), []; nm = {"no crew limits": "None", "crew limits, no charge": "Crew, $a=0$", "crew limits, full charge": "Crew, $a=1$"}
+    for f, n in (("penmanshiel", "Penmanshiel"), ("towie", "Hill of Towie"), ("kelmarsh", "Kelmarsh")):
+        for k, (c, q) in enumerate(nm.items()):
+            r = s[(s.farm == f) & (s.case == c)].iloc[0]; w = r.visits + (r.aborted if "full" in c else 0); L.append(" & ".join([n if k == 0 else "", q, "%.1f" % r.income, "%.1f" % r.visits, "%.1f" % r.aborted, "%.1f" % w, "%.1f" % r.lost, "%.1f" % r.lost_pct, "$%+.1f$" % (r.income - r.lost - w)]) + r"\\")
+    tab("lost", L)

@@ -1,6 +1,6 @@
 """Commands behind every result, in order.  python reproduce.py ROOT [stage ...] [--run]
 Without --run the commands are only printed, for example to submit them to a cluster. ROOT holds data/raw from download.py.
-Stages: prep train tests sensors care messages persist quota causal stress failure examples assets"""
+Stages: prep train tests sensors care messages persist quota causal stress failure scope examples assets"""
 import csv, os, subprocess, sys
 a = [x for x in sys.argv[1:] if x != "--run"]; go = "--run" in sys.argv; root = a[0]; H = os.path.dirname(os.path.abspath(__file__))
 DET = ["pca", "iforest", "lgbm", "convae", "maskedae"]; SEEDED = [f"{d}_s{k}" for d in DET[1:] for k in (1, 2)]; F3 = ["towie", "kelmarsh", "edp"]; F4 = ["penmanshiel"] + F3
@@ -28,6 +28,8 @@ S = dict(
         + [m(f"spread farm {root} {f}") for f in ("penmanshiel", "towie", "kelmarsh", "later")] + [m("spread sum")],
     failure=[m(f"confirm eval {root} {f} {d}") for f in ("kelmarsh", "edp", "penmanshiel") for d in DET] + [m(f"followup {c} {root} {f} {d}") for c in ("lock", "pair") for f in F3 for d in DET] + [m("followup sum")]
         + [m(f"latchlimit {root} {f} {d}") for f in F3 for d in DET] + [m(f"{c} {root} {f} {d}") for c in ("seeds eval", "counter", "freeze") for f in F3 for d in DET + SEEDED] + [m(f"trace {root} {f} iforest") for f in ("towie", "kelmarsh")] + [m(f"alarmlog {root}")],
+    scope=[m(f"scope counts {root} {h} {f} {k}") for h in ("ideal", "causal") for f in F4 for k in DET] + [m(f"scope counts {root} {h} {f} sensor") for h in ("chrono", "ideal") for f in F4] + [m(f"scope counts {root} ideal {f} message") for f in F4[:3]]
+        + [m(f"scope credit {root} {f}") for f in F4[:3]] + [m("scope care"), m("scope sum")] + [m(f"scope curve {root} {f} {d}") for f in F4[:3] for d in ("convae", "maskedae")] + [m(f"fresh score {root} {d}_e32") for d in ("convae", "maskedae")] + [m(f"scope longer {root}")],
     examples=[m(f"example_plan {root}"), m(f"example_sensor_plan {root}")] + [m(f"fault_msgs {root} {f}") for f in ("kelmarsh", "penmanshiel")],
     assets=["python paper/make_assets.py", "python paper/make_account_assets.py", "python paper/make_causal_assets.py"])
 os.makedirs(f"{root}/data/proc", exist_ok=True) if go else None; env = dict(os.environ, PYTHONPATH=H)

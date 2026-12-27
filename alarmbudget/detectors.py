@@ -32,7 +32,7 @@ class LGBM:
     def score(s, X): return top3(np.stack([(X[:, s.nd + i] - m.predict(X[:, :s.nd])) / d for i, (m, d) in enumerate(zip(s.ms, s.sd))], 1))
 
 class _Net:
-    L = 1; masked = False; epochs = 8
+    L = 1; masked = False; epochs = 8; watch = None    # watch: samples outside the fit; their loss is noted after each epoch and never used
     def _win(s, X):
         idx = np.maximum(np.arange(len(X))[:, None] - np.arange(s.L)[::-1], 0); return idx
     def fit(s, X, nd):
@@ -44,14 +44,23 @@ class _Net:
         else:
             s.n = nn.Sequential(nn.Linear(2 * p, 128), nn.ReLU(), nn.Linear(128, 128), nn.ReLU(), nn.Linear(128, p))
         o = torch.optim.Adam(s.n.parameters(), 1e-3); X = torch.as_tensor(np.clip(X, -8, 8), dtype=torch.float32); I = s._win(X)
-        n = min(len(X), 400_000); g = np.random.default_rng(SEED)
+        n = min(len(X), 400_000); g = np.random.default_rng(SEED); s.log = []
         for _ in range(s.epochs):
             for b in np.array_split(g.permutation(len(X))[:n], n // 1024 + 1):
                 if s.L > 1: x = X[I[b]].transpose(1, 2); l = ((s.n(x) - x) ** 2).mean()
                 else:
                     x = X[b]; M = (torch.rand_like(x) < .5).float(); l = (((s.n(torch.cat([x * (1 - M), M], 1)) - x) ** 2) * M).sum() / M.sum()
                 o.zero_grad(); l.backward(); o.step()
+            if s.watch is not None: s.log.append(s._loss(s.watch))
         return s
+    def _loss(s, X):
+        """Loss on other samples with fixed masks, without touching the random state of the training."""
+        t = s.t; X = t.as_tensor(np.clip(X, -8, 8), dtype=t.float32); I = s._win(X); g = t.Generator().manual_seed(2); a = c = 0.
+        with t.no_grad():
+            for b in np.array_split(np.arange(len(X)), len(X) // 20000 + 1):
+                if s.L > 1: x = X[I[b]].transpose(1, 2); a += float(((s.n(x) - x) ** 2).sum()); c += x.numel()
+                else: x = X[b]; M = (t.rand(x.shape, generator=g) < .5).float(); a += float((((s.n(t.cat([x * (1 - M), M], 1)) - x) ** 2) * M).sum()); c += float(M.sum())
+        return a / c
     def score(s, X):
         t = s.t; X = t.as_tensor(np.clip(X, -30, 30), dtype=t.float32); I = s._win(X); out = []
         p = X.shape[1]; g = t.Generator().manual_seed(1); H = (t.rand(4, p, generator=g) < .5).float(); H = t.cat([H, 1 - H])
@@ -69,4 +78,6 @@ DETECTORS = dict(pca=PCA, iforest=IForest, lgbm=LGBM, convae=ConvAE, maskedae=Ma
 def make(name):
     """'convae' -> training seed 0, 'convae_s2' -> training seed 2."""
     global SEED
-    base, _, k = name.partition("_s"); SEED = int(k or 0); return DETECTORS[base]()
+    name, _, e = name.partition("_e"); base, _, k = name.partition("_s"); SEED = int(k or 0); m = DETECTORS[base]()
+    if e: m.epochs = int(e)                             # e.g. convae_e32: 32 epochs instead of 8
+    return m

@@ -25,7 +25,7 @@
 | Table 7 | `partshit_*.csv.gz`, `channelhit_penmanshiel_*.csv.gz`, `causalhit_penmanshiel_lgbm.csv.gz`, `lgbmfarmhit_*.csv.gz` | `causal parts`, `channels`, `channels_farms` |
 | Intervals, crew limits and recorded faults for LightGBM per sensor (text) | `lgbmfarmsum_*.csv` | `channels_farms sum` |
 | Table 4 | `causal_*.csv`, `causalhit_*.csv.gz`, summaries `causalsum_*.csv`, `causalrealload.csv` | `causal causal` |
-| Table 5 | `fresh_*.csv`, `fresh_hits.csv.gz` | `fresh` |
+| Table 5 | `fresh_*.csv`, `fresh_hits.csv.gz`; rows with 32 epochs: `scope_longer.csv` | `fresh`, `scope longer` |
 | Table 8 | `stress_shapes_*.csv`, `stress_shapeshit_*.csv.gz`, summary `stresssum_shapes.csv` | `stress shapes` |
 | Last rows of Table 5 | `stress_later.csv`, `stresssum_later.csv` | `stress later` |
 | Aborted trips, price, memory, half-life, fixed budget, missed visits (text) | `stress_rules_*.csv`, `stresssum_rules.csv`, `stresssum_rulesdiff.csv` | `stress rules` |
@@ -35,6 +35,10 @@
 | Table S15 | `blocklength.csv` | `seeds_sensor blocks` |
 | Table S19 (typed) | `before_correction/1_service_status/` against the current files | - |
 | Table S20 | `spread_*.csv`, `spreadsum.csv` | `spread farm`, `spread sum` |
+| Table S21 | `scope_credit_*.csv`, `scope_credit.csv` | `scope credit`, `scope sum` |
+| Visits in the randomised runs (text) | `scope_counts.csv`, `scope_counts_pooled.csv` (draws not included) | `scope counts`, `scope sum` |
+| CARE references on common periods (Table S16, typed) | `scope_care.csv` | `scope care` |
+| Length of autoencoder training (text) | `scope_curve_*.csv`, `scope_longer.csv`, `scope_longer_diff.csv` | `scope curve`, `fresh score`, `scope longer` |
 | Crew limits before and after the second correction (text) | `before_correction/2_aborted_trips/` against the current files | `causal causal`, `stress rules`, `channels_farms run` |
 | Stops derived from power (text) | `stress_stops.csv` | `stress stops` |
 | Fleet blocks, 5000 draws, horizons, false alarms and power of the check (text) | `stresssum_blocks.csv`, `stresssum_null.csv`, `stresssum_false.csv`, `stresssum_power.csv` (draws not included) | `stress null`, `stress power`, `stress sum` |
@@ -42,6 +46,23 @@
 | Visits proposed from detector scores (text) | `example_plan_penmanshiel.csv` | `example_plan` |
 | Where the Penmanshiel visits went (text) | `logs/why-penmanshiel.out`, `logs/why-kelmarsh.out` | `why_real` |
 | Spread of the daily sensor gaps (text) | `logs/sensor_noise.out` | `sensor_noise` |
+
+## Main results: command, settings, input and output
+
+Commands start with `python -m experiments.`; `ROOT` is the folder with the data, `FARM` one of `penmanshiel towie kelmarsh edp`, `DET` one of `pca iforest lgbm convae maskedae`. `python reproduce.py ROOT` prints all of them in full and in order.
+
+| Result | Command | Settings | Input | Output in `results/` |
+| --- | --- | --- | --- | --- |
+| Fig. 4, Table S2 | `account_real real ROOT FARM DET` | budget 0.5, half-life 90 days | all four farms | `real_*.csv`, `realtrace_*.csv` |
+| Table 4 | `causal causal ...` (stage `causal`) | as above; decision at 06:00; warnings of 3, 6 and 10 degrees, two sets | all four farms | `causal_*.csv`, `causalsum_*.csv` |
+| Table 5 | `fresh score ROOT DET`, `fresh eval ROOT`, `fresh sum ROOT`, `stress later ROOT` | as Table 4, frozen | Hill of Towie, September 2024 to April 2026 | `fresh_*.csv`, `stress_later.csv` |
+| Table 7 | `channels ...`, `channels_farms run ...` (stage `causal`) | as Table 4 | all four farms | `partshit_*`, `lgbmfarmhit_*` |
+| Table 8 | `stress shapes ROOT FARM` | eight shapes of disturbance | all four farms | `stress_shapes_*.csv` |
+| Table 9 | `persist ...` (stage `persist`) | 500 draws, seed 7 | all four farms | `persist_summary.csv` |
+| Table S16 | `care_sensors test ROOT both C ...`, `scope care` | reference `both`, frozen on Farms A and B | CARE | `care_*`, `scope_care.csv` |
+| Table S21 | `scope credit ROOT FARM` | at most two trips on weekdays; charge 0 or 1 | the three farms with wind data | `scope_credit*.csv` |
+
+The versions of the datasets are in `DATA.md`, the size and source of every downloaded file in `data/files.tsv`, the package versions in `requirements.txt` and the checksum of every file here in `MANIFEST.sha256`. There are no separate configuration files: defaults are constants in the scripts, and the frozen choices are written in `PROTOCOL_CONFIRM.md`. Training uses seed 0, and seeds 1 and 2 where a detector name ends in `_s1` or `_s2`; an ending `_e32` means 32 epochs instead of 8. The alarm counter was written after EnergyFaultDetector, commit 479ac1b89e062e3b31a3c0110ba752f9089895ef; its counting is the same in release v0.8.1 (commit 43ee4a2b230815b832bf69f9656f7d421cb22466), whose alarm function lacks the default reset time. The package itself is not needed.
 
 Fig. 2 is a drawing. Tables 1 to 3 describe the method, the data and the order of development, and Table S18 lists the planned tests. `paper/tab` also holds tables that the manuscript now only summarises in the text (`map`, `persist`, `plan`, `latching`, `load`).
 

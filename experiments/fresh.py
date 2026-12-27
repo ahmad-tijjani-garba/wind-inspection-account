@@ -53,7 +53,7 @@ def score_(root, det):
     from alarmbudget.detectors import make
     D, Xs, ok, sg_, fit = matrices(root); m = make(det).fit(np.concatenate([x[g & fit] for x, g in zip(Xs, ok)]), len(DRIVERS) + 3); nd = len(DRIVERS) + 3; S = np.full((21, len(IDX)), np.nan, "float32"); O = {}; lo = e0 * WEEK - 4000; rmp = np.linspace(0, 1, LD14)
     for i in range(21): S[i, ok[i]] = m.score(Xs[i][ok[i]])
-    old = np.load(f"{root}/data/proc/score_{det}.npy"); q = np.isfinite(old) & np.isfinite(S[:, :old.shape[1]]); print(det, "same samples", float((np.isfinite(old) == np.isfinite(S[:, :old.shape[1]])).mean()), "correlation with the earlier scores", float(np.corrcoef(old[q][::50], S[:, :old.shape[1]][q][::50])[0, 1]), flush=True)
+    old = np.load(f"{root}/data/proc/score_{det.split('_e')[0]}.npy"); q = np.isfinite(old) & np.isfinite(S[:, :old.shape[1]]); print(det, "same samples", float((np.isfinite(old) == np.isfinite(S[:, :old.shape[1]])).mean()), "correlation with the earlier scores", float(np.corrcoef(old[q][::50], S[:, :old.shape[1]][q][::50])[0, 1]), flush=True)
     for rep, (fl, ch) in enumerate(warnings_(root)):
         for d in DT:
             W = np.full((len(fl), LD14), np.nan, "float32")
