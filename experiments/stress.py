@@ -22,6 +22,7 @@ def rules(root, farm):
         add("price", "rational, evidence at least 3", go_(floor=3.))
         for m in (90, 365): add("memory", m, go_(memory=m))
         for h in (30., 60., 180., np.inf): add("half-life", h, go_(("max", h, 0.)))
+        # the threshold receives 1.0 visits per turbine-month here instead of 0.5; the paper uses the corrected runs of experiments/regimes.py: budget
         add("fixed", "weekly threshold", threshold(v, W0)(1.)); add("fixed", "at once", quota(v, svk, 1, d0))
         if acc is not None:
             for c in (0., .5, 1.): add("abort", c, go_(access=acc[0], works=acc[1], crew=2, abort=c))

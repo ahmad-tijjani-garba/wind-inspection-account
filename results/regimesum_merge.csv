@@ -1,0 +1,31 @@
+period,farm,signal,hit
+main,edp,merged,47.91666666666667
+main,edp,"merged alike, own",47.91666666666667
+main,edp,"merged alike, fleet",37.5
+main,edp,own,58.333333333333336
+main,edp,fleet,64.58333333333334
+main,edp,"three largest, fleet",54.166666666666664
+main,kelmarsh,merged,48.148148148148145
+main,kelmarsh,"merged alike, own",54.39814814814815
+main,kelmarsh,"merged alike, fleet",49.76851851851852
+main,kelmarsh,own,73.37962962962963
+main,kelmarsh,fleet,75.69444444444444
+main,kelmarsh,"three largest, fleet",75.92592592592592
+main,penmanshiel,merged,39.285714285714285
+main,penmanshiel,"merged alike, own",39.48412698412698
+main,penmanshiel,"merged alike, fleet",39.88095238095239
+main,penmanshiel,own,58.53174603174603
+main,penmanshiel,fleet,63.888888888888886
+main,penmanshiel,"three largest, fleet",60.317460317460316
+main,towie,merged,28.2312925170068
+main,towie,"merged alike, own",28.2312925170068
+main,towie,"merged alike, fleet",30.725623582766442
+main,towie,own,60.090702947845806
+main,towie,fleet,76.87074829931973
+main,towie,"three largest, fleet",65.87301587301587
+later,towie,merged,33.06878306878307
+later,towie,"merged alike, own",25.132275132275133
+later,towie,"merged alike, fleet",34.39153439153439
+later,towie,own,66.13756613756614
+later,towie,fleet,76.98412698412699
+later,towie,"three largest, fleet",69.31216931216932

@@ -1,0 +1,89 @@
+policy,period,group,warnings,places,caught,named,recall,turbines,lo,hi
+account,before,all,303.0,101.0,187.0,153.0,61.71617161716172,21.0,,
+account,before,test turbines,204.0,68.0,133.0,104.0,65.19607843137256,14.0,,
+account,before,others,99.0,33.0,54.0,49.0,54.54545454545454,7.0,,
+account,campaign,all,75.0,25.0,51.0,45.0,68.0,17.0,,
+account,campaign,test turbines,48.0,16.0,34.0,34.0,70.83333333333334,10.0,,
+account,campaign,others,27.0,9.0,17.0,11.0,62.96296296296296,7.0,,
+account,untested,all,261.0,87.0,159.0,125.0,60.91954022988506,21.0,,
+account,untested,test turbines,174.0,58.0,113.0,84.0,64.9425287356322,14.0,,
+account,untested,others,87.0,29.0,46.0,41.0,52.87356321839081,7.0,,
+account,same months 2025,all,72.0,24.0,48.0,37.0,66.66666666666666,19.0,,
+account,same months 2025,test turbines,42.0,14.0,29.0,22.0,69.04761904761905,12.0,,
+account,same months 2025,others,30.0,10.0,19.0,15.0,63.33333333333333,7.0,,
+account,campaign minus before,hit,75.0,,,,6.283828382838285,,-11.786059120617944,23.499323504735234
+account,campaign minus before,named,75.0,,,,9.504950495049503,,-8.996140651801026,27.772617247253525
+account,campaign minus untested,hit,75.0,,,,7.080459770114944,,-11.038422035480856,24.638528949810812
+account,campaign minus untested,named,75.0,,,,12.10727969348659,,-6.6623217468805676,30.9536610343062
+account,campaign minus same months 2025,hit,75.0,,,,1.333333333333342,,-21.858074534161492,23.317084017515057
+account,campaign minus same months 2025,named,75.0,,,,8.611111111111114,,-12.885024154589368,27.421202361782075
+account,campaign minus before,test turbines,,,,,5.6372549019607865,,-13.425925925925918,22.043010752688176
+weekly quota,before,all,303.0,101.0,136.0,0.0,44.884488448844884,21.0,,
+weekly quota,before,test turbines,204.0,68.0,96.0,0.0,47.05882352941176,14.0,,
+weekly quota,before,others,99.0,33.0,40.0,0.0,40.4040404040404,7.0,,
+weekly quota,campaign,all,75.0,25.0,37.0,0.0,49.333333333333336,17.0,,
+weekly quota,campaign,test turbines,48.0,16.0,25.0,0.0,52.083333333333336,10.0,,
+weekly quota,campaign,others,27.0,9.0,12.0,0.0,44.44444444444444,7.0,,
+weekly quota,untested,all,261.0,87.0,120.0,0.0,45.97701149425287,21.0,,
+weekly quota,untested,test turbines,174.0,58.0,87.0,0.0,50.0,14.0,,
+weekly quota,untested,others,87.0,29.0,33.0,0.0,37.93103448275862,7.0,,
+weekly quota,same months 2025,all,72.0,24.0,33.0,0.0,45.83333333333333,19.0,,
+weekly quota,same months 2025,test turbines,42.0,14.0,21.0,0.0,50.0,12.0,,
+weekly quota,same months 2025,others,30.0,10.0,12.0,0.0,40.0,7.0,,
+weekly quota,campaign minus before,hit,75.0,,,,4.448844884488451,,-15.861474602504572,22.73403293759878
+weekly quota,campaign minus untested,hit,75.0,,,,3.3563218390804614,,-16.202861952861955,20.902777777777786
+weekly quota,campaign minus same months 2025,hit,75.0,,,,3.500000000000003,,-26.867753623188406,29.167017396184065
+weekly threshold,before,all,303.0,101.0,187.0,0.0,61.71617161716172,21.0,,
+weekly threshold,before,test turbines,204.0,68.0,134.0,0.0,65.68627450980392,14.0,,
+weekly threshold,before,others,99.0,33.0,53.0,0.0,53.535353535353536,7.0,,
+weekly threshold,campaign,all,75.0,25.0,48.0,0.0,64.0,17.0,,
+weekly threshold,campaign,test turbines,48.0,16.0,33.0,0.0,68.75,10.0,,
+weekly threshold,campaign,others,27.0,9.0,15.0,0.0,55.55555555555556,7.0,,
+weekly threshold,untested,all,261.0,87.0,159.0,0.0,60.91954022988506,21.0,,
+weekly threshold,untested,test turbines,174.0,58.0,114.0,0.0,65.51724137931035,14.0,,
+weekly threshold,untested,others,87.0,29.0,45.0,0.0,51.724137931034484,7.0,,
+weekly threshold,same months 2025,all,72.0,24.0,47.0,0.0,65.27777777777779,19.0,,
+weekly threshold,same months 2025,test turbines,42.0,14.0,29.0,0.0,69.04761904761905,12.0,,
+weekly threshold,same months 2025,others,30.0,10.0,18.0,0.0,60.0,7.0,,
+weekly threshold,campaign minus before,hit,75.0,,,,2.283828382838282,,-16.326864078964928,20.135900066025282
+weekly threshold,campaign minus untested,hit,75.0,,,,3.0804597701149405,,-15.928033532253474,21.112301587301594
+weekly threshold,campaign minus same months 2025,hit,75.0,,,,-1.2777777777777777,,-24.52327898550725,20.498452696728556
+"account, recent baseline",before,all,303.0,101.0,197.0,171.0,65.01650165016501,21.0,,
+"account, recent baseline",before,test turbines,204.0,68.0,143.0,120.0,70.09803921568627,14.0,,
+"account, recent baseline",before,others,99.0,33.0,54.0,51.0,54.54545454545454,7.0,,
+"account, recent baseline",campaign,all,75.0,25.0,52.0,47.0,69.33333333333334,17.0,,
+"account, recent baseline",campaign,test turbines,48.0,16.0,36.0,34.0,75.0,10.0,,
+"account, recent baseline",campaign,others,27.0,9.0,16.0,13.0,59.25925925925925,7.0,,
+"account, recent baseline",untested,all,261.0,87.0,167.0,142.0,63.984674329501914,21.0,,
+"account, recent baseline",untested,test turbines,174.0,58.0,120.0,98.0,68.96551724137932,14.0,,
+"account, recent baseline",untested,others,87.0,29.0,47.0,44.0,54.02298850574713,7.0,,
+"account, recent baseline",same months 2025,all,72.0,24.0,50.0,49.0,69.44444444444444,19.0,,
+"account, recent baseline",same months 2025,test turbines,42.0,14.0,29.0,28.0,69.04761904761905,12.0,,
+"account, recent baseline",same months 2025,others,30.0,10.0,21.0,21.0,70.0,7.0,,
+"account, recent baseline",campaign minus before,hit,75.0,,,,4.316831683168321,,-10.957755775577564,18.587788778877886
+"account, recent baseline",campaign minus before,named,75.0,,,,6.231023102310241,,-8.335332977840979,20.891608391608397
+"account, recent baseline",campaign minus untested,hit,75.0,,,,5.348659003831424,,-10.268277198610003,19.90991329248269
+"account, recent baseline",campaign minus untested,named,75.0,,,,8.260536398467433,,-7.028154010377018,23.363857889383045
+"account, recent baseline",campaign minus same months 2025,hit,75.0,,,,-0.11111111111110628,,-19.133117651700463,17.62521043771046
+"account, recent baseline",campaign minus same months 2025,named,75.0,,,,-5.3888888888888875,,-24.44545454545455,13.874547101449282
+LightGBM per sensor,before,all,303.0,101.0,232.0,199.0,76.56765676567657,21.0,,
+LightGBM per sensor,before,test turbines,204.0,68.0,164.0,137.0,80.3921568627451,14.0,,
+LightGBM per sensor,before,others,99.0,33.0,68.0,62.0,68.68686868686868,7.0,,
+LightGBM per sensor,campaign,all,75.0,25.0,59.0,54.0,78.66666666666666,17.0,,
+LightGBM per sensor,campaign,test turbines,48.0,16.0,39.0,38.0,81.25,10.0,,
+LightGBM per sensor,campaign,others,27.0,9.0,20.0,16.0,74.07407407407408,7.0,,
+LightGBM per sensor,untested,all,261.0,87.0,198.0,168.0,75.86206896551724,21.0,,
+LightGBM per sensor,untested,test turbines,174.0,58.0,142.0,118.0,81.60919540229885,14.0,,
+LightGBM per sensor,untested,others,87.0,29.0,56.0,50.0,64.36781609195403,7.0,,
+LightGBM per sensor,same months 2025,all,72.0,24.0,60.0,49.0,83.33333333333334,19.0,,
+LightGBM per sensor,same months 2025,test turbines,42.0,14.0,37.0,30.0,88.09523809523809,12.0,,
+LightGBM per sensor,same months 2025,others,30.0,10.0,23.0,19.0,76.66666666666667,7.0,,
+LightGBM per sensor,campaign minus before,hit,75.0,,,,2.0990099009900898,,-11.68388009049774,16.358665269042636
+LightGBM per sensor,campaign minus before,named,75.0,,,,6.323432343234325,,-7.287329844095517,19.685005032957758
+LightGBM per sensor,campaign minus untested,hit,75.0,,,,2.804597701149425,,-11.164467008919775,17.78249737220572
+LightGBM per sensor,campaign minus untested,named,75.0,,,,7.632183908045976,,-5.752547570752429,20.764037894472683
+LightGBM per sensor,campaign minus same months 2025,hit,75.0,,,,-4.666666666666675,,-21.39890285294556,14.087683150183157
+LightGBM per sensor,campaign minus same months 2025,named,75.0,,,,3.9444444444444393,,-9.540208851803055,17.172445609945612
+LightGBM per sensor,campaign minus before,test turbines,,,,,0.8578431372548989,,-14.371783537461903,14.299773093251357
+account minus weekly quota,before,all,303.0,,,,16.831683168316832,,10.561056105610561,22.580645161290324
+account minus weekly quota,campaign,all,75.0,,,,18.666666666666668,,7.6923076923076925,30.434782608695652

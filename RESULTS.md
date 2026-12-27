@@ -12,15 +12,15 @@
 | Fig. S1 | `inj_test_*.csv` | `inject test` |
 | Table S3 | `robhit_boot_*.csv`, `robhit_sensor_*.csv` | `robust boot`, `robust sensor` |
 | Table S4 | `abl_*.csv` | `account_real ablate` |
-| Fig. S2, Table S6 | `rob_drift_*.csv`, `rob_size_*.csv`, `rob_shapes_*.csv` | `robust` |
-| Table S7 | `learn_test_*.csv`, `learn_real_*.csv` | `learn test` |
-| Table S8 | `fair_summary.csv` | `learn_fair` |
-| Fig. S3, Table S9 | `sensors_test_*.csv`, `sensors_fair_*.csv`, `sensors_real_*.csv`, `sensorshit_*.csv` | `sensors test`, `sensors fair` |
-| Table S10 | `quota_*.csv`, `quotahit_*.csv.gz`, summaries `quotasum_table.csv` and `quotasum_diff.csv`; every release day: `quotaday_*` | `quota` |
-| Table S11 | `ops_*.csv` | `operations` |
-| Table S12 | `example_sensor_plan_penmanshiel.csv` | `example_sensor_plan` |
-| Table S16 (typed by hand) | `care_checks_C.csv`, `care_sensors_test_*.csv` | `care_checks`, `care_sensors test` |
-| Table S17 (typed by hand) | `messages_test.csv` | `messages test` |
+| Fig. S2, Table S7 | `rob_drift_*.csv`, `rob_size_*.csv`, `rob_shapes_*.csv` | `robust` |
+| Table S8 | `learn_test_*.csv`, `learn_real_*.csv` | `learn test` |
+| Table S9 | `fair_summary.csv` | `learn_fair` |
+| Fig. S3, Table S10 | `sensors_test_*.csv`, `sensors_fair_*.csv`, `sensors_real_*.csv`, `sensorshit_*.csv` | `sensors test`, `sensors fair` |
+| Table S12 | `quota_*.csv`, `quotahit_*.csv.gz`, summaries `quotasum_table.csv` and `quotasum_diff.csv`; every release day: `quotaday_*` | `quota` |
+| Table S14 | `ops_*.csv` | `operations` |
+| Table S15 | `example_sensor_plan_penmanshiel.csv` | `example_sensor_plan` |
+| Table S21 (typed by hand) | `care_checks_C.csv`, `care_sensors_test_*.csv` | `care_checks`, `care_sensors test` |
+| Table S22 (typed by hand) | `messages_test.csv` | `messages test` |
 | Table 9 (typed from the summary) | `persist_summary.csv` (draws in `persist_*.pkl`, not included) | `persist` |
 | Table 7 | `partshit_*.csv.gz`, `channelhit_penmanshiel_*.csv.gz`, `causalhit_penmanshiel_lgbm.csv.gz`, `lgbmfarmhit_*.csv.gz` | `causal parts`, `channels`, `channels_farms` |
 | Intervals, crew limits and recorded faults for LightGBM per sensor (text) | `lgbmfarmsum_*.csv` | `channels_farms sum` |
@@ -28,16 +28,21 @@
 | Table 5 | `fresh_*.csv`, `fresh_hits.csv.gz`; rows with 32 epochs: `scope_longer.csv` | `fresh`, `scope longer` |
 | Table 8 | `stress_shapes_*.csv`, `stress_shapeshit_*.csv.gz`, summary `stresssum_shapes.csv` | `stress shapes` |
 | Last rows of Table 5 | `stress_later.csv`, `stresssum_later.csv` | `stress later` |
-| Aborted trips, price, memory, half-life, fixed budget, missed visits (text) | `stress_rules_*.csv`, `stresssum_rules.csv`, `stresssum_rulesdiff.csv` | `stress rules` |
-| Table S5 | `stresssum_rules.csv` | `stress rules` |
-| Table S13 | `credit_runs.csv`, `credit_hits.csv.gz`, `credit_table.csv` | `seeds_sensor credit` |
-| Table S14 | `seedsensor_*.csv`, `seedsensorhit_*.csv.gz`, summaries `seedsensorsum_*.csv` | `seeds_sensor fit`, `seeds_sensor sum` |
-| Table S15 | `blocklength.csv` | `seeds_sensor blocks` |
-| Table S19 (typed) | `before_correction/1_service_status/` against the current files | - |
-| Table S20 | `spread_*.csv`, `spreadsum.csv` | `spread farm`, `spread sum` |
-| Table S21 | `scope_credit_*.csv`, `scope_credit.csv` | `scope credit`, `scope sum` |
+| Aborted trips, price, memory, half-life, missed visits (text) | `stress_rules_*.csv`, `stresssum_rules.csv`, `stresssum_rulesdiff.csv` | `stress rules` |
+| Tables S5 and S6 | `regime_budget_*.csv`, summary `regimesum_budget.csv` | `regimes budget`, `regimes sum` |
+| Table S11 | `regime_merge_*.csv.gz`, summaries `regimesum_merge.csv`, `regimesum_mergediff.csv` | `regimes merge`, `regimes sum` |
+| Table S13 | `regime_phase_*.csv.gz`, summary `regimesum_phase.csv` | `regimes phase`, `regimes sum` |
+| Table S19, retrofits (text) | `regime_upgrades_*`, `regime_retrofit_hits.csv.gz`, summaries `regimesum_upgrades.csv`, `regimesum_retrofit.csv` | `regimes upgrades`, `regimes sum` |
+| Table S20 | `regime_audit_*.csv`, `regime_outages_*.csv`, summary `regimesum_audit.csv` (its reference draws are not included) | `regimes audit`, `regimes sum` |
+| Coverage of bootstrap intervals (text) | `regime_coverage.csv` | `regimes coverage` |
+| Table S16 | `credit_runs.csv`, `credit_hits.csv.gz`, `credit_table.csv` | `seeds_sensor credit` |
+| Table S17 | `seedsensor_*.csv`, `seedsensorhit_*.csv.gz`, summaries `seedsensorsum_*.csv` | `seeds_sensor fit`, `seeds_sensor sum` |
+| Table S18 | `blocklength.csv` | `seeds_sensor blocks` |
+| Table S24 (typed) | `before_correction/1_service_status/` against the current files | - |
+| Table S25 | `spread_*.csv`, `spreadsum.csv` | `spread farm`, `spread sum` |
+| Table S26 | `scope_credit_*.csv`, `scope_credit.csv` | `scope credit`, `scope sum` |
 | Visits in the randomised runs (text) | `scope_counts.csv`, `scope_counts_pooled.csv` (draws not included) | `scope counts`, `scope sum` |
-| CARE references on common periods (Table S16, typed) | `scope_care.csv` | `scope care` |
+| CARE references on common periods (Table S21, typed) | `scope_care.csv` | `scope care` |
 | Length of autoencoder training (text) | `scope_curve_*.csv`, `scope_longer.csv`, `scope_longer_diff.csv` | `scope curve`, `fresh score`, `scope longer` |
 | Crew limits before and after the second correction (text) | `before_correction/2_aborted_trips/` against the current files | `causal causal`, `stress rules`, `channels_farms run` |
 | Stops derived from power (text) | `stress_stops.csv` | `stress stops` |
@@ -59,11 +64,13 @@ Commands start with `python -m experiments.`; `ROOT` is the folder with the data
 | Table 7 | `channels ...`, `channels_farms run ...` (stage `causal`) | as Table 4 | all four farms | `partshit_*`, `lgbmfarmhit_*` |
 | Table 8 | `stress shapes ROOT FARM` | eight shapes of disturbance | all four farms | `stress_shapes_*.csv` |
 | Table 9 | `persist ...` (stage `persist`) | 500 draws, seed 7 | all four farms | `persist_summary.csv` |
-| Table S16 | `care_sensors test ROOT both C ...`, `scope care` | reference `both`, frozen on Farms A and B | CARE | `care_*`, `scope_care.csv` |
-| Table S21 | `scope credit ROOT FARM` | at most two trips on weekdays; charge 0 or 1 | the three farms with wind data | `scope_credit*.csv` |
+| Table S21 | `care_sensors test ROOT both C ...`, `scope care` | reference `both`, frozen on Farms A and B | CARE | `care_*`, `scope_care.csv` |
+| Table S26 | `scope credit ROOT FARM` | at most two trips on weekdays; charge 0 or 1 | the three farms with wind data | `scope_credit*.csv` |
 
 The versions of the datasets are in `DATA.md`, the size and source of every downloaded file in `data/files.tsv`, the package versions in `requirements.txt` and the checksum of every file here in `MANIFEST.sha256`. There are no separate configuration files: defaults are constants in the scripts, and the frozen choices are written in `PROTOCOL_CONFIRM.md`. Training uses seed 0, and seeds 1 and 2 where a detector name ends in `_s1` or `_s2`; an ending `_e32` means 32 epochs instead of 8. The alarm counter was written after EnergyFaultDetector, commit 479ac1b89e062e3b31a3c0110ba752f9089895ef; its counting is the same in release v0.8.1 (commit 43ee4a2b230815b832bf69f9656f7d421cb22466), whose alarm function lacks the default reset time. The package itself is not needed.
 
-Fig. 2 is a drawing. Tables 1 to 3 describe the method, the data and the order of development, and Table S18 lists the planned tests. `paper/tab` also holds tables that the manuscript now only summarises in the text (`map`, `persist`, `plan`, `latching`, `load`).
+Fig. 2 is a drawing. Tables 1 to 3 describe the method, the data and the order of development, Table S23 lists the planned tests, Tables S27 and S28 the settings and input channels (see also `SETTINGS.md`) and Table S29 the randomised comparisons. In `stress_rules_*.csv` and `stresssum_rules.csv`, the rows `fixed` / `weekly threshold` used a budget of 1.0 instead of 0.5 by mistake; they are kept as the record of that error (supplement, Sect. S12) and replaced by `regimesum_budget.csv`. `paper/tab` also holds tables that the manuscript now only summarises in the text (`map`, `persist`, `plan`, `latching`, `load`).
+
+Lists of single events: `regime_outages_*.csv` holds every recorded outage of the final test with its turbine, dates, days with evidence and whether it was visited; `stress_days_*.csv` (day) with `causalhit_*_sensor.csv.gz` (turbine, size, visited, sensor named) the added warnings; `regime_upgrades_hits.csv.gz` those of the untouched period. Final outputs are in `results/`; outputs replaced by a correction are only in `results/before_correction/`, apart from the rows named above.
 
 Also included, but not in a table: development runs (`*_dev*`, `evidence_dev.csv`), the first controller study (`confirm_*`, `lockin_*`, `towie_*`), simulations of the original design (`pilotA*`, `budget_*`, `curve.csv`), and exploratory checks (`why_sensor.csv`, `f2_*`). `abl_v1/` holds an earlier run of the ablation; the table script checks that the later run gives the same recall.

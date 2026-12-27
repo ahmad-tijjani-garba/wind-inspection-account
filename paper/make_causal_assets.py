@@ -43,9 +43,26 @@ for k, a, b, c in (("t", "Temperature", "own past and fleet", "maximum"), ("t3",
 tab("channels", L); [print(open(f"paper/tab/{n}.tex").read()) for n in ("fresh", "kinds")]
 
 # ---------- supplement: budget fixed in advance, service records, block length, training seeds ----------
-s, c, L = pd.read_csv("results/stresssum_rules.csv"), pd.read_csv("results/causalsum_table.csv"), []; s = s[s.test == "fixed"].set_index(["farm", "case"]); c = c[(c.ev == "sensor") & (c.test == "sensor") & (c.case == "causal") & (c.policy == "account")].set_index("farm")
-for f, n in F.items(): L.append(" & ".join([n] + ["%.0f & %.2f & %.2f" % (100 * x.recall, x.load, x.worst3m) for x in (c.loc[f], s.loc[f, "weekly threshold"], s.loc[f, "at once"])]) + r"\\")
-tab("fixed", L); s, L = pd.read_csv("results/credit_table.csv"), []
+c = pd.read_csv("results/causalsum_table.csv"); c = c[(c.ev == "sensor") & (c.test == "sensor") & (c.case == "causal") & (c.policy == "account")].set_index("farm")
+B, L = pd.read_csv("results/regimesum_budget.csv").set_index(["farm", "policy", "budget"]).sort_index(), []; G = F | dict(later="Untouched period")
+for f, n in G.items(): L.append(" & ".join([n] + ["%.0f & %.2f & %.2f" % (100 * x.recall, x["load"], x.busiest) for x in (B.loc[f, p, .5] for p in ("account", "threshold", "once", "quota"))]) + r"\\")
+tab("fixed", L); L = []
+for p, n in (("account", "Account"), ("threshold", "Weekly threshold"), ("quota", "Weekly quota"), ("once", "Spending at once")):
+    for f in ("penmanshiel", "towie", "kelmarsh", "later"): x = [B.loc[f, p, k] for k in (.25, .375, .5, .75, 1., 2.)]; L.append(" & ".join([n, G[f]] + ["%.0f / %.2f" % (100 * y.recall, y.busiest) for y in x]) + r"\\"); n = ""
+    L.append(r"\addlinespace")
+tab("tradeoff", L[:-1]); x, L = pd.read_csv("results/regimesum_phase.csv").set_index(["ev", "farm"]), []
+for e, n in (("detectors", "Five detectors"), ("sensor", "Evidence per sensor")):
+    for f in list(G)[:3] + ["edp"] + (["later"] if e == "sensor" else []): y = x.loc[e, f]; L.append(" & ".join([n, G[f], "%.0f" % y.account, "%.0f" % y.used, "%.0f" % y.quota, "%.0f--%.0f" % (y.lowest, y.highest), "$%+.1f$ ($%+.1f$ to $%+.1f$)" % (y["diff"], y.lo, y.hi)]) + r"\\"); n = ""
+tab("phases", L); m, w, L = pd.read_csv("results/regimesum_merge.csv").set_index(["period", "farm", "signal"]).sort_index().hit, pd.read_csv("results/regimesum_mergediff.csv").set_index(["period", "farm", "what"]).sort_index(), []; Z = [("main", f) for f in ("penmanshiel", "towie", "kelmarsh", "edp")] + [("later", "towie")]
+for k, n in (("merged", "Merged score, processed as for the detectors"), ("merged alike, own", "Merged score, processed like a sensor, own past"), ("merged alike, fleet", "Merged score, processed like a sensor, own past and fleet"), ("own", "Separate sensors, own past"), ("three largest, fleet", "Separate sensors, own past and fleet, mean of three largest"), ("fleet", "Separate sensors, own past and fleet, largest")): L.append(" & ".join([n] + ["%.0f" % m[z][k] for z in Z]) + r"\\")
+L.append(r"\addlinespace")
+for k, n in (("own minus merged alike, own", "Separating the sensors, own past"), ("fleet minus merged alike, fleet", "Separating the sensors, own past and fleet")): L.append(" & ".join([n] + ["$%+.0f$ ($%.0f$, $%.0f$)" % tuple(w.loc[z + (k,)][["diff", "lo", "hi"]]) for z in Z]) + r"\\")
+tab("merge", L); u, L = pd.read_csv("results/regimesum_upgrades.csv"), []; u = u[u.group.isin(["all", "test turbines", "others"])]
+for p, n in (("account", "Evidence per sensor, account"), ("weekly quota", r"\quad weekly quota"), ("weekly threshold", r"\quad weekly threshold"), ("account, recent baseline", r"\quad account, recent baseline"), ("LightGBM per sensor", "LightGBM per sensor, account")):
+    y = u[u.policy == p].drop_duplicates(["period", "group"]).set_index(["period", "group"]); L.append(" & ".join([n] + ["%.0f" % y.recall[c] for c in (("untested", "all"), ("before", "all"), ("campaign", "all"), ("same months 2025", "all"), ("before", "test turbines"), ("campaign", "test turbines"), ("before", "others"), ("campaign", "others"))]) + r"\\")
+tab("upgrades", L); y, L = pd.read_csv("results/regimesum_audit.csv"), []
+for z in y.itertuples(): L.append(" & ".join([F.get(z.farm, "All four"), "%s to %s" % (z.start, z.end) if z.farm in F else "", "%d" % z.outages, "%d" % z.reached, "%.1f" % z.expected, "%.0f--%.0f" % (z.lo, z.hi), "%d" % z.visits, "%.1f" % z.usable, "%d" % z.few]) + r"\\")
+tab("outages", L); s, L = pd.read_csv("results/credit_table.csv"), []
 for p, k, n in (("2021-2024", "published", "are in service by the published stops"), ("2021-2024", "derived", "are in service by the power rule"), ("2021-2024", "derived, income lowered", r"\quad the same, income lowered"), ("2021-2024", "produced in 24 h", r"produced power in the last 24\,h"), ("2021-2024", "produced in 48 h", r"produced power in the last 48\,h"), ("later", "derived", "are in service by the power rule"), ("later", "produced in 24 h", r"produced power in the last 24\,h"), ("later", "produced in 48 h", r"produced power in the last 48\,h")):
     x = s[(s.period == p) & (s.rule == k)].iloc[0]
     if k == "published": L.append(r"\multicolumn{9}{l}{\emph{2021 to August 2024}}\\")
