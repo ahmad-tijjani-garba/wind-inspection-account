@@ -50,7 +50,7 @@ Ten exploratory or helper scripts are not in the command list, because no table 
 | `experiments/` | One script per experiment; the first line gives its usage |
 | `tests/` | Unit tests |
 | `PROTOCOL_CONFIRM.md` | Rules written before each test, with later results and amendments. Not publicly registered. |
-| `results/before_correction/` | Results before the correction of the chronological replay (supplement, Table S19) |
+| `results/before_correction/` | Results before the two corrections of the chronological replay (supplement, Sect. S11): service status, and aborted trips |
 | `RESULTS.md` | Which file is behind which table and figure |
 | `DATA.md` | Data sources and licences |
 

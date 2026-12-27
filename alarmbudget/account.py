@@ -18,7 +18,7 @@ def capacity(beta, n, months=1.):
 def run(ev, service, beta=.5, months=1., rest=7, memory=180, start=0, sharp=1., cap=None, access=None, crew=None, learn=None, works=None, abort=0., price=None, floor=None):
     """ev (n, days): evidence, larger = more unusual, NaN = none. service (n, days): earns income. Returns inspections, balance, income, blocked days.
     access (n, days): turbine can be visited; crew: most visits per day. Both only remove visits, so the upper bound is unaffected.
-    works (n, days): False = a planned visit is aborted on the day; it uses a crew slot, no credit, and changes nothing else.
+    works (n, days): False = a planned visit is aborted on the day; it uses a crew slot. All visits of a day are planned in the morning, so its credit stays reserved and returns for the next day.
     abort: credit charged for an aborted visit (0 to 1); with 1 the upper bound covers attempts as well as completed visits.
     price: function (balance / capacity, daily rate) -> share of turbine-days allowed through; None = the rational price of the paper. floor: least evidence for any visit.
     learn: None, ("wait", M) or ("ref", H): what a visit changes for its turbine. wait: doubling waits up to M days, back to `rest` after 60 days beyond the wait without a visit.
@@ -30,7 +30,7 @@ def run(ev, service, beta=.5, months=1., rest=7, memory=180, start=0, sharp=1., 
         if mode == "ref": ref *= .5 ** (1 / par); ev[:, d] = raw[:, d] - ref
         if mode == "wait": wait[d - last > wait + 60] = rest
         inc[d] = r * service[:, d].sum(); A = min(C, A + inc[d]); past = ev[:, max(0, d - memory):d]; past = np.sort(past[np.isfinite(past)])
-        ok = np.isfinite(ev[:, d]) & service[:, d] & (d - last >= wait); made = 0
+        ok = np.isfinite(ev[:, d]) & service[:, d] & (d - last >= wait); made = 0; back = 0.
         if access is not None: ok &= access[:, d]
         for i in sorted(np.flatnonzero(ok), key=lambda j: -ev[j, d]):
             if A < 1 or (crew is not None and made >= crew) or (floor is not None and ev[i, d] < floor): break
@@ -38,12 +38,12 @@ def run(ev, service, beta=.5, months=1., rest=7, memory=180, start=0, sharp=1., 
             if not full and len(past):
                 p = min(1., r * sharp * u / max(1 - u, 1e-9) if price is None else price(u, r))               # share of turbine-days allowed through at this balance
                 if ev[i, d] < past[min(len(past) - 1, int((1 - p) * len(past)))]: break
-            if works is not None and not works[i, d]: made += 1; A -= abort; lost[i, d] = 1; continue
+            if works is not None and not works[i, d]: made += 1; A -= 1; back += 1 - abort; lost[i, d] = 1; continue
             out[i, d] = 1
             if mode == "ref": ref[i] = max(0., raw[i, d])
             if mode == "wait": wait[i] = rest if d - last[i] > 10**6 or d - last[i] > wait[i] + 60 else min(par, 2 * wait[i])
             last[i] = d; A -= 1; made += 1
-        blocked[d] = A > C - max(inc[d], r); bal[d] = A
+        A += back; blocked[d] = A > C - max(inc[d], r); bal[d] = A
     return dict(tickets=out, balance=bal, income=inc, blocked=blocked, C=C, aborted=lost)
 
 def _join(y, how):
@@ -66,7 +66,7 @@ def _sensors(raw, service, beta, months, rest, memory, start, cap, access, crew,
         y = np.where(seen, x, -np.inf); has = seen.any(1); ev[:, d] = np.where(has, _join(y, how), np.nan); top = y.argmax(1)
         ev[~np.isfinite(ev[:, d]), d] = np.nan
         inc[d] = r * service[:, d].sum(); A = min(C, A + inc[d]); past = ev[:, max(start, d - memory):d]; past = np.sort(past[np.isfinite(past)])
-        ok = np.isfinite(ev[:, d]) & service[:, d] & (d - last >= rest); made = 0
+        ok = np.isfinite(ev[:, d]) & service[:, d] & (d - last >= rest); made = 0; back = 0.
         if access is not None: ok &= access[:, d]
         for i in sorted(np.flatnonzero(ok), key=lambda j: -ev[j, d]):
             if A < 1 or (crew is not None and made >= crew) or (floor is not None and ev[i, d] < floor): break
@@ -74,7 +74,7 @@ def _sensors(raw, service, beta, months, rest, memory, start, cap, access, crew,
             if not A > C - max(inc[d], r) and len(past):
                 p = min(1., r * u / max(1 - u, 1e-9) if price is None else price(u, r))
                 if ev[i, d] < past[min(len(past) - 1, int((1 - p) * len(past)))]: break
-            if works is not None and not works[i, d]: made += 1; A -= abort; lost[i, d] = 1; continue
+            if works is not None and not works[i, d]: made += 1; A -= 1; back += 1 - abort; lost[i, d] = 1; continue
             up = seen[i] & ((np.arange(m) == top[i]) | (not named)); out[i, d] = 1; why[i, d] = top[i]; ref[i] = np.where(up, np.maximum(0, np.nan_to_num(raw[i, :, d])), ref[i]); S[i] = 0; last[i] = d; A -= 1; made += 1
-        blocked[d] = A > C - max(inc[d], r); bal[d] = A
+        A += back; blocked[d] = A > C - max(inc[d], r); bal[d] = A
     return dict(tickets=out, balance=bal, income=inc, blocked=blocked, C=C, aborted=lost, why=why)

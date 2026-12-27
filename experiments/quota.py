@@ -12,16 +12,17 @@ def quota(ev, sv, every, start, access=None, crew=None, rest=7, rotate=None, wor
     n, T = sv.shape; X = ev[:, None] if ev is not None and ev.ndim == 2 else ev; r = b / 30.4375; C = capacity(BETA, n); cap = C + every * r * n; A = C / 2; free = 0
     out = np.zeros((n, T), np.uint8); last = np.full(n, -10.**6) if rotate is None else -10.**6 - rotate.permutation(n); ref = 0. if X is None else np.zeros(X.shape[:2])
     for d in range(start, T):
-        A = min(cap, A + r * sv[:, d].sum()); ref = ref * .5 ** (1 / H); ok = sv[:, d] & (d - last >= rest); made = 0
+        A = min(cap, A + r * sv[:, d].sum()); ref = ref * .5 ** (1 / H); ok = sv[:, d] & (d - last >= rest); made = back = 0
         if (d - start) % every == 0: free = int(A + 1e-9)
         if rotate is None: x = X[:, :, d] - ref; e = np.where(np.isfinite(x), x, -np.inf).max(1); ok &= np.isfinite(e)
         else: e = -last
         if access is not None: ok = ok & access[:, d]
         for i in sorted(np.flatnonzero(ok), key=lambda j: -e[j]):
             if free < 1 or (crew is not None and made >= crew): break
-            if works is not None and not works[i, d]: made += 1; continue
+            if works is not None and not works[i, d]: made += 1; free -= 1; back += 1; continue          # planned in the morning: the released credit is free again on the next day only
             out[i, d] = 1; last[i] = d; A -= 1; free -= 1; made += 1
             if rotate is None and learn: ref[i] = np.where(np.isfinite(X[i, :, d]), np.maximum(0, np.nan_to_num(X[i, :, d])), ref[i])
+        free += back
     return out
 
 def policies(v, sv, start, learn, **k):

@@ -61,3 +61,10 @@ if os.path.exists("results/seedsensorsum_recall.csv"):
     for p, f, n in [("main", f, n) for f, n in F.items()] + [("later", "towie", "Untouched period")]:
         g = s[(s.period == p) & (s.farm == f)]; q = d[(d.period == p) & (d.farm == f) & (d.what == "fleet minus temperature")].iloc[0]; L.append(" & ".join([n] + [" / ".join("%.0f" % v for v in g[g.signal == k].sort_values("seed").recall) for k in ("merged", "own", "fleet")] + ["%.0f" % tm["later" if p == "later" else f], iv(q)]) + r"\\")
     tab("seeds", L)
+if os.path.exists("results/spreadsum.csv"):
+    s, L = pd.read_csv("results/spreadsum.csv"), []; s = s[s.test == "warnings"]; dt = lambda x: pd.Timestamp(x).strftime("%-d %b %Y" if os.name != "nt" else "%#d %b %Y")
+    for p in ("account", "weekly quota"):
+        L.append(r"\multicolumn{9}{l}{\emph{%s}}\\" % p.capitalize())
+        for f, n in (("penmanshiel", "Penmanshiel"), ("towie", "Hill of Towie"), ("kelmarsh", "Kelmarsh"), ("later", "Untouched period")):
+            r = s[(s.policy == p) & (s.period == f)].iloc[0]; L.append(" & ".join([n, "%d" % r.changed_days, dt(r.first_status), dt(r.first_visit), "%.0f of %.0f" % (r.only_new, r.visits), "%.0f of %.0f" % (r.other_choice, r.days_with_visit), "%d / %d of %d" % (r.lost, r.gained, r.events), "%.1f / %.1f" % (r.recall_old, r.recall_new), "%.1f--%.1f" % (r.draw_lo, r.draw_hi)]) + r"\\")
+    tab("spread", L)

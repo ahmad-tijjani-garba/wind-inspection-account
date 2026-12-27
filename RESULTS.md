@@ -33,7 +33,9 @@
 | Table S13 | `credit_runs.csv`, `credit_hits.csv.gz`, `credit_table.csv` | `seeds_sensor credit` |
 | Table S14 | `seedsensor_*.csv`, `seedsensorhit_*.csv.gz`, summaries `seedsensorsum_*.csv` | `seeds_sensor fit`, `seeds_sensor sum` |
 | Table S15 | `blocklength.csv` | `seeds_sensor blocks` |
-| Table S19 (typed) | `before_correction/` against the current files | - |
+| Table S19 (typed) | `before_correction/1_service_status/` against the current files | - |
+| Table S20 | `spread_*.csv`, `spreadsum.csv` | `spread farm`, `spread sum` |
+| Crew limits before and after the second correction (text) | `before_correction/2_aborted_trips/` against the current files | `causal causal`, `stress rules`, `channels_farms run` |
 | Stops derived from power (text) | `stress_stops.csv` | `stress stops` |
 | Fleet blocks, 5000 draws, horizons, false alarms and power of the check (text) | `stresssum_blocks.csv`, `stresssum_null.csv`, `stresssum_false.csv`, `stresssum_power.csv` (draws not included) | `stress null`, `stress power`, `stress sum` |
 | Reference of the named sensor only (text) | `named_*.csv`, `namedsum.csv` | `causal named` |

@@ -2,9 +2,14 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper and this repository."
 title: "Code and results for: Detector-Agnostic Wind Farm Inspection Planning with Deterministic Workload Bounds and Sensor-Level Evidence"
 type: software
-version: "1.1.0"
+version: "1.2.0"
 license: MIT
 date-released: 2026-12-27
 repository-code: "https://github.com/ahmad-tijjani-garba/wind-inspection-account"
 authors:
-  - name: "The authors of the paper"
+  - family-names: "Garba"
+    given-names: "Ahmad Tijjani"
+    orcid: "https://orcid.org/0009-0006-5518-6203"
+  - family-names: "Ganji"
+    given-names: "Ehsan"
+    orcid: "https://orcid.org/0000-0002-8189-4709"
