@@ -1,0 +1,43 @@
+farm,channel,used,early_drop,fit,cal,worst,worst_year
+kelmarsh,Nacelle ambient temperature (°C),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Nacelle temperature (°C),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Wind speed (m/s),True,False,0.0,0.0,3.677809202614187e-06,2020
+kelmarsh,Gearbox speed (RPM),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Power (kW),True,False,0.0,0.0,0.0,2017
+kelmarsh,Blade angle (pitch position) A (°),True,False,0.0,0.0,0.04562707418374039,2021
+kelmarsh,Front bearing temperature (°C),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Rear bearing temperature (°C),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Stator temperature 1 (°C),True,False,0.0,0.0,3.677809202614187e-06,2020
+kelmarsh,Transformer temperature (°C),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Gear oil inlet temperature (°C),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Generator bearing rear temperature (°C),True,False,0.0,0.0,3.677809202614187e-06,2020
+kelmarsh,Generator bearing front temperature (°C),True,False,0.0,0.0,3.677809202614187e-06,2020
+kelmarsh,Gear oil temperature (°C),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Rotor bearing temp (°C),True,False,0.0,0.0,3.636152078424528e-06,2019
+kelmarsh,Transformer cell temperature (°C),True,False,0.0,0.0,0.045631048667554304,2021
+kelmarsh,Temperature motor axis 1 (°C),False,True,0.43931436193541606,0.0,0.43931436193541606,2017
+kelmarsh,Temperature motor axis 2 (°C),False,True,0.43931436193541606,0.0,0.43931436193541606,2017
+kelmarsh,Temperature motor axis 3 (°C),False,True,1.0,0.19768197697182108,1.0,2017
+kelmarsh,Temp. top box (°C),True,False,0.0,0.0,7.355618405228374e-06,2020
+kelmarsh,Hub temperature (°C),True,False,0.0,0.0,3.636152078424528e-06,2019
+penmanshiel,Nacelle ambient temperature (°C),True,False,0.0023030674286023713,0.0030286605260471844,0.011473011998077034,2022
+penmanshiel,Nacelle temperature (°C),True,False,0.0023030674286023713,0.0030286605260471844,0.011473011998077034,2022
+penmanshiel,Wind speed (m/s),True,False,0.0,0.0,1.8396116211945334e-06,2021
+penmanshiel,Gearbox speed (RPM),True,False,0.0023030674286023713,0.0030356998300008096,0.0036681855726618997,2021
+penmanshiel,Power (kW),True,False,0.0,0.0,0.0,2019
+penmanshiel,Blade angle (pitch position) A (°),True,False,0.0023030674286023713,0.003040979307966028,0.009197161921192512,2022
+penmanshiel,Front bearing temperature (°C),True,False,0.0023030674286023713,0.003037459655989216,0.009197161921192512,2022
+penmanshiel,Rear bearing temperature (°C),True,False,0.0023030674286023713,0.003037459655989216,0.009197161921192512,2022
+penmanshiel,Stator temperature 1 (°C),True,False,0.0,0.0,0.0,2019
+penmanshiel,Transformer temperature (°C),True,False,0.0023030674286023713,0.0030339400040124034,0.009197161921192512,2022
+penmanshiel,Gear oil inlet temperature (°C),True,False,0.0023013752409252203,0.0030110622661631216,0.0036681855726618997,2021
+penmanshiel,Generator bearing rear temperature (°C),True,False,0.0,0.0,0.0,2019
+penmanshiel,Generator bearing front temperature (°C),True,False,0.0,0.0,0.0,2019
+penmanshiel,Gear oil temperature (°C),True,False,0.0023030674286023713,0.0030356998300008096,0.0036681855726618997,2021
+penmanshiel,Rotor bearing temp (°C),True,False,0.0,0.0,4.505722267279445e-05,2023
+penmanshiel,Transformer cell temperature (°C),True,False,0.0023030674286023713,0.0030339400040124034,0.009197161921192512,2022
+penmanshiel,Temperature motor axis 1 (°C),True,False,0.0,0.0,0.0,2019
+penmanshiel,Temperature motor axis 2 (°C),True,False,0.0,0.0,0.0,2019
+penmanshiel,Temperature motor axis 3 (°C),True,False,0.0,0.0,0.0,2019
+penmanshiel,Temp. top box (°C),True,False,0.0,0.0,0.0,2019
+penmanshiel,Hub temperature (°C),True,False,0.0,0.0,0.0,2019

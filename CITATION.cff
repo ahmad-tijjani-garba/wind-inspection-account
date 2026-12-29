@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper and this repository."
 title: "Code and results for: Detector-Agnostic Wind Farm Inspection Planning with Deterministic Workload Bounds and Sensor-Level Evidence"
 type: software
-version: "1.4.1"
+version: "1.5.0"
 license: MIT
-date-released: 2026-12-28
+date-released: "2026-12-29"
 repository-code: "https://github.com/ahmad-tijjani-garba/wind-inspection-account"
 authors:
   - family-names: "Garba"

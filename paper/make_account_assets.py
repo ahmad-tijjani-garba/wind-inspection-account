@@ -6,7 +6,7 @@ mpl.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.spines.
 rd = lambda p: pd.concat([pd.read_csv(f) for f in sorted(glob.glob(f"results/{p}"))], ignore_index=True); M = {}
 def save(f, n): f.savefig(f"paper/fig/{n}.pdf", bbox_inches="tight"); f.savefig(f"paper/fig/{n}.png", dpi=170, bbox_inches="tight"); plt.close(f)
 def tab(n, L): open(f"paper/tab/{n}.tex", "w", newline="\n").write("\n".join(L) + "\n")
-P3 = [("account", "Inspection account", C[0], "o"), ("ticket", "Ticket controller", C[2], "s"), ("rolling", "Rolling recalibration", C[1], "^")]
+P3 = [("account", "Inspection account", C[0], "o"), ("ticket", "TBC", C[2], "s"), ("rolling", "RRC", C[1], "^")]
 
 # Schematic
 f, ax = plt.subplots(figsize=(7.2, 2.75)); ax.set_xlim(0, 100); ax.set_ylim(0, 38); ax.axis("off")
@@ -47,7 +47,7 @@ for ax, fm in zip(A, FARMS):
     ax.axhline(100 * d[(d.farm == fm) & (d.policy == "random")].recall.mean(), color=MUTE, lw=1.2, ls=(0, (4, 3)), label="Random inspection")
     for p, n, c, mk in P3[::-1]: y = d[(d.farm == fm) & (d.policy == p)].groupby("f").recall.mean(); ax.plot(range(5), 100 * y, color=c, lw=1.8, marker=mk, ms=5, mec="white", mew=.7, label=n)
     ax.set_title(f"{FN[fm]}\nn = {int(d[d.farm == fm].faults.iloc[0])}"); ax.set_xticks(range(5), ["none", "1.1", "1.25", "1.5", "2"], fontsize=7); ax.set_ylim(0, 100)
-A[0].set_ylabel("Added warnings caught (%)"); f.supxlabel("Factor by which the score has risen after 14 days", fontsize=8, y=-.06); h, l = A[0].get_legend_handles_labels(); f.legend(h[::-1], l[::-1], loc="upper center", ncol=4, bbox_to_anchor=(.5, 1.17)); save(f, "injected")
+A[0].set_ylabel("Added warnings reached (%)"); f.supxlabel("Factor by which the score has risen after 14 days", fontsize=8, y=-.06); h, l = A[0].get_legend_handles_labels(); f.legend(h[::-1], l[::-1], loc="upper center", ncol=4, bbox_to_anchor=(.5, 1.17)); save(f, "injected")
 q = d[d.f > 1]; m = q.groupby(["farm", "policy"]).recall.mean(); per = q.pivot_table(index=["farm", "det"], columns="policy", values="recall")
 for fm, s in KEY.items():
     for p, k in (("account", "A"), ("ticket", "T"), ("rolling", "R"), ("naive", "N"), ("random", "Z")): M[f"Inj{s}{k}"] = f"{100*m[fm, p]:.0f}"
@@ -57,7 +57,7 @@ for fk, k in ((1.1, "Low"), (1.25, "Mid"), (1.5, "High"), (2., "Top")): z = w[w.
 
 # Ablation
 b = rd("abl_*.csv"); o_ = b[b.farm != "penmanshiel"].reset_index(drop=True); v1 = pd.concat(pd.read_csv(x) for x in sorted(glob.glob("results/abl_v1/abl_*.csv"))).reset_index(drop=True); assert np.allclose(o_.recall, v1.recall) and len(o_) == len(v1) == 600 and len(b) == 800
-W = "weekly threshold, same evidence, eta="; N = [("account", "Inspection account"), (None, "\\quad spending at once (no price)"), ("account, no fleet median", "\\quad without the fleet median"), (W + "0.3", "Weekly threshold, same evidence, $\\eta=0.3$"), (W + "1.0", "Weekly threshold, same evidence, $\\eta=1$")]; R = []
+W = "weekly threshold, same evidence, eta="; N = [("account", "Inspection account"), (None, "\\quad immediate spending (no price)"), ("account, no fleet median", "\\quad without the fleet median"), (W + "0.3", "WTC, same evidence, $\\eta=0.3$"), (W + "1.0", "WTC, same evidence, $\\eta=1$")]; R = []
 for p, n in N:
     z = b[b.policy == p] if p else d[d.policy == "naive"]; y = z[z.f > 1].groupby("farm").recall.mean(); e = z.groupby("farm").excess.max(); u = z.groupby("farm").worst3m.max(); R.append(n + " & " + " & ".join(f"{100*y[k]:.0f}" for k in FARMS) + " & " + " & ".join(f"{u[k]:.2f}" for k in FARMS) + " & " + " & ".join(f"{e[k]:.1f}" for k in FARMS) + r" \\")
 tab("ablation", R)
@@ -78,7 +78,7 @@ for (p, n, c, mk) in P3:
     for x, v in zip(X, y): ax.plot([x + dx] * 2, [v["none"], v["shared"]], color=c, lw=1.6)
     ax.scatter(X + dx, [v["none"] for v in y], s=20, fc="white", ec=c, marker=mk, lw=1.2, zorder=3); ax.scatter(X + dx, [v["shared"] for v in y], s=20, color=c, marker=mk, zorder=4, label=n)
 ax.axhline(1, color=INK, lw=1); ax.set_xticks(X, ["Penmanshiel", "Hill of Towie", "Kelmarsh", "EDP"], fontsize=6.8); ax.set_ylim(0, 4); ax.grid(axis="x", visible=False); ax.set_ylabel("Busiest 3 months (× budget)"); ax.set_title("(a) Fleet-wide score drift")
-ax = A[1]; z = sz[sz.rel].groupby("size").recall.agg(["mean", "std"]); y0 = sz[~sz.rel].groupby("size").recall.mean(); ax.plot(z.index, 100 * z["mean"], color=C[0], marker="o", ms=5, mec="white", mew=.7); ax.plot(y0.index, 100 * y0, color=MUTE, marker="o", ms=5, mec="white", mew=.7, ls=(0, (4, 3))); ax.text(21, 100 * z["mean"].iloc[-1] + 2.5, "with fleet median", ha="right", color=INK, fontsize=7); ax.text(21, 100 * y0.iloc[-1] - 7, "without", ha="right", color=INK, fontsize=7); ax.set_ylim(40, 100); ax.set_xticks([4, 6, 10, 14, 21]); ax.set_xlabel("Turbines in the fleet"); ax.set_ylabel("Added warnings caught (%)"); ax.set_title("(b) Fleet size, Hill of Towie")
+ax = A[1]; z = sz[sz.rel].groupby("size").recall.agg(["mean", "std"]); y0 = sz[~sz.rel].groupby("size").recall.mean(); ax.plot(z.index, 100 * z["mean"], color=C[0], marker="o", ms=5, mec="white", mew=.7); ax.plot(y0.index, 100 * y0, color=MUTE, marker="o", ms=5, mec="white", mew=.7, ls=(0, (4, 3))); ax.text(21, 100 * z["mean"].iloc[-1] + 2.5, "with fleet median", ha="right", color=INK, fontsize=7); ax.text(21, 100 * y0.iloc[-1] - 7, "without", ha="right", color=INK, fontsize=7); ax.set_ylim(40, 100); ax.set_xticks([4, 6, 10, 14, 21]); ax.set_xlabel("Turbines in the fleet"); ax.set_ylabel("Added warnings reached (%)"); ax.set_title("(b) Fleet size, Hill of Towie")
 cs = [("none", "No limits"), ("late data", "Scores a day late"), ("weekdays", "Weekdays only"), ("wind limit", "Wind limit"), ("two visits a day", "Two visits a day"), ("all", "All limits")]
 h, l = A[0].get_legend_handles_labels(); f.legend(h, l, loc="upper center", ncol=3, bbox_to_anchor=(.5, 1.1)); save(f, "robust")
 R = []
@@ -123,12 +123,12 @@ for b_, k in (("mean", "Mean"), (best, "Best")): h_ = lambda i: 100 * (s_.new.to
 for fm, k in KEY.items(): M.update({f"Sen{k}": f"{rc['account+rule', fm]:.0f}", f"SenN{k}": f"{100*u.named.mean()[fm]:.0f}"})
 f, A = plt.subplots(1, 2, figsize=(7.2, 2.7), gridspec_kw=dict(wspace=.3)); ax = A[0]; w = z.groupby("f").mean() * 100; X = np.arange(3); rn = 100 * u.random.mean()["penmanshiel"]
 ax.fill_between(X, w[D_].min(axis=1), w[D_].max(axis=1), color=C[1], alpha=.18, lw=0); ax.plot(X, w["mean"], color=C[1], lw=2, marker="^", ms=6, mec="white", mew=.8, label="Five detectors: mean and range"); ax.plot(X, w.new, color=C[0], lw=2, marker="o", ms=6, mec="white", mew=.8, label="Evidence per sensor"); ax.axhline(rn, color=MUTE, lw=1.2, ls=(0, (4, 3)), label="Random inspection")
-ax.set_xticks(X, ["3 °C", "6 °C", "10 °C"]); ax.set_xlabel("Rise of one sensor over 14 days"); ax.set_ylabel("Warnings caught (%)"); ax.set_ylim(0, 100); ax.set_title("(a) Penmanshiel, same warnings"); h, l = ax.get_legend_handles_labels(); ax.legend([h[1], h[0], h[2]], [l[1], l[0], l[2]], loc="upper left", fontsize=7)
+ax.set_xticks(X, ["3 °C", "6 °C", "10 °C"]); ax.set_xlabel("Rise of one sensor over 14 days"); ax.set_ylabel("Warnings reached (%)"); ax.set_ylim(0, 100); ax.set_title("(a) Penmanshiel, same warnings"); h, l = ax.get_legend_handles_labels(); ax.legend([h[1], h[0], h[2]], [l[1], l[0], l[2]], loc="upper left", fontsize=7)
 ax = A[1]; mk = dict(penmanshiel="o", towie="s", kelmarsh="^", edp="D")
 for fm in FARMS:
     for q, c in (("weekly+rule", C[1]), ("account+rule", C[0])): ax.scatter(bz[q, fm], rc[q, fm], s=36, color=c, marker=mk[fm], ec="white", lw=.8, zorder=3)
     ax.plot([bz["account+rule", fm], bz["weekly+rule", fm]], [rc["account+rule", fm], rc["weekly+rule", fm]], color="#9c9c9c", lw=.8); ax.text(bz["account+rule", fm] - .04, rc["account+rule", fm], FN[fm], ha="right", va="center", fontsize=7, color=INK)
-ax.axvline(4 / 3, color=INK, lw=1, ls=(0, (4, 3))); ax.text(4 / 3 + .02, 4, "4/3: planning limit", fontsize=7, color=INK); ax.set_xlim(.75, 2.3); ax.set_ylim(0, 100); ax.set_xlabel("Busiest 3 months (× budget)"); ax.set_title("(b) Same evidence, two ways to spend"); ax.text(1.27, 92, "Account", ha="right", weight="bold", fontsize=7.5, color=INK); ax.text(2.0, 92, "Weekly threshold", ha="center", weight="bold", fontsize=7.5, color=INK)
+ax.axvline(4 / 3, color=INK, lw=1, ls=(0, (4, 3))); ax.text(4 / 3 + .02, 4, "4/3: planning limit", fontsize=7, color=INK); ax.set_xlim(.75, 2.3); ax.set_ylim(0, 100); ax.set_xlabel("Busiest 3 months (× budget)"); ax.set_title("(b) Same evidence, two ways to spend"); ax.text(1.27, 92, "Account", ha="right", weight="bold", fontsize=7.5, color=INK); ax.text(2.0, 92, "WTC", ha="center", weight="bold", fontsize=7.5, color=INK)
 save(f, "sensors"); print(w.round(1), open("paper/tab/sensors.tex").read(), best)
 try: e = pd.read_csv("results/example_sensor_plan_penmanshiel.csv"); tv = e.turbine.value_counts(); M.update(SPlanN=len(e), SPlanTop=tv.iloc[0]); tab("splan", [f"{pd.Timestamp(q.day).strftime('%a %d %b %Y')} & {q.turbine} & {q.look_at.replace(' (°C)', '')} & {q.above_own_and_fleet:.1f} & {q.balance_left:.1f}" + r" \\" for q in e.head(8).itertuples()])
 except FileNotFoundError: print("no example yet")

@@ -11,11 +11,11 @@ b = .5 * 7 / 30.4375
 d = pd.read_csv("results/trace_towie_iforest.csv"); T = 17; d = d[d.turbine == T]; o, r = (d[d.rule == x].reset_index() for x in ("original", "repaired")); x = pd.to_datetime(o.start)
 f, A = plt.subplots(3, 1, figsize=(6.6, 3.0), sharex=True, gridspec_kw=dict(hspace=.42, height_ratios=[1.25, .8, 1.15]))
 M.update(TrSlo=f"{(o.score_min/o.tau0).min():.1f}", TrShi=f"{(o.score_max/o.tau0).max():.1f}"); A[0].plot(x, o.tau / o.tau0, color=C[1], lw=1.8); A[0].plot(x, r.tau / r.tau0, color=C[0], lw=1.8); A[0].set_yscale("log"); A[0].set_ylabel("Relative\nthreshold"); A[0].set_title("(a) Alarm threshold")
-A[0].annotate("Event count", (x[200], o.tau[200] / o.tau0[0]), (-8, -14), textcoords="offset points", ha="right", color=INK); A[0].annotate("Ticket count", (x[300], 1), (0, 9), textcoords="offset points", ha="center", color=INK)
+A[0].annotate("EBC", (x[200], o.tau[200] / o.tau0[0]), (-8, -14), textcoords="offset points", ha="right", color=INK); A[0].annotate("TBC", (x[300], 1), (0, 9), textcoords="offset points", ha="center", color=INK)
 A[1].plot(x, 100 * o.in_alarm, color=C[1], lw=1.4); A[1].plot(x, 100 * r.in_alarm, color=C[0], lw=1.4); A[1].set_ylabel("In alarm (%)"); A[1].set_title("(b) Share of assessable time in alarm, by week"); A[1].set_ylim(-4, 106)
 bud = b * np.arange(1, len(x) + 1); A[2].plot(x, bud, color=MUTE, lw=1.2, ls=(0, (4, 3))); A[2].plot(x, o.events.cumsum(), color=C[1], lw=1.8); A[2].plot(x, o.tickets.cumsum(), color=C[1], lw=1.8, ls=(0, (1.2, 1.2))); A[2].plot(x, r.tickets.cumsum(), color=C[0], lw=1.8)
-A[2].set_ylabel("Count"); A[2].set_title("(c) What each rule reports, and what inspectors would face")
-for y, t, dy in ((o.tickets.sum(), "Event-count rule: inspections due", 0), (o.events.sum(), "Event-count rule: events it reports", -6), (r.tickets.sum(), "Ticket-count rule: inspections due", 9), (bud[-1], "Budget", 1)): A[2].annotate(t, (x.iloc[-1], y), (5, dy), textcoords="offset points", va="center", color=INK, fontsize=7.5)
+A[2].set_ylabel("Count"); A[2].set_title("(c) Events reported and inspections due")
+for y, t, dy in ((o.tickets.sum(), "EBC: inspections due", 0), (o.events.sum(), "EBC: events reported", -6), (r.tickets.sum(), "TBC: inspections due", 9), (bud[-1], "Budget", 1)): A[2].annotate(t, (x.iloc[-1], y), (5, dy), textcoords="offset points", va="center", color=INK, fontsize=7.5)
 save(f, "trace"); M.update(TrEv=f"{o.events.mean()/b:.2f}", TrTk=f"{o.tickets.mean()/b:.1f}", TrRep=f"{r.tickets.mean()/b:.2f}")
 
 # Fig 2: latching
@@ -56,7 +56,7 @@ for k, m in ((1, 1), (12, 18), (24, 36), (72, 144)): R.append(f"{k}-of-{m} & " +
 tab("persist", R)
 
 # Fig 3 and table: load
-D = rd("seed_load_*.csv"); PN = [("static", "Fixed threshold"), ("rolling", "Rolling recalibration"), ("rolling, matched load", "Rolling, matched load"), ("repaired", "Ticket controller")]; R = []
+D = rd("seed_load_*.csv"); PN = [("static", "Fixed threshold"), ("rolling", "RRC"), ("rolling, matched load", "RRC, matched load"), ("repaired", "TBC")]; R = []
 f, A = plt.subplots(1, 3, figsize=(7.2, 2.5), sharey=True, sharex=True, gridspec_kw=dict(wspace=.1))
 for ax, fm in zip(A, FARMS):
     for i, (p, n) in enumerate(PN):

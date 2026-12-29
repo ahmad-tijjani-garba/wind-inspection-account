@@ -18,7 +18,7 @@ The same values are used on every farm. Table "Specification" in the supplement 
 | Added warnings | two placements (seeds 0, 1), sensor drawn with seeds 100, 101; 3, 6, 10 °C | `experiments/inject.py: place`, `experiments/sensors.py: cache` |
 | Ties | lower turbine number, then first sensor in the list | `alarmbudget/account.py` |
 | Event controller | weekly target 0.125 (= beta / 4), as first proposed; all rates are reported relative to 0.115 | `alarmbudget/policies.py` |
-| Ticket controller, weekly threshold, quotas | 0.115 per week (= 7 x 0.5 / 30.4375) | `alarmbudget/engine.py: B_PER_MONTH` |
+| Ticket-budget controller (TBC), weekly-threshold controller (WTC), quotas | 0.115 per week (= 7 x 0.5 / 30.4375) | `alarmbudget/engine.py: B_PER_MONTH` |
 
 Channels of each farm: `experiments/prep_towie.py` (Hill of Towie), `experiments/prep_kelmarsh.py` (Kelmarsh and Penmanshiel), `experiments/edp.py` (EDP).
 
