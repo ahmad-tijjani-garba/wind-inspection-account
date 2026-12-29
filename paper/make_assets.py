@@ -45,7 +45,7 @@ for v, n in (("A", "Package default"), ("B", "CARE threshold"), ("C", "Slow to c
     for i, (md, t) in enumerate((("plain", "every week"), ("freeze", "paused when down"), ("prorated", "budget pro rata"))):
         z = F5[(F5.variant == v) & (F5["mode"] == md)]; w = z[z.farm != "edp"].tickets_x
         R.append((n if i == 0 else "") + f" & {t} & " + " & ".join(" / ".join(map(str, z[(z.farm == fm) & (z.det != "pca")].groupby("seed").locked.sum())) for fm in FARMS) + f" & {w.min():.1f}--{w.max():.1f}" + r" \\" + (r"\midrule" if i == 2 and v != "C" else ""))
-tab("freeze", R); w = F5[(F5.variant == "A") & (F5["mode"] == "freeze") & (F5.farm != "edp")]; M.update(FrzLo=f"{w.tickets_x.min():.2f}", FrzHi=f"{w.tickets_x.max():.2f}"); assert w.locked.sum() == 0
+tab("freeze", R); w = F5[(F5.variant == "A") & (F5["mode"] == "freeze") & (F5.farm != "edp")]; M.update(FrzLo=f"{w.tickets_x.min():.2f}", FrzHi=f"{w.tickets_x.max():.2f}"); assert w.locked.sum() == 0; w = F5[(F5.variant == "A") & (F5["mode"] == "prorated") & (F5.farm != "edp")]; M.update(FrzPLo=f"{w.tickets_x.min():.2f}", FrzPHi=f"{w.tickets_x.max():.2f}"); assert w.locked.sum() == 0
 
 # Table: repair clears alarm and persistence
 u = rd("f1_*_*.csv"); u = u[u.rule == "original"]; R = []

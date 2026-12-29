@@ -1,0 +1,193 @@
+farm,kind,what,diff,lo,hi
+edp,one,"temperature, two-sided minus temperature",8.333333333333332,-4.166666666666669,20.833333333333332
+edp,one,"lgbm per sensor, two-sided minus lgbm per sensor",-27.083333333333336,-47.916666666666664,-12.5
+edp,one,"lgbm merged, upward minus lgbm merged",-12.5,-29.166666666666668,12.5
+edp,one,"temperature, two-sided minus lgbm merged",2.0833333333333313,-25.0,35.41666666666667
+edp,one,"lgbm per sensor, two-sided minus lgbm merged",-10.416666666666668,-37.50000000000001,18.75
+edp,one,"lgbm per sensor, two-sided minus temperature, two-sided",-12.5,-22.916666666666664,2.083333333333326
+edp,three,"temperature, two-sided minus temperature",10.416666666666663,-2.083333333333326,20.833333333333336
+edp,three,"lgbm per sensor, two-sided minus lgbm per sensor",-8.333333333333337,-25.0,4.166666666666674
+edp,three,"lgbm merged, upward minus lgbm merged",2.083333333333337,-16.666666666666675,20.833333333333336
+edp,three,"temperature, two-sided minus lgbm merged",8.333333333333337,-12.5,41.666666666666664
+edp,three,"lgbm per sensor, two-sided minus lgbm merged",0.0,-22.916666666666675,22.916666666666664
+edp,three,"lgbm per sensor, two-sided minus temperature, two-sided",-8.333333333333337,-20.833333333333336,4.1666666666666625
+edp,accelerating,"temperature, two-sided minus temperature",18.75,4.166666666666669,33.333333333333336
+edp,accelerating,"lgbm per sensor, two-sided minus lgbm per sensor",-10.416666666666668,-33.33333333333333,12.5
+edp,accelerating,"lgbm merged, upward minus lgbm merged",-10.416666666666668,-33.33333333333333,12.500000000000004
+edp,accelerating,"temperature, two-sided minus lgbm merged",0.0,-20.833333333333325,27.083333333333332
+edp,accelerating,"lgbm per sensor, two-sided minus lgbm merged",-10.416666666666668,-37.50000000000001,18.75
+edp,accelerating,"lgbm per sensor, two-sided minus temperature, two-sided",-10.416666666666668,-25.0,6.25
+edp,on and off,"temperature, two-sided minus temperature",24.999999999999996,6.25,43.75
+edp,on and off,"lgbm per sensor, two-sided minus lgbm per sensor",-14.583333333333332,-33.33333333333333,-2.083333333333337
+edp,on and off,"lgbm merged, upward minus lgbm merged",-18.75,-41.666666666666664,4.166666666666669
+edp,on and off,"temperature, two-sided minus lgbm merged",-2.083333333333337,-25.0,25.000000000000007
+edp,on and off,"lgbm per sensor, two-sided minus lgbm merged",-18.75,-43.75,12.5
+edp,on and off,"lgbm per sensor, two-sided minus temperature, two-sided",-16.666666666666664,-25.0,-6.25
+edp,with load,"temperature, two-sided minus temperature",20.833333333333336,6.25,31.25
+edp,with load,"lgbm per sensor, two-sided minus lgbm per sensor",-12.5,-33.33333333333333,4.166666666666669
+edp,with load,"lgbm merged, upward minus lgbm merged",-16.666666666666668,-41.66666666666667,8.333333333333334
+edp,with load,"temperature, two-sided minus lgbm merged",0.0,-25.0,31.25
+edp,with load,"lgbm per sensor, two-sided minus lgbm merged",-16.666666666666668,-43.75,18.75
+edp,with load,"lgbm per sensor, two-sided minus temperature, two-sided",-16.666666666666668,-25.0,-6.25
+edp,falling,"temperature, two-sided minus temperature",37.5,12.5,58.333333333333336
+edp,falling,"lgbm per sensor, two-sided minus lgbm per sensor",16.666666666666668,-8.333333333333334,45.833333333333336
+edp,falling,"lgbm merged, upward minus lgbm merged",-35.416666666666664,-54.166666666666664,-6.25
+edp,falling,"temperature, two-sided minus lgbm merged",-4.1666666666666625,-22.916666666666664,27.083333333333332
+edp,falling,"lgbm per sensor, two-sided minus lgbm merged",-12.499999999999995,-33.333333333333336,8.333333333333337
+edp,falling,"lgbm per sensor, two-sided minus temperature, two-sided",-8.333333333333332,-20.833333333333336,8.333333333333337
+edp,offset,"temperature, two-sided minus temperature",4.1666666666666625,-16.666666666666664,20.833333333333332
+edp,offset,"lgbm per sensor, two-sided minus lgbm per sensor",-12.5,-20.833333333333332,-4.1666666666666625
+edp,offset,"lgbm merged, upward minus lgbm merged",-8.333333333333325,-16.666666666666675,8.333333333333337
+edp,offset,"temperature, two-sided minus lgbm merged",0.0,-16.666666666666675,16.666666666666675
+edp,offset,"lgbm per sensor, two-sided minus lgbm merged",0.0,-18.75,18.75
+edp,offset,"lgbm per sensor, two-sided minus temperature, two-sided",0.0,-6.25,6.25
+edp,stuck,"temperature, two-sided minus temperature",50.0,31.25,68.75
+edp,stuck,"lgbm per sensor, two-sided minus lgbm per sensor",37.5,-6.25,68.75
+edp,stuck,"lgbm merged, upward minus lgbm merged",-31.25,-62.5,-6.25
+edp,stuck,"temperature, two-sided minus lgbm merged",18.75,-12.5,56.25
+edp,stuck,"lgbm per sensor, two-sided minus lgbm merged",18.75,-12.5,56.25
+edp,stuck,"lgbm per sensor, two-sided minus temperature, two-sided",0.0,-18.75,18.75
+kelmarsh,one,"temperature, two-sided minus temperature",-1.851851851851849,-6.7129629629629655,3.240740740740744
+kelmarsh,one,"lgbm per sensor, two-sided minus lgbm per sensor",-3.009259259259256,-6.944444444444442,0.92592592592593
+kelmarsh,one,"lgbm merged, upward minus lgbm merged",1.8518518518518545,-4.629629629629633,9.259259259259267
+kelmarsh,one,"temperature, two-sided minus lgbm merged",20.601851851851855,13.425925925925924,27.314814814814813
+kelmarsh,one,"lgbm per sensor, two-sided minus lgbm merged",24.53703703703704,16.43518518518519,32.40740740740741
+kelmarsh,one,"lgbm per sensor, two-sided minus temperature, two-sided",3.935185185185186,0.23148148148148806,7.638888888888895
+kelmarsh,three,"temperature, two-sided minus temperature",-0.462962962962965,-5.7870370370370345,5.561342592592616
+kelmarsh,three,"lgbm per sensor, two-sided minus lgbm per sensor",-2.777777777777768,-5.561342592592593,0.462962962962965
+kelmarsh,three,"lgbm merged, upward minus lgbm merged",4.398148148148151,1.388888888888884,7.4074074074074066
+kelmarsh,three,"temperature, two-sided minus lgbm merged",7.870370370370372,0.462962962962965,14.35185185185185
+kelmarsh,three,"lgbm per sensor, two-sided minus lgbm merged",13.888888888888895,5.7870370370370345,22.22222222222222
+kelmarsh,three,"lgbm per sensor, two-sided minus temperature, two-sided",6.018518518518523,-1.157407407407407,12.5
+kelmarsh,accelerating,"temperature, two-sided minus temperature",-4.1666666666666625,-8.79629629629629,0.0
+kelmarsh,accelerating,"lgbm per sensor, two-sided minus lgbm per sensor",-6.018518518518512,-9.722222222222221,-2.314814814814814
+kelmarsh,accelerating,"lgbm merged, upward minus lgbm merged",1.3888888888888895,-2.777777777777779,5.32407407407407
+kelmarsh,accelerating,"temperature, two-sided minus lgbm merged",16.20370370370371,11.342592592592593,21.064814814814813
+kelmarsh,accelerating,"lgbm per sensor, two-sided minus lgbm merged",21.990740740740744,14.351851851851855,29.398148148148145
+kelmarsh,accelerating,"lgbm per sensor, two-sided minus temperature, two-sided",5.7870370370370345,2.777777777777779,8.564814814814813
+kelmarsh,on and off,"temperature, two-sided minus temperature",-5.092592592592587,-11.11689814814815,0.0
+kelmarsh,on and off,"lgbm per sensor, two-sided minus lgbm per sensor",-8.796296296296301,-14.583333333333337,-2.777777777777779
+kelmarsh,on and off,"lgbm merged, upward minus lgbm merged",2.777777777777779,-4.166666666666669,9.259259259259261
+kelmarsh,on and off,"temperature, two-sided minus lgbm merged",14.120370370370372,8.101851851851855,19.675925925925924
+kelmarsh,on and off,"lgbm per sensor, two-sided minus lgbm merged",20.370370370370367,13.888888888888884,26.388888888888886
+kelmarsh,on and off,"lgbm per sensor, two-sided minus temperature, two-sided",6.249999999999995,3.935185185185186,9.027777777777779
+kelmarsh,with load,"temperature, two-sided minus temperature",-3.2407407407407387,-7.4074074074074066,2.0833333333333313
+kelmarsh,with load,"lgbm per sensor, two-sided minus lgbm per sensor",-6.712962962962959,-11.805555555555552,-1.851851851851849
+kelmarsh,with load,"lgbm merged, upward minus lgbm merged",2.0833333333333313,-1.157407407407407,6.018518518518523
+kelmarsh,with load,"temperature, two-sided minus lgbm merged",8.101851851851855,3.009259259259256,13.425925925925924
+kelmarsh,with load,"lgbm per sensor, two-sided minus lgbm merged",14.351851851851855,5.0925925925925934,24.537037037037035
+kelmarsh,with load,"lgbm per sensor, two-sided minus temperature, two-sided",6.25,1.157407407407407,12.268518518518523
+kelmarsh,falling,"temperature, two-sided minus temperature",42.592592592592595,31.25,53.24074074074073
+kelmarsh,falling,"lgbm per sensor, two-sided minus lgbm per sensor",53.93518518518518,43.05555555555555,63.19444444444444
+kelmarsh,falling,"lgbm merged, upward minus lgbm merged",-25.0,-33.10763888888889,-17.36111111111111
+kelmarsh,falling,"temperature, two-sided minus lgbm merged",24.305555555555554,17.129629629629626,31.01851851851852
+kelmarsh,falling,"lgbm per sensor, two-sided minus lgbm merged",31.01851851851852,22.685185185185187,39.589120370370395
+kelmarsh,falling,"lgbm per sensor, two-sided minus temperature, two-sided",6.7129629629629655,-2.083333333333337,14.589120370370395
+kelmarsh,offset,"temperature, two-sided minus temperature",-3.009259259259256,-4.629629629629639,-1.851851851851849
+kelmarsh,offset,"lgbm per sensor, two-sided minus lgbm per sensor",-5.0925925925925934,-6.7129629629629655,-2.777777777777779
+kelmarsh,offset,"lgbm merged, upward minus lgbm merged",2.777777777777768,0.0,5.7870370370370345
+kelmarsh,offset,"temperature, two-sided minus lgbm merged",18.75,10.879629629629628,27.320601851851873
+kelmarsh,offset,"lgbm per sensor, two-sided minus lgbm merged",18.75,8.333333333333337,28.940972222222246
+kelmarsh,offset,"lgbm per sensor, two-sided minus temperature, two-sided",0.0,-3.472222222222221,3.472222222222221
+kelmarsh,stuck,"temperature, two-sided minus temperature",14.583333333333325,6.250000000000005,20.833333333333336
+kelmarsh,stuck,"lgbm per sensor, two-sided minus lgbm per sensor",20.833333333333336,12.5,27.77777777777778
+kelmarsh,stuck,"lgbm merged, upward minus lgbm merged",-11.805555555555557,-20.138888888888886,-4.861111111111105
+kelmarsh,stuck,"temperature, two-sided minus lgbm merged",5.5555555555555465,0.0,12.5
+kelmarsh,stuck,"lgbm per sensor, two-sided minus lgbm merged",13.194444444444443,6.944444444444442,19.444444444444443
+kelmarsh,stuck,"lgbm per sensor, two-sided minus temperature, two-sided",7.638888888888895,1.388888888888895,13.888888888888895
+penmanshiel,one,"temperature, two-sided minus temperature",-2.182539682539686,-3.9682539682539653,-0.3968253968253954
+penmanshiel,one,"lgbm per sensor, two-sided minus lgbm per sensor",-6.547619047619047,-11.904761904761907,-2.182539682539686
+penmanshiel,one,"lgbm merged, upward minus lgbm merged",6.547619047619047,1.3888888888888895,12.103174603174605
+penmanshiel,one,"temperature, two-sided minus lgbm merged",13.690476190476192,5.3521825396825395,21.626984126984134
+penmanshiel,one,"lgbm per sensor, two-sided minus lgbm merged",18.055555555555554,11.70634920634921,23.015873015873023
+penmanshiel,one,"lgbm per sensor, two-sided minus temperature, two-sided",4.36507936507936,-1.1904761904761862,9.92063492063492
+penmanshiel,three,"temperature, two-sided minus temperature",-3.7698412698412676,-5.753968253968256,-1.5873015873015928
+penmanshiel,three,"lgbm per sensor, two-sided minus lgbm per sensor",-5.952380952380953,-8.13492063492063,-3.9682539682539653
+penmanshiel,three,"lgbm merged, upward minus lgbm merged",6.746031746031744,2.182539682539675,11.5079365079365
+penmanshiel,three,"temperature, two-sided minus lgbm merged",12.5,5.158730158730163,20.039682539682545
+penmanshiel,three,"lgbm per sensor, two-sided minus lgbm merged",18.849206349206348,14.484126984126988,23.020833333333357
+penmanshiel,three,"lgbm per sensor, two-sided minus temperature, two-sided",6.349206349206349,1.984126984126977,10.317460317460315
+penmanshiel,accelerating,"temperature, two-sided minus temperature",-2.9761904761904767,-5.555555555555553,-0.3968253968253954
+penmanshiel,accelerating,"lgbm per sensor, two-sided minus lgbm per sensor",-7.14285714285714,-12.301587301587302,-2.380952380952378
+penmanshiel,accelerating,"lgbm merged, upward minus lgbm merged",7.738095238095238,1.5873015873015872,14.285714285714285
+penmanshiel,accelerating,"temperature, two-sided minus lgbm merged",10.515873015873018,0.3968253968253954,19.642857142857146
+penmanshiel,accelerating,"lgbm per sensor, two-sided minus lgbm merged",15.07936507936508,6.944444444444442,22.817460317460313
+penmanshiel,accelerating,"lgbm per sensor, two-sided minus temperature, two-sided",4.563492063492064,0.7936507936507964,7.936507936507936
+penmanshiel,on and off,"temperature, two-sided minus temperature",-1.3888888888888895,-4.563492063492064,1.5873015873015874
+penmanshiel,on and off,"lgbm per sensor, two-sided minus lgbm per sensor",-5.952380952380953,-11.11111111111111,-1.5873015873015872
+penmanshiel,on and off,"lgbm merged, upward minus lgbm merged",3.7698412698412676,-1.785714285714285,9.52380952380952
+penmanshiel,on and off,"temperature, two-sided minus lgbm merged",6.547619047619047,-3.1746031746031744,15.873015873015875
+penmanshiel,on and off,"lgbm per sensor, two-sided minus lgbm merged",10.119047619047617,1.9841269841269882,18.253968253968257
+penmanshiel,on and off,"lgbm per sensor, two-sided minus temperature, two-sided",3.57142857142857,-0.4017857142857166,7.544642857142876
+penmanshiel,with load,"temperature, two-sided minus temperature",-3.1746031746031744,-6.547619047619047,0.1984126984126977
+penmanshiel,with load,"lgbm per sensor, two-sided minus lgbm per sensor",-5.952380952380953,-11.904761904761902,-0.5952380952380986
+penmanshiel,with load,"lgbm merged, upward minus lgbm merged",4.3650793650793664,-0.9920634920634886,9.920634920634924
+penmanshiel,with load,"temperature, two-sided minus lgbm merged",4.166666666666669,-4.761904761904762,13.095238095238097
+penmanshiel,with load,"lgbm per sensor, two-sided minus lgbm merged",6.150793650793651,-3.1746031746031744,15.277777777777777
+penmanshiel,with load,"lgbm per sensor, two-sided minus temperature, two-sided",1.9841269841269826,-2.18253968253968,5.758928571428591
+penmanshiel,falling,"temperature, two-sided minus temperature",29.563492063492063,21.825396825396826,36.70634920634921
+penmanshiel,falling,"lgbm per sensor, two-sided minus lgbm per sensor",39.08730158730158,32.14285714285715,45.238095238095234
+penmanshiel,falling,"lgbm merged, upward minus lgbm merged",-16.46825396825397,-19.642857142857142,-13.492063492063492
+penmanshiel,falling,"temperature, two-sided minus lgbm merged",13.88888888888889,4.761904761904762,23.214285714285715
+penmanshiel,falling,"lgbm per sensor, two-sided minus lgbm merged",21.031746031746028,13.492063492063494,28.373015873015873
+penmanshiel,falling,"lgbm per sensor, two-sided minus temperature, two-sided",7.14285714285714,2.3809523809523836,12.1031746031746
+penmanshiel,offset,"temperature, two-sided minus temperature",-3.373015873015872,-5.555555555555558,-1.1904761904761862
+penmanshiel,offset,"lgbm per sensor, two-sided minus lgbm per sensor",-4.960317460317453,-8.531746031746035,-1.7857142857142794
+penmanshiel,offset,"lgbm merged, upward minus lgbm merged",9.523809523809524,5.555555555555558,13.888888888888884
+penmanshiel,offset,"temperature, two-sided minus lgbm merged",22.22222222222222,15.476190476190476,29.563492063492063
+penmanshiel,offset,"lgbm per sensor, two-sided minus lgbm merged",27.976190476190478,23.214285714285722,32.74305555555558
+penmanshiel,offset,"lgbm per sensor, two-sided minus temperature, two-sided",5.753968253968256,0.3968253968253954,11.309523809523803
+penmanshiel,stuck,"temperature, two-sided minus temperature",27.976190476190478,20.833333333333336,35.11904761904761
+penmanshiel,stuck,"lgbm per sensor, two-sided minus lgbm per sensor",33.92857142857143,25.0,42.857142857142854
+penmanshiel,stuck,"lgbm merged, upward minus lgbm merged",-14.880952380952378,-21.42857142857143,-8.333333333333332
+penmanshiel,stuck,"temperature, two-sided minus lgbm merged",14.28571428571429,7.14285714285714,21.42857142857143
+penmanshiel,stuck,"lgbm per sensor, two-sided minus lgbm merged",21.42857142857143,14.28571428571428,29.18154761904768
+penmanshiel,stuck,"lgbm per sensor, two-sided minus temperature, two-sided",7.14285714285714,3.57142857142857,11.309523809523814
+towie,one,"temperature, two-sided minus temperature",-10.430839002267566,-14.739229024943313,-5.895691609977316
+towie,one,"lgbm per sensor, two-sided minus lgbm per sensor",-7.9365079365079305,-10.88435374149659,-5.215419501133789
+towie,one,"lgbm merged, upward minus lgbm merged",19.727891156462583,12.698412698412703,26.984126984126988
+towie,one,"temperature, two-sided minus lgbm merged",24.829931972789122,15.986394557823125,32.76927437641725
+towie,one,"lgbm per sensor, two-sided minus lgbm merged",40.70294784580499,31.29251700680272,49.09297052154195
+towie,one,"lgbm per sensor, two-sided minus temperature, two-sided",15.873015873015872,10.430839002267579,21.428571428571423
+towie,three,"temperature, two-sided minus temperature",-6.122448979591832,-8.503401360544217,-3.8548752834467126
+towie,three,"lgbm per sensor, two-sided minus lgbm per sensor",-4.761904761904767,-7.029478458049887,-2.7210884353741527
+towie,three,"lgbm merged, upward minus lgbm merged",35.37414965986395,28.11791383219954,43.083900226757365
+towie,three,"temperature, two-sided minus lgbm merged",36.39455782312926,27.891156462585037,44.447278911564645
+towie,three,"lgbm per sensor, two-sided minus lgbm merged",48.63945578231292,41.493764172335595,55.442176870748305
+towie,three,"lgbm per sensor, two-sided minus temperature, two-sided",12.244897959183664,7.820294784580497,17.233560090702948
+towie,accelerating,"temperature, two-sided minus temperature",-7.029478458049892,-11.678004535147391,-1.9274376417233507
+towie,accelerating,"lgbm per sensor, two-sided minus lgbm per sensor",-7.029478458049887,-10.317460317460315,-3.9682539682539764
+towie,accelerating,"lgbm merged, upward minus lgbm merged",13.718820861678005,6.459750566893421,21.20464852607711
+towie,accelerating,"temperature, two-sided minus lgbm merged",22.448979591836732,12.811791383219957,30.8390022675737
+towie,accelerating,"lgbm per sensor, two-sided minus lgbm merged",34.6938775510204,24.943310657596367,43.197278911564624
+towie,accelerating,"lgbm per sensor, two-sided minus temperature, two-sided",12.244897959183671,6.1224489795918435,18.707482993197278
+towie,on and off,"temperature, two-sided minus temperature",-7.029478458049887,-11.678004535147391,-1.814058956916098
+towie,on and off,"lgbm per sensor, two-sided minus lgbm per sensor",-10.204081632653066,-14.512471655328795,-5.895691609977327
+towie,on and off,"lgbm merged, upward minus lgbm merged",7.256235827664398,0.4535147392290273,14.62585034013605
+towie,on and off,"temperature, two-sided minus lgbm merged",13.492063492063494,4.53514739229025,21.882086167800452
+towie,on and off,"lgbm per sensor, two-sided minus lgbm merged",21.541950113378682,12.698412698412701,29.36507936507936
+towie,on and off,"lgbm per sensor, two-sided minus temperature, two-sided",8.049886621315189,1.5873015873015872,14.739229024943313
+towie,with load,"temperature, two-sided minus temperature",-2.9478458049886633,-9.97732426303855,4.761904761904762
+towie,with load,"lgbm per sensor, two-sided minus lgbm per sensor",-5.215419501133783,-9.183673469387754,-1.2443310657596265
+towie,with load,"lgbm merged, upward minus lgbm merged",2.4943310657596363,-4.9886621315192725,10.20408163265306
+towie,with load,"temperature, two-sided minus lgbm merged",12.01814058956916,3.6281179138322015,20.068027210884352
+towie,with load,"lgbm per sensor, two-sided minus lgbm merged",14.85260770975057,7.480158730158731,21.7687074829932
+towie,with load,"lgbm per sensor, two-sided minus temperature, two-sided",2.8344671201814107,-4.421768707482992,10.547052154195022
+towie,falling,"temperature, two-sided minus temperature",31.972789115646254,23.242630385487534,40.362811791383216
+towie,falling,"lgbm per sensor, two-sided minus lgbm per sensor",51.36054421768708,42.29024943310658,59.97732426303855
+towie,falling,"lgbm merged, upward minus lgbm merged",-15.07936507936508,-23.582766439909296,-6.913265306122438
+towie,falling,"temperature, two-sided minus lgbm merged",21.428571428571423,13.038548752834467,29.25170068027211
+towie,falling,"lgbm per sensor, two-sided minus lgbm merged",36.28117913832199,27.77777777777778,44.44444444444444
+towie,falling,"lgbm per sensor, two-sided minus temperature, two-sided",14.852607709750565,10.768140589569155,18.71031746031748
+towie,offset,"temperature, two-sided minus temperature",-8.956916099773249,-12.131519274376423,-5.892857142857125
+towie,offset,"lgbm per sensor, two-sided minus lgbm per sensor",-5.102040816326525,-7.823129251700678,-2.7210884353741416
+towie,offset,"lgbm merged, upward minus lgbm merged",25.623582766439913,19.044784580498867,32.426303854875286
+towie,offset,"temperature, two-sided minus lgbm merged",31.065759637188208,22.789115646258505,38.32199546485261
+towie,offset,"lgbm per sensor, two-sided minus lgbm merged",43.5374149659864,36.39455782312925,50.68027210884354
+towie,offset,"lgbm per sensor, two-sided minus temperature, two-sided",12.471655328798192,8.843537414965985,16.439909297052157
+towie,stuck,"temperature, two-sided minus temperature",24.149659863945583,18.70748299319727,29.591836734693878
+towie,stuck,"lgbm per sensor, two-sided minus lgbm per sensor",31.292517006802722,26.181972789115644,37.074829931972786
+towie,stuck,"lgbm merged, upward minus lgbm merged",-8.503401360544217,-17.346938775510207,0.3401360544217691
+towie,stuck,"temperature, two-sided minus lgbm merged",18.027210884353746,9.183673469387749,26.53061224489796
+towie,stuck,"lgbm per sensor, two-sided minus lgbm merged",25.170068027210885,16.666666666666664,34.01360544217687
+towie,stuck,"lgbm per sensor, two-sided minus temperature, two-sided",7.14285714285714,1.3605442176870761,13.273809523809557

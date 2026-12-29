@@ -42,8 +42,10 @@ def change(kind, f, base, rel):
     return {"one": f * t, "three": f * t, "accelerating": f * t * t, "on and off": f * t * (np.arange(LD14) // 288 % 2 == 0), "with load": f * t * np.nan_to_num(rel), "falling": -f * t, "offset": np.full(LD14, f)}[kind].astype("float32")
 
 KINDS = ("one", "three", "accelerating", "on and off", "with load", "falling", "offset", "stuck")
-def shapes(root, farm):
-    """T2."""
+def both(v, l): """Every sensor twice, with its departure and the negative of it: the largest absolute departure, one reference per direction."""; return np.concatenate([v, -v], 1), l
+
+def shapes(root, farm, two=""):
+    """T2; two: the two-sided variants and the merged score of upward residuals (X1) instead."""
     L, sv, svk, W0, e0, e1, _, _ = prepare(root, farm, "sensor"); n, T = sv.shape; N = T * 144; lo = E.W17 * WEEK; C = capacity(BETA, n); d0 = W0 * 7; Q = pickle.load(open(f"{root}/data/proc/sensorgap_{farm}.pkl", "rb")); mt = standard(Q["G"], W0, "sd"); S, *_ = frame(root, farm, "pca"); okp = np.isfinite(S)[:, :N]; ch_, get = temps(root, farm); m = None
     if farm == "towie": P = pd.concat([pd.read_parquet(f, columns=["ActPower"]) for f in sorted(glob.glob(f"{root}/data/proc/towie_20*.parquet"))]); P = P[~P.index.duplicated()]; P = np.stack([P.loc[i].reindex(E.IDX).ActPower.to_numpy("float32")[:N] for i in range(n)])
     else: _, D, _, _, pw, *_ = load(root, farm); P = np.stack([d[pw].to_numpy("float32")[:N] for d in D]); del D
@@ -54,7 +56,10 @@ def shapes(root, farm):
         del Xs; Z0 = np.full((n, N), np.nan)
         for i in range(n): Z0[i, ok[i]] = np.maximum(top3(R[:, i, ok[i]].T), 1e-6)
         Z0[:, :lo] = np.nan; G = np.load(f"{root}/data/proc/lgbmgap_{farm}.npz")["fleet"]; ml = standard(G, W0, "sd")
-    M, HH = [], []
+    M, HH = [], []; up = (lambda x: np.maximum(x, 0)) if two else (lambda x: x)
+    if two and m:
+        for i in range(n): Z0[i, ok[i]] = np.maximum(top3(up(R[:, i, ok[i]].T)), 1e-6)
+        Z0[:, :lo] = np.nan
     for test, rep, f, v0, fl, ch in L:
         g = np.random.default_rng(300 + rep); three = [np.r_[c, g.choice([x for x in range(len(ch_)) if x != c], 2, replace=False)] for c in ch]
         for kind in KINDS:
@@ -65,15 +70,18 @@ def shapes(root, farm):
                 for c in cs:
                     dx = change(kind, f, X[c, i, a:z], P[i, a:z]); Y = X[c][:, a:z].copy(); Y[i] += dx; A[i, c, p:u] = daily_gap(Y, okp[:, a:z])[i]
                     if m: Y = R[c][:, a:z].copy(); Y[i] += dx / sg_[i][nd + c] / m.sd[c]; F[c] = Y[i]; B[i, c, p:u] = daily_gap(Y, ok[:, a:z])[i]
-                if m: o = ok[i, a:z] & np.isfinite(F).all(0); Z[i, a:z][o] = np.maximum(top3(F[:, o].T), 1e-6)
+                if m: o = ok[i, a:z] & np.isfinite(F).all(0); Z[i, a:z][o] = np.maximum(top3(up(F[:, o].T)), 1e-6)
             ev = {"temperature": (mask(lag(smooth3((A - mt[0]) / mt[1], 7)[:, :, :T]), svk), REFS)}
             if m: ev |= {"lgbm per sensor": (mask(lag(smooth3((B - ml[0]) / ml[1], 7)[:, :, :T]), svk), REFS), "lgbm merged": (mask(lag(evidence(Z, W0)), svk), REF)}
+            if two: ev = {f"{k}, {'two-sided' if v.ndim == 3 else 'upward'}": both(v, l) if v.ndim == 3 else (v, l) for k, (v, l) in ev.items()}
             for nm, (v, l) in ev.items(): k = run(v, svk, BETA, 1., start=d0, learn=l)["tickets"]; key = dict(farm=farm, rep=rep, f=f, kind=kind, signal=nm); M.append(dict(**key, **score(k, svk, e0, e1, fl, C))); HH.extend(dict(**key, warning=j, turbine=fl[j][0], hit=h) for j, h in enumerate(hits(k, fl)))
-    d, h = pd.DataFrame(M), pd.DataFrame(HH); d.to_csv(f"results/stress_shapes_{farm}.csv", index=False); h.to_csv(f"results/stress_shapeshit_{farm}.csv.gz", index=False); print(d.pivot_table(index="kind", columns="signal", values="recall").round(3).to_string())
+    d, h = pd.DataFrame(M), pd.DataFrame(HH)
+    if two: d.to_csv(f"results/two_shapes_{farm}.csv", index=False); h.to_csv(f"results/two_shapeshit_{farm}.csv.gz", index=False); print(d.pivot_table(index="kind", columns="signal", values="recall").round(3).to_string()); print("ALLDONE two-sided", farm); return
+    d.to_csv(f"results/stress_shapes_{farm}.csv", index=False); h.to_csv(f"results/stress_shapeshit_{farm}.csv.gz", index=False); print(d.pivot_table(index="kind", columns="signal", values="recall").round(3).to_string())
     o = pd.read_csv(f"results/causalhit_{farm}_sensor.csv.gz"); o = o[(o.case == "causal") & (o.policy == "account")].merge(h[(h.kind == "one") & (h.signal == "temperature")], on=["rep", "f", "warning"]); print("reference rows equal to the causal replay", len(o), float((o.hit_x == o.hit_y).mean())); print("ALLDONE shapes", farm)
 
-def later(root):
-    """T1."""
+def later(root, two=""):
+    """T1; two: the two-sided variants (X1) instead."""
     from experiments import fresh as F
     svk = known(np.load(F.P(root, "truth.npz"))["stop"], 288); e0, e1, W0, N = F.e0, F.e1, F.W0, F.T; Q = pickle.load(open(F.P(root, "gap.pkl"), "rb")); D, Xs, ok, sg_, _ = F.matrices(root); nd = len(F.DRIVERS) + 3; m = pickle.load(open(f"{root}/data/proc/lgbm_sensors_towie.pkl", "rb")); ok = np.stack(ok)[:, :N]; ns = len(F.TEMPS); R = np.full((ns, 21, N), np.nan, "float32")
     for i in range(21): R[:, i, ok[i]] = residuals(m, Xs[i][:N][ok[i]]).T
@@ -89,9 +97,16 @@ def later(root):
             z_ = {"LightGBM per sensor, own past": (X["own"], ms["own"]), "LightGBM per sensor, own past and fleet": (X["fleet"], ms["fleet"]), "Temperature, own past": (X["raw"], ms["raw"]), "Temperature, own last 28 days": (trail(X["raw"]), mt), "Temperature, own past and fleet": (X["temperature"], ms["temperature"]), "Temperature, own past and fleet, robust scale": (X["temperature"], mr)}
             for nm, (x, (c_, s_)) in z_.items():
                 v = mask(lag(smooth3((x - c_) / s_, 7)), svk)
+                if two:
+                    if nm not in ("LightGBM per sensor, own past and fleet", "Temperature, own past and fleet"): continue
+                    v, nm = both(v, None)[0], nm + ", two-sided"
                 for pol, r in (("account", run(v, svk, BETA, 1., start=W0 * 7, learn=REFS)),) + ((("weekly quota", dict(tickets=quota(v, svk, 7, W0 * 7))),) if "fleet" in nm else ()):
-                    k = r["tickets"]; key = dict(rep=rep, f=f, signal=nm, policy=pol); M.append(dict(**key, named=np.mean(named(r, dict(fl=fl, ch=ch))) if "why" in r else np.nan, **score(k, svk, e0, e1, fl, C))); HH.extend(dict(**key, warning=j, turbine=fl[j][0], hit=h) for j, h in enumerate(hits(k, fl)))
-    d, h = pd.DataFrame(M), pd.DataFrame(HH); d.to_csv("results/stress_later.csv", index=False); h.to_csv("results/stress_laterhit.csv.gz", index=False); print(d.groupby(["signal", "policy"]).agg(recall=("recall", "mean"), named=("named", "mean"), visits=("inspections", "mean"), worst3m=("worst3m", "max")).round(3).to_string())
+                    k = r["tickets"]; key = dict(rep=rep, f=f, signal=nm, policy=pol)
+                    if two and "why" in r: r["why"] = np.where(r["why"] < 0, -1, r["why"] % x.shape[1])
+                    M.append(dict(**key, named=np.mean(named(r, dict(fl=fl, ch=ch))) if "why" in r else np.nan, **score(k, svk, e0, e1, fl, C))); HH.extend(dict(**key, warning=j, turbine=fl[j][0], hit=h) for j, h in enumerate(hits(k, fl)))
+    d, h = pd.DataFrame(M), pd.DataFrame(HH)
+    if two: d.to_csv("results/two_later.csv", index=False); h.to_csv("results/two_laterhit.csv.gz", index=False); print(d.groupby(["signal", "policy"]).agg(recall=("recall", "mean"), named=("named", "mean"), visits=("inspections", "mean"), worst3m=("worst3m", "max")).round(3).to_string()); print("ALLDONE two-sided later"); return
+    d.to_csv("results/stress_later.csv", index=False); h.to_csv("results/stress_laterhit.csv.gz", index=False); print(d.groupby(["signal", "policy"]).agg(recall=("recall", "mean"), named=("named", "mean"), visits=("inspections", "mean"), worst3m=("worst3m", "max")).round(3).to_string())
     o = pd.read_csv("results/fresh_hits.csv.gz"); o = o[(o.kind == "sensor") & (o.baseline.astype(str) == "2017") & (o.policy == "account")].merge(h[(h.signal == "Temperature, own past and fleet") & (h.policy == "account")], on=["rep", "f", "warning"]); print("frozen rows equal to the earlier run", len(o), float((o.hit_x == o.hit_y).mean())); print("ALLDONE later")
 
 def stops(root):

@@ -69,7 +69,7 @@ def boot(z, o, g):
 hb, hs = rd("robhit_boot_*.csv"), rd("robhit_sensor_*.csv")
 for lab, z, fm in [("Added to the score", hb[hb.farm == q], q) for q in FARMS] + [("Added to a sensor", hs, "penmanshiel")]:
     m = 100 * z.groupby("policy").hit.mean(); g = np.random.default_rng(0); c = [boot(z, o, g) for o in ("ticket", "rolling", "weekly")]
-    R.append(f"{lab if fm == 'penmanshiel' else ''} & {FN[fm]} & {m.account:.0f} & " + " & ".join(f"{sg(x)} {CI(y)}" for x, y in c) + r" \\" + (r"\midrule" if fm == "edp" else ""))
+    R.append(f"{lab if fm == 'penmanshiel' else ''} & {FN[fm]} & {m.account:.0f} & " + " & ".join(sg(x) + ("" if fm == "edp" else f" {CI(y)}") for x, y in c) + r" \\" + (r"\midrule" if fm == "edp" else ""))
 tab("gain", R)
 sh, dr, sz, op = rd("rob_shapes_*.csv"), rd("rob_drift_*.csv"), rd("rob_size_*.csv"), rd("ops_*.csv")
 f, A = plt.subplots(1, 2, figsize=(7.2, 2.6), gridspec_kw=dict(wspace=.28)); ax = A[0]; X = np.arange(4)
@@ -107,7 +107,7 @@ tab("fair", R)
 qt = pd.read_csv("results/quotasum_table.csv"); qt = qt[qt.test == "added"].set_index(["ev", "farm", "policy"]); qd = pd.read_csv("results/quotasum_diff.csv").rename(columns={"diff": "diff_"}); qd = qd[qd.test == "added"].set_index(["ev", "farm", "minus"]); R = []; PQ = ["account", "weekly quota", "monthly quota", "at once", "rotation"]
 for ev, lab in (("detectors", "Five detectors, mean"), ("sensor", "Evidence per sensor")):
     R.append(rf"\multicolumn{{10}}{{l}}{{\emph{{{lab}}}}}\\")
-    for fm in FARMS: R.append(f"{FN[fm]} & " + " & ".join(f"{100 * qt.recall[ev, fm, p]:.0f}" for p in PQ) + " & " + " & ".join(f"{sg(q.diff_)} {CI((q.lo, q.hi))}" for q in (qd.loc[(ev, fm, p)] for p in ("weekly quota", "at once"))) + " & " + " & ".join(f"{qt.worst3m[ev, fm, p]:.2f}" for p in ("account", "weekly quota")) + r" \\" + (r"\midrule" if ev == "detectors" and fm == "edp" else ""))
+    for fm in FARMS: R.append(f"{FN[fm]} & " + " & ".join(f"{100 * qt.recall[ev, fm, p]:.0f}" for p in PQ) + " & " + " & ".join(sg(q.diff_) + ("" if fm == "edp" else f" {CI((q.lo, q.hi))}") for q in (qd.loc[(ev, fm, p)] for p in ("weekly quota", "at once"))) + " & " + " & ".join(f"{qt.worst3m[ev, fm, p]:.2f}" for p in ("account", "weekly quota")) + r" \\" + (r"\midrule" if ev == "detectors" and fm == "edp" else ""))
 tab("quota", R)
 
 # Evidence per sensor

@@ -1,0 +1,5 @@
+what,diff,lo,hi
+"Temperature, own past and fleet, two-sided minus Temperature, own past and fleet",-9.259259259259256,-15.343915343915343,-2.64550264550264
+"LightGBM per sensor, own past and fleet, two-sided minus LightGBM per sensor, own past and fleet",-5.820105820105825,-9.259259259259256,-2.3809523809523836
+"Temperature, own past and fleet, two-sided minus five detectors",16.560846560846564,8.411375661375661,23.75661375661376
+"LightGBM per sensor, own past and fleet, two-sided minus Temperature, own past and fleet, two-sided",17.460317460317455,8.988095238095234,26.190476190476193

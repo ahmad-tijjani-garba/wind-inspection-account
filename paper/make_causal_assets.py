@@ -1,18 +1,20 @@
 """Tables of the later tests (causal replay, untouched period, residuals per sensor).  Run in the repo root; results/*.csv only."""
 import pandas as pd, numpy as np
 def tab(n, L): open(f"paper/tab/{n}.tex", "w", newline="\n").write("\n".join(L) + "\n")
-def iv(r): return "$%+.1f$ ($%+.1f$ to $%+.1f$)" % (r["diff"], r.lo, r.hi)
-t, d = pd.read_csv("results/causalsum_table.csv"), pd.read_csv("results/causalsum_diff.csv"); F = dict(penmanshiel="Penmanshiel", towie="Hill of Towie", kelmarsh="Kelmarsh", edp="EDP"); L = []
+def iv(r, few=False): return "$%+.1f$" % r["diff"] if few else "$%+.1f$ ($%+.1f$ to $%+.1f$)" % (r["diff"], r.lo, r.hi)          # few: no interval over the four turbines of EDP
+t, d = pd.read_csv("results/causalsum_table.csv"), pd.read_csv("results/causalsum_diff.csv"); F = dict(penmanshiel="Penmanshiel", towie="Hill of Towie", kelmarsh="Kelmarsh", edp="EDP"); L = []; ph = pd.read_csv("results/regimesum_phase.csv").set_index(["ev", "farm"])
 for ev, te, nm in (("detectors", "score", "Five detectors, warning in the score"), ("sensor", "sensor", "Evidence per sensor, warning in one sensor")):
     L.append(r"\multicolumn{10}{l}{\emph{%s}}\\" % nm)
     for k, n in F.items():
         g = t[(t.ev == ev) & (t.test == te) & (t.farm == k)]; v = lambda c, p, m="recall": g[(g.case == c) & (g.policy == p)][m].item(); q = d[(d.ev == ev) & (d.test == te) & (d.farm == k) & (d.case == "causal")].set_index("what")
-        L.append(" & ".join([n] + ["%.0f" % (100 * v(c, p)) for c, p in (("ideal", "account"), ("causal", "account"), ("causal", "weekly quota"), ("causal", "at once"), ("causal", "weekly threshold"), ("causal", "random"))] + [iv(q.loc["account minus weekly quota"])] + ["%.2f" % v("causal", p, "worst3m") for p in ("account", "weekly threshold")]) + r"\\")
+        L.append(" & ".join([n] + ["%.0f" % (100 * v(c, p)) for c, p in (("causal", "account"), ("causal", "weekly quota"), ("causal", "at once"), ("causal", "weekly threshold"), ("causal", "random"))] + [iv(q.loc["account minus weekly quota"], k == "edp"), iv(ph.loc[ev, k], k == "edp")] + ["%.2f" % v("causal", p, "worst3m") for p in ("account", "weekly threshold")]) + r"\\")
 tab("causal", L)
 t, L = pd.read_csv("results/fresh_runs.csv"), []; N = dict(pca="PCA", iforest="Isolation forest", lgbm="LightGBM", convae="Convolutional autoencoder", maskedae="Masked autoencoder")
 def row(nm, g): p = g.groupby("f").recall.mean(); return " & ".join([nm] + ["%.0f" % (100 * p[x]) for x in (3., 6., 10.)] + ["%.0f" % (100 * g.recall.mean()), "%.0f" % g.inspections.mean(), "%.2f" % g.worst3m.max()]) + r"\\"
 s = t[(t.kind == "sensor") & (t.baseline == "2017")]
-for p, nm in (("account", "Evidence per sensor, account"), ("weekly quota", r"\quad weekly quota"), ("at once", r"\quad immediate spending"), ("weekly threshold", r"\quad WTC")): L.append(row(nm, s[s.policy == p]))
+for p, nm in (("account", "Evidence per sensor, account"), ("weekly quota", r"\quad weekly quota"), ("at once", r"\quad immediate spending"), ("weekly threshold", r"\quad WTC")):
+    L.append(row(nm, s[s.policy == p]))
+    if p == "weekly quota": w = pd.read_csv("results/two_service.csv"); w = w[(w.rule == "power rule") & w.policy.str.startswith("weekly")].rename(columns=dict(visits="inspections", busiest="worst3m")); L.append(row(r"\quad weekly quota, mean of seven release days", w))
 for k, nm in N.items(): L.append(row(nm + ", account", t[t.kind == k]))
 L.append(row("Random evidence, account", s[s.policy == "random"]))
 x = pd.read_csv("results/stress_later.csv"); x = x[x.policy == "account"]; L.append(r"\addlinespace"); y = pd.read_csv("results/scope_longer.csv")
@@ -52,11 +54,14 @@ for p, n in (("account", "Account"), ("threshold", "WTC"), ("quota", "Weekly quo
     L.append(r"\addlinespace")
 tab("tradeoff", L[:-1]); x, L = pd.read_csv("results/regimesum_phase.csv").set_index(["ev", "farm"]), []
 for e, n in (("detectors", "Five detectors"), ("sensor", "Evidence per sensor")):
-    for f in list(G)[:3] + ["edp"] + (["later"] if e == "sensor" else []): y = x.loc[e, f]; L.append(" & ".join([n, G[f], "%.0f" % y.account, "%.0f" % y.used, "%.0f" % y.quota, "%.0f--%.0f" % (y.lowest, y.highest), "$%+.1f$ ($%+.1f$ to $%+.1f$)" % (y["diff"], y.lo, y.hi)]) + r"\\"); n = ""
+    for f in list(G)[:3] + ["edp"] + (["later"] if e == "sensor" else []): y = x.loc[e, f]; L.append(" & ".join([n, G[f], "%.0f" % y.account, "%.0f" % y.used, "%.0f" % y.quota, "%.0f--%.0f" % (y.lowest, y.highest), iv(y, f == "edp")]) + r"\\"); n = ""
 tab("phases", L); m, w, L = pd.read_csv("results/regimesum_merge.csv").set_index(["period", "farm", "signal"]).sort_index().hit, pd.read_csv("results/regimesum_mergediff.csv").set_index(["period", "farm", "what"]).sort_index(), []; Z = [("main", f) for f in ("penmanshiel", "towie", "kelmarsh", "edp")] + [("later", "towie")]
 for k, n in (("merged", "Merged score, processed as for the detectors"), ("merged alike, own", "Merged score, processed like a sensor, own past"), ("merged alike, fleet", "Merged score, processed like a sensor, own past and fleet"), ("own", "Separate sensors, own past"), ("three largest, fleet", "Separate sensors, own past and fleet, mean of three largest"), ("fleet", "Separate sensors, own past and fleet, largest")): L.append(" & ".join([n] + ["%.0f" % m[z][k] for z in Z]) + r"\\")
 L.append(r"\addlinespace")
-for k, n in (("own minus merged alike, own", "Separating the sensors, own past"), ("fleet minus merged alike, fleet", "Separating the sensors, own past and fleet")): L.append(" & ".join([n] + ["$%+.0f$ ($%.0f$, $%.0f$)" % tuple(w.loc[z + (k,)][["diff", "lo", "hi"]]) for z in Z]) + r"\\")
+for k, n in (("own minus merged alike, own", "Separating the sensors, own past"), ("fleet minus merged alike, fleet", "Separating the sensors, own past and fleet")): L.append(" & ".join([n] + ["$%+.0f$" % w.loc[z + (k,)]["diff"] if z[1] == "edp" else "$%+.0f$ ($%.0f$, $%.0f$)" % tuple(w.loc[z + (k,)][["diff", "lo", "hi"]]) for z in Z]) + r"\\")
+y = pd.read_csv("results/two_later.csv"); y = y[y.policy == "account"].groupby("signal").recall.mean() * 100; z = pd.read_csv("results/stress_later.csv"); z = z[z.policy == "account"].groupby("signal").recall.mean() * 100
+V = pd.concat(pd.read_csv(f"results/{p}_shapes_{f}.csv") for p in ("stress", "two") for f in F); V = V[V.kind == "one"].groupby(["signal", "farm"]).recall.mean() * 100; L.append(r"\addlinespace")          # direction of the departure
+for k, n, l in (("lgbm merged, upward", "Merged score as for the detectors, rising residuals only", None), ("lgbm per sensor, two-sided", "Separate sensors, own past and fleet, both directions", y["LightGBM per sensor, own past and fleet, two-sided"]), ("temperature", "Temperatures per sensor, rising only (proposed)", z["Temperature, own past and fleet"] if "Temperature, own past and fleet" in z else pd.read_csv("results/two_service.csv").query("rule == 'power rule' and policy == 'account'").recall.mean() * 100), ("temperature, two-sided", "Temperatures per sensor, both directions", y["Temperature, own past and fleet, two-sided"])): L.append(" & ".join([n] + ["%.0f" % V[k, f] for f in ("penmanshiel", "towie", "kelmarsh", "edp")] + ["--" if l is None else "%.0f" % l]) + r"\\")
 tab("merge", L); u, L = pd.read_csv("results/regimesum_upgrades.csv"), []; u = u[u.group.isin(["all", "test turbines", "others"])]
 for p, n in (("account", "Evidence per sensor, account"), ("weekly quota", r"\quad weekly quota"), ("weekly threshold", r"\quad WTC"), ("account, recent baseline", r"\quad account, recent baseline"), ("LightGBM per sensor", "LightGBM per sensor, account")):
     y = u[u.policy == p].drop_duplicates(["period", "group"]).set_index(["period", "group"]); L.append(" & ".join([n] + ["%.0f" % y.recall[c] for c in (("untested", "all"), ("before", "all"), ("campaign", "all"), ("same months 2025", "all"), ("before", "test turbines"), ("campaign", "test turbines"), ("before", "others"), ("campaign", "others"))]) + r"\\")
@@ -72,12 +77,17 @@ tab("credit", L); s, L = pd.read_csv("results/blocklength.csv"), []
 for e, n in (("detectors", "Five detectors"), ("sensor", "Evidence per sensor")):
     for f, m in list(F.items())[:3] + ([("later period", "Held-out period")] if e == "sensor" else []):
         x = s[(s.ev == e) & (s.farm == f)].set_index("block"); L.append(" & ".join([n, m, "$%+.1f$" % x.loc[91, "diff"]] + ["$%+.1f$ to $%+.1f$" % (x.loc[w, "lo"], x.loc[w, "hi"]) for w in (60, 91, 180)]) + r"\\"); n = ""
-tab("blocks", L); L = []
+y = pd.read_csv("results/two_blocks.csv").set_index(["what", "farm", "block"]).sort_index()          # further comparisons, blocks of 91 days fixed beforehand
+for t_, C_ in (("Account minus immediate spending", (("Five detectors", "detectors: account minus at once", ("penmanshiel", "towie", "kelmarsh")), ("Evidence per sensor", "sensor: account minus at once", ("penmanshiel", "towie", "kelmarsh", "later")))), ("Evidence per sensor minus the five detectors", (("Account", "sensor minus detectors", ("penmanshiel", "later")),)), ("LightGBM per sensor minus temperatures", (("Account", "LightGBM per sensor minus temperature", ("penmanshiel", "towie", "kelmarsh", "later")),))):
+    L.append(r"\multicolumn{6}{l}{\emph{%s}}\\" % t_)
+    for n, w, fs in C_:
+        for f in fs: x = y.loc[w, f]; L.append(" & ".join([n, G[f], "$%+.1f$" % x.loc["91", "diff"]] + ["$%+.1f$ to $%+.1f$" % (x.loc[k, "lo"], x.loc[k, "hi"]) for k in ("60", "91", "180")]) + r"\\"); n = ""
+L.insert(0, r"\multicolumn{6}{l}{\emph{Account minus weekly quota}}\\"); tab("blocks", L); L = []
 import os
 if os.path.exists("results/seedsensorsum_recall.csv"):
     s, d = pd.read_csv("results/seedsensorsum_recall.csv"), pd.read_csv("results/seedsensorsum_diff.csv"); tm = dict(c.recall * 100) | {"later": 100 * pd.read_csv("results/stress_later.csv").query("signal == 'Temperature, own past and fleet' and policy == 'account'").recall.mean()}
     for p, f, n in [("main", f, n) for f, n in F.items()] + [("later", "towie", "Held-out period")]:
-        g = s[(s.period == p) & (s.farm == f)]; q = d[(d.period == p) & (d.farm == f) & (d.what == "fleet minus temperature")].iloc[0]; L.append(" & ".join([n] + [" / ".join("%.0f" % v for v in g[g.signal == k].sort_values("seed").recall) for k in ("merged", "own", "fleet")] + ["%.0f" % tm["later" if p == "later" else f], iv(q)]) + r"\\")
+        g = s[(s.period == p) & (s.farm == f)]; q = d[(d.period == p) & (d.farm == f) & (d.what == "fleet minus temperature")].iloc[0]; L.append(" & ".join([n] + [" / ".join("%.0f" % v for v in g[g.signal == k].sort_values("seed").recall) for k in ("merged", "own", "fleet")] + ["%.0f" % tm["later" if p == "later" else f], iv(q, f == "edp")]) + r"\\")
     tab("seeds", L)
 if os.path.exists("results/spreadsum.csv"):
     s, L = pd.read_csv("results/spreadsum.csv"), []; s = s[s.test == "warnings"]; dt = lambda x: pd.Timestamp(x).strftime("%-d %b %Y" if os.name != "nt" else "%#d %b %Y")

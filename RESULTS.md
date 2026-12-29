@@ -24,7 +24,7 @@
 | Table 9 (typed from the summary) | `persist_summary.csv` (draws in `persist_*.pkl`, not included) | `persist` |
 | Table 6 | `partshit_*.csv.gz`, `channelhit_penmanshiel_*.csv.gz`, `causalhit_penmanshiel_lgbm.csv.gz`, `lgbmfarmhit_*.csv.gz` | `causal parts`, `channels`, `channels_farms` |
 | Intervals, crew limits and recorded faults for LightGBM per sensor (text) | `lgbmfarmsum_*.csv` | `channels_farms sum` |
-| Table 4 | `causal_*.csv`, `causalhit_*.csv.gz`, summaries `causalsum_*.csv`, `causalrealload.csv` | `causal causal` |
+| Table 4 | `causal_*.csv`, `causalhit_*.csv.gz`, summaries `causalsum_*.csv`, `causalrealload.csv`; mean of seven release days: `regimesum_phase.csv` | `causal causal`, `regimes phase` |
 | Table 5 | `fresh_*.csv`, `fresh_hits.csv.gz`; rows with 32 epochs: `scope_longer.csv` | `fresh`, `scope longer` |
 | Table 7 | `stress_shapes_*.csv`, `stress_shapeshit_*.csv.gz`, summary `stresssum_shapes.csv` | `stress shapes` |
 | Last rows of Table 5 | `stress_later.csv`, `stresssum_later.csv` | `stress later` |
@@ -41,6 +41,11 @@
 | Table S18 (typed) | `before_correction/1_service_status/` against the current files | - |
 | Table S19 | `spread_*.csv`, `spreadsum.csv` | `spread farm`, `spread sum` |
 | Credit lost at the cap (text) | `scope_credit_*.csv`, `scope_credit.csv` | `scope credit`, `scope sum` |
+| Two-sided evidence per sensor, merged score of upward residuals (Table S6 and text) | `two_shapes_*.csv`, `two_shapeshit_*.csv.gz`, `two_later.csv`, `two_laterhit.csv.gz`, summaries `twosum_shapes.csv`, `twosum_later.csv` | `stress shapes ... two`, `stress later ... two`, `two_sided sum` |
+| Weekly quota over seven release days, sensors named and lead under other service rules, held-out period (Table 5 and text) | `two_service.csv`, `two_servicehit.csv.gz`, `twosum_service.csv` | `two_sided service`, `two_sided sum` |
+| Sensors named in the random draws of Table S19 (text) | `two_naming.csv` | `two_sided naming` |
+| Immediate spending for budgets near the nominal one (text) | `two_near_*.csv` | `two_sided near` |
+| Table S12, further comparisons | `two_blocks.csv` | `two_sided blocks` |
 | Inspections within the test period, selection of channels (text) | `window_counts.csv`, `window_channels.csv` (draws not included) | `window counts`, `window sum`, `window channels` |
 | Visits in the randomised runs (text) | `scope_counts.csv`, `scope_counts_pooled.csv` (draws not included) | `scope counts`, `scope sum` |
 | CARE references on common periods (Table S14, typed) | `scope_care.csv` | `scope care` |
